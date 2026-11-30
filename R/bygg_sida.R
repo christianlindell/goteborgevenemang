@@ -57,6 +57,10 @@ bygg_sida <- function(ev, varningar, fil, uppdaterad = Sys.time()) {
   html <- paste0(
     "<!doctype html><html lang='sv'><head><meta charset='utf-8'>",
     "<meta name='viewport' content='width=device-width, initial-scale=1'>",
+    # Sidan är privat: be sökmotorer och AI-sökrobotar att varken indexera,
+    # följa länkar, spara kopior eller visa utdrag. robots.txt fungerar inte
+    # här, eftersom GitHub Pages-projekt ligger i en undermapp.
+    "<meta name='robots' content='noindex, nofollow, noarchive, nosnippet, noimageindex, noai, noimageai'>",
     "<title>På scen i Göteborg</title><style>", CSS, "</style></head><body>",
     "<header><h1>På scen i Göteborg</h1>",
     "<p class='ingress'>Teater, konserter, film och pubquiz – med länkar till biljettbokningen. ",
