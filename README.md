@@ -8,6 +8,7 @@ En automatiskt uppdaterad lista över teater, konserter, film och pubquiz i Göt
 |---|---|---|
 | GöteborgsOperan | `hamta_operan()` | Föreställningskorten på /forestallningar/ |
 | Göteborgs Stadsteater | `hamta_stadsteatern()` | /pa-scen/ – bara premiärdatum (speldatum laddas med JavaScript) |
+| Stora Teatern | `hamta_storateatern()` | WordPress `/wp-json/wp/v2/event` (100 senaste) + JSON-LD på varje evenemangssida; sidorna sparas i `data/storateatern_detaljer.csv` och hämtas bara om när de ändrats. Programsidans JSON-LD kompletterar de närmaste veckorna |
 | Backa Teater | `hamta_backa()` | Bildspelet på /backa-teater/ med tabellen "Kommande" |
 | Folkteatern | `hamta_folkteatern()` | Next.js-data (`self.__next_f.push`) med `EventRecord`-objekt; kategori Övrigt hoppas över |
 | Got Event (Scandinavium, Ullevi m.fl.) | `hamta_gotevent()` | POST `/api/v2/event/GetEventsTeasers`; sport sorteras bort med reglerna `GOT_SPORT`/`GOT_SPORTARENOR` |

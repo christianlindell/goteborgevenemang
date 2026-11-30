@@ -83,6 +83,7 @@ KALLLANKAR <- c(
   GöteborgsOperan = "https://www.opera.se/forestallningar/",
   Stadsteatern = "https://stadsteatern.goteborg.se/pa-scen/",
   `Backa Teater` = "https://stadsteatern.goteborg.se/backa-teater/",
+  `Stora Teatern` = "https://storateatern.se/sv/program/",
   Folkteatern = "https://www.folkteatern.se/events",
   `Got Event (Scandinavium, Ullevi)` = "https://gotevent.se/evenemang/",
   `Partille Arena` = "https://www.partillearena.se/event/",

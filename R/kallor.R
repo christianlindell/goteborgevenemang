@@ -416,7 +416,94 @@ hamta_partille <- function() {
   dplyr::bind_rows(tom_tabell(), rader)
 }
 
+# Stora Teatern -----------------------------------------------------------------------
+# WordPress. /wp-json/wp/v2/event listar evenemangen (nyast publicerade först)
+# men utan speldatum. Datum, biljettlänk och tillgänglighet finns som
+# schema.org-Event i JSON-LD på varje evenemangssida. För att slippa hämta
+# alla sidor varje natt sparas de i data/storateatern_detaljer.csv och hämtas
+# bara på nytt när evenemangets `modified` har ändrats.
+# (robots.txt spärrar /program/...?-adresser; de används inte.)
+ST_CACHE <- "data/storateatern_detaljer.csv"
+
+las_jsonld_event <- function(d) {
+  ut <- list()
+  for (j in rvest::html_text(rvest::html_elements(d, "script[type='application/ld+json']"))) {
+    v <- tryCatch(jsonlite::fromJSON(j, simplifyVector = FALSE), error = function(e) NULL)
+    if (is.null(v)) next
+    if (!is.null(v$`@type`)) v <- list(v)
+    ut <- c(ut, Filter(function(o) is.list(o) && identical(o$`@type`, "Event"), v))
+  }
+  ut
+}
+
+avkoda_html <- function(x) rvest::html_text(xml2::read_html(paste0("<p>", x, "</p>")))
+
+hamta_storateatern <- function(antal = 100) {
+  bas <- "https://storateatern.se"
+  lista <- httr2::request(sprintf(
+    "%s/wp-json/wp/v2/event?per_page=%d&_fields=slug,link,title,modified,class_list", bas, antal)) |>
+    httr2::req_user_agent(ANVANDARAGENT) |> httr2::req_timeout(30) |> httr2::req_perform() |>
+    httr2::resp_body_string() |> jsonlite::fromJSON(simplifyVector = FALSE)
+
+  cache <- if (file.exists(ST_CACHE))
+    utils::read.csv(ST_CACHE, encoding = "UTF-8", stringsAsFactors = FALSE, colClasses = "character")
+  else data.frame(slug = character(), modified = character(), datum = character(),
+                  kop = character(), status = character())
+
+  detaljer <- purrr::map(lista, function(e) {
+    rad <- cache[cache$slug == e$slug & cache$modified == e$modified, ]
+    if (nrow(rad)) return(rad[1, ])
+    d <- hamta_html(e$link)
+    ev <- las_jsonld_event(d)
+    datum <- unique(substr(unlist(lapply(ev, function(o) unlist(o$startDate))), 1, 10))
+    tillg <- unique(basename(unlist(lapply(ev, function(o) o$offers$availability))))
+    kop <- unique(unlist(lapply(ev, function(o) o$offers$url)))
+    data.frame(slug = e$slug, modified = e$modified,
+               datum = paste(sort(datum), collapse = ";"),
+               kop = if (length(kop)) kop[1] else "",
+               status = if (length(tillg) && all(tillg == "SoldOut")) "Utsålt" else "")
+  })
+  detaljer <- dplyr::bind_rows(detaljer)
+  utils::write.csv(detaljer, ST_CACHE, row.names = FALSE, fileEncoding = "UTF-8")
+
+  rader <- purrr::map2(lista, seq_along(lista), function(e, i) {
+    dagar <- as.Date(strsplit(detaljer$datum[i], ";")[[1]])
+    dagar <- dagar[!is.na(dagar)]
+    if (!length(dagar) || max(dagar) < Sys.Date()) return(NULL)
+    kat <- sub("^category-", "", grep("^category-", unlist(e$class_list), value = TRUE))
+    kategori <- if ("quiz" %in% kat) QUIZ else if ("musik" %in% kat) KONSERT else TEATER
+    ny_rad(
+      kategori = kategori, plats = "Stora Teatern",
+      titel = avkoda_html(e$title$rendered), datum_text = sammanfatta_dagar(dagar),
+      start = min(dagar), slut = max(dagar),
+      lank = if (length(dagar) == 1 && nzchar(detaljer$kop[i])) detaljer$kop[i] else e$link,
+      status = if (nzchar(detaljer$status[i])) detaljer$status[i] else NA_character_
+    )
+  })
+
+  # Komplement: programsidan har de närmaste veckornas föreställningar som
+  # JSON-LD. Där finns även evenemang som publicerades före urvalet ovan.
+  kanda <- vapply(lista, function(e) e$slug, "")
+  prog <- las_jsonld_event(hamta_html(paste0(bas, "/sv/program/")))
+  extra <- tibble::tibble(
+    lank = vapply(prog, function(o) sub("\\?date=.*$", "", unlist(o$url)[1]), ""),
+    titel = vapply(prog, function(o) rensa(o$name %||% ""), ""),
+    dag = as.Date(vapply(prog, function(o) substr(unlist(o$startDate)[1], 1, 10), "")),
+    kop = vapply(prog, function(o) o$offers$url %||% NA_character_, ""),
+    tillg = vapply(prog, function(o) basename(o$offers$availability %||% ""), "")
+  )
+  extra <- extra[!basename(sub("/$", "", extra$lank)) %in% kanda, ]
+  rader_extra <- purrr::map(split(extra, extra$lank), function(g) ny_rad(
+    kategori = KONSERT, plats = "Stora Teatern", titel = g$titel[1],
+    datum_text = sammanfatta_dagar(g$dag), start = min(g$dag), slut = max(g$dag),
+    lank = if (nrow(g) == 1 && !is.na(g$kop[1])) g$kop[1] else g$lank[1],
+    status = if (all(g$tillg == "SoldOut")) "Utsålt" else NA_character_
+  ))
+  dplyr::bind_rows(tom_tabell(), rader, unname(rader_extra))
+}
+
 KALLOR <- list(
+  storateatern = hamta_storateatern,
   folkteatern = hamta_folkteatern,
   backa = hamta_backa,
   gotevent = hamta_gotevent,
