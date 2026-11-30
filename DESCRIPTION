@@ -1,0 +1,17 @@
+Package: goteborgevenemang
+Title: Teater, konserter, film och pubquiz i Göteborg
+Version: 0.1.0
+Description: Inget R-paket. Filen finns bara så att GitHub Actions
+    (r-lib/actions/setup-r-dependencies) vet vilka paket skripten behöver.
+License: MIT
+Encoding: UTF-8
+Imports:
+    dplyr,
+    htmltools,
+    httr2,
+    jsonlite,
+    purrr,
+    rvest,
+    stringr,
+    tibble,
+    xml2

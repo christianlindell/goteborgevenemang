@@ -1,0 +1,431 @@
+# En funktion per källa. Varje funktion returnerar en tabell med samma
+# kolumner som tom_tabell() i hjalp.R.
+
+TEATER <- "Teater, opera och dans"
+KONSERT <- "Konserter"
+FILM <- "Film"
+QUIZ <- "Pubquiz"
+
+# GöteborgsOperan ------------------------------------------------------------
+hamta_operan <- function() {
+  bas <- "https://www.opera.se"
+  d <- hamta_html(paste0(bas, "/forestallningar/"))
+  kort <- rvest::html_elements(d, "a[title][href*='/forestallningar/sasong-']")
+  rader <- purrr::map(kort, function(k) {
+    typ <- rvest::html_text2(rvest::html_element(k, "span"))
+    titel <- rvest::html_text2(rvest::html_element(k, "h2"))
+    info <- rvest::html_text2(rvest::html_element(k, "p"))
+    if (is.na(info) || is.na(titel)) return(NULL)
+    if (typ %in% c("Upplev mer")) return(NULL)
+    # "05 dec. 2026 — 07 mars 2027, GöteborgsOperans foajé"
+    datumdel <- sub(",.*$", "", info)
+    scen <- if (grepl(",", info)) sub("^[^,]*,\\s*", "", info) else "GöteborgsOperan"
+    if (grepl("turné", scen, ignore.case = TRUE) && !grepl("scen|foaj", scen, ignore.case = TRUE)) return(NULL)
+    datum <- tolka_intervall(datumdel)
+    ny_rad(
+      kategori = if (typ == "Konsert") KONSERT else TEATER,
+      plats = paste0("GöteborgsOperan (", scen, ")"),
+      titel = paste0(titel, " (", tolower(typ), ")"),
+      datum_text = datumdel, start = datum[1], slut = datum[2],
+      lank = paste0(bas, rvest::html_attr(k, "href"))
+    )
+  })
+  dplyr::distinct(dplyr::bind_rows(tom_tabell(), rader), titel, start, .keep_all = TRUE)
+}
+
+# Göteborgs Stadsteater ------------------------------------------------------
+# Översikten anger bara premiärdatum; speldatumen laddas med JavaScript.
+hamta_stadsteatern <- function() {
+  bas <- "https://stadsteatern.goteborg.se"
+  d <- hamta_html(paste0(bas, "/pa-scen/"))
+  kort <- rvest::html_elements(d, "div.teaser")
+  rader <- purrr::map(kort, function(k) {
+    a <- rvest::html_element(k, ".teaser__heading a")
+    href <- rvest::html_attr(a, "href")
+    if (is.na(href) || !grepl("^/pa-scen/\\d{4}-\\d{4}/", href)) return(NULL)
+    datum_text <- rvest::html_text2(rvest::html_element(k, ".teaser__date"))
+    scen <- rvest::html_text2(rvest::html_element(k, ".teaser__stage"))
+    scen <- rensa(sub("^\\s*Scen", "", scen))
+    biljett <- rvest::html_attr(rvest::html_element(k, "a.button--cta"), "href")
+    start <- tolka_fullt_datum(datum_text)
+    ny_rad(
+      kategori = TEATER,
+      plats = paste0("Göteborgs Stadsteater (", scen, ")"),
+      titel = rvest::html_text2(a), datum_text = datum_text,
+      start = start, slut = NA,
+      lank = if (is.na(biljett)) paste0(bas, href) else biljett
+    )
+  })
+  dplyr::distinct(dplyr::bind_rows(tom_tabell(), rader), titel, .keep_all = TRUE)
+}
+
+# Konserthuset / Göteborgs Symfoniker -----------------------------------------
+hamta_konserthuset <- function(max_sidor = 8, horisont = Sys.Date() + 180) {
+  url <- "https://www.gso.se/program/konserter/"
+  alla <- list()
+  for (sida in seq_len(max_sidor)) {
+    d <- hamta_html(url)
+    kort <- rvest::html_elements(d, "a.gso-block")
+    rader <- purrr::map(kort, function(k) {
+      titel <- rvest::html_text2(rvest::html_element(k, ".header"))
+      datum_text <- rvest::html_text2(rvest::html_element(k, ".gso-tag"))
+      if (is.na(titel) || is.na(datum_text)) return(NULL)
+      if (grepl("^Guidad tur|^Vernissage|^Litteraturafton|^Kulturkv", titel)) return(NULL)
+      datum <- tolka_dagar_manad(datum_text)
+      if (length(datum) == 0) return(NULL)
+      status <- rvest::html_text2(rvest::html_element(k, ".ribbon"))
+      ny_rad(
+        kategori = KONSERT, plats = "Konserthuset", titel = titel,
+        datum_text = datum_text, start = min(datum), slut = max(datum),
+        lank = rvest::html_attr(k, "href"), status = status
+      )
+    })
+    rader <- dplyr::bind_rows(tom_tabell(), rader)
+    alla[[sida]] <- rader
+    nasta <- rvest::html_attr(rvest::html_element(d, "a[rel*='next']"), "href")
+    if (is.na(nasta) || nrow(rader) == 0 || min(rader$start, na.rm = TRUE) > horisont) break
+    url <- nasta
+  }
+  dplyr::distinct(dplyr::bind_rows(alla), lank, .keep_all = TRUE)
+}
+
+# Pustervik ---------------------------------------------------------------------
+hamta_pustervik <- function() {
+  bas <- "https://www.pustervik.nu"
+  d <- hamta_html(paste0(bas, "/kalender"))
+  # Varje månad är ett block vars text börjar med "December 2026" osv.
+  lankar <- rvest::html_elements(d, "a[href^='/evenemang/']")
+  rader <- purrr::map(lankar, function(a) {
+    rad <- xml2::xml_parent(a)
+    block <- xml2::xml_parent(xml2::xml_parent(rad))
+    rubrik <- stringr::str_match(rvest::html_text2(block), "^\\s*([[:alpha:]]+)\\s+(\\d{4})")
+    man <- manad_nr(rubrik[1, 2])
+    dag <- as.integer(rvest::html_text2(rvest::html_element(a, "span")))
+    if (is.na(man) || is.na(dag)) return(NULL)
+    titel <- rvest::html_text2(rvest::html_element(a, "h3"))
+    if (grepl("pitch-a-friend", titel, ignore.case = TRUE)) return(NULL)
+    ar_quiz <- grepl("quiz", titel, ignore.case = TRUE)
+    start <- as.Date(sprintf("%s-%02d-%02d", rubrik[1, 3], man, dag))
+    info <- rvest::html_text2(rvest::html_elements(a, "h3 + div span"))
+    lokal <- if (length(info)) info[1] else "Pustervik"
+    tid <- if (length(info) >= 3) info[3] else ""
+    knapp <- rvest::html_element(rad, "a[target='_blank']")
+    biljett <- rvest::html_attr(knapp, "href")
+    status <- if (is.na(biljett)) {
+      s <- rvest::html_text2(rvest::html_element(rad, ":scope > div:last-child"))
+      if (!is.na(s) && nzchar(s)) s else NA_character_
+    } else NA_character_
+    ny_rad(
+      kategori = if (ar_quiz) QUIZ else KONSERT, plats = paste0("Pustervik (", lokal, ")"),
+      titel = titel,
+      datum_text = rensa(paste(fmt_datum(start), tid)), start = start,
+      lank = if (is.na(biljett)) paste0(bas, rvest::html_attr(a, "href")) else biljett,
+      status = status
+    )
+  })
+  dplyr::bind_rows(tom_tabell(), rader)
+}
+
+# Hagabion ----------------------------------------------------------------------
+hamta_hagabion <- function() {
+  d <- hamta_html("https://hagabion.se/")
+  kort <- rvest::html_elements(d, ".movie_card > a[href*='/filmer/']")
+  rader <- purrr::map(kort, function(a) {
+    leadin <- rvest::html_text2(rvest::html_element(a, ".leadin"))
+    premiar <- !is.na(leadin) && grepl("^Premiär", leadin)
+    start <- if (premiar) tolka_fullt_datum(leadin) else as.Date(NA)
+    ny_rad(
+      kategori = FILM, plats = "Hagabion",
+      titel = rvest::html_text2(rvest::html_element(a, "h3")),
+      datum_text = if (premiar) leadin else "Går nu",
+      start = start, slut = NA, lank = rvest::html_attr(a, "href")
+    )
+  })
+  dplyr::distinct(dplyr::bind_rows(tom_tabell(), rader), lank, .keep_all = TRUE)
+}
+
+# Bio Roy -----------------------------------------------------------------------
+# Sidan är byggd med Next.js och har hela programmet som JSON i __NEXT_DATA__.
+hamta_bioroy <- function() {
+  d <- hamta_html("https://www.bioroy.se/")
+  json <- rvest::html_text(rvest::html_element(d, "#__NEXT_DATA__"))
+  pl <- jsonlite::fromJSON(json, simplifyVector = FALSE)$props$pageProps$programList
+  visningar <- purrr::map(pl$schedule, function(s) {
+    datum <- as.Date(vapply(s$dates, function(x) x$startDateDay, ""))
+    list(id = s$featureId, datum = datum)
+  })
+  names(visningar) <- vapply(visningar, function(v) as.character(v$id), "")
+  rader <- purrr::map(pl$features, function(f) {
+    v <- visningar[[as.character(f$id)]]
+    datum <- if (is.null(v)) as.Date(character()) else sort(v$datum)
+    premiar <- if (is.null(f$premiereDate)) as.Date(NA) else as.Date(substr(f$premiereDate, 1, 10))
+    if (length(datum)) {
+      start <- min(datum); slut <- max(datum)
+      txt <- if (start == slut) fmt_datum(start) else
+        paste(fmt_datum(start), "–", fmt_datum(slut))
+    } else if (!is.na(premiar)) {
+      start <- premiar; slut <- NA; txt <- paste("Premiär", fmt_datum(premiar, TRUE))
+    } else {
+      start <- NA; slut <- NA; txt <- "Kommer snart"
+    }
+    ny_rad(
+      kategori = FILM, plats = "Bio Roy", titel = f$info$title,
+      datum_text = txt, start = start, slut = slut, lank = f$url
+    )
+  })
+  dplyr::bind_rows(tom_tabell(), rader)
+}
+
+# Pubquiz (Göteborg & Co:s guide) ------------------------------------------------
+# Guiden listar återkommande quiz med raderna "När: tisdagar, 19.00" och
+# "Var: Brygg, Vasaplatsen 2". Nästa datum räknas fram från veckodagen.
+VECKODAGAR <- c(sondag = 0, mandag = 1, tisdag = 2, onsdag = 3, torsdag = 4, fredag = 5, lordag = 6)
+
+nasta_quizdatum <- function(nar, idag = Sys.Date()) {
+  txt <- chartr("åäö", "aao", tolower(nar))
+  if (grepl("utvalda|med jamna mellanrum", txt)) return(as.Date(NA))
+  dagar <- VECKODAGAR[vapply(names(VECKODAGAR), function(v) grepl(v, txt), TRUE)]
+  if (!length(dagar)) return(as.Date(NA))
+  framat <- idag + 0:62
+  wd <- as.POSIXlt(framat)$wday
+  if (grepl("sista", txt)) {
+    # sista <veckodag> i månaden: samma veckodag och sju dagar senare är ny månad
+    ok <- wd %in% dagar & format(framat + 7, "%m") != format(framat, "%m")
+  } else {
+    ok <- wd %in% dagar
+  }
+  # "startar 4 november": inga datum före startdatumet
+  start_fran <- stringr::str_match(txt, "startar\\s+(\\d{1,2}\\s+[a-z]+)")[, 2]
+  if (!is.na(start_fran)) {
+    s <- tolka_dagar_manad(start_fran, idag)
+    if (length(s)) ok <- ok & framat >= s[1]
+  }
+  if (!any(ok)) as.Date(NA) else framat[which(ok)[1]]
+}
+
+hamta_pubquiz <- function() {
+  guide <- "https://www.goteborg.com/guider/quizkvallar-i-goteborg"
+  d <- hamta_html(guide)
+  delar <- xml2::xml_children(rvest::html_element(d, ".post-content"))
+  rubrik <- NA_character_; lank <- NA_character_
+  rader <- list()
+  for (n in delar) {
+    namn <- xml2::xml_name(n)
+    txt <- rvest::html_text2(n)
+    if (namn %in% c("h2", "h3")) {
+      rubrik <- txt; lank <- NA_character_; next
+    }
+    hrefs <- rvest::html_attr(rvest::html_elements(n, "a"), "href")
+    hrefs <- hrefs[!is.na(hrefs) & !grepl("goteborg\\.com/(platser|guider)", hrefs)]
+    if (is.na(lank) && length(hrefs)) lank <- sub("\\?utm_.*$", "", hrefs[1])
+    if (!grepl("^\\s*N\u00e4r:", txt)) next
+    nar <- rensa(stringr::str_match(txt, "N\u00e4r:\\s*([^\n]+)")[, 2])
+    var <- rensa(stringr::str_match(txt, "Var:\\s*([^\n]+)")[, 2])
+    if (grepl("Pustervik", var)) next   # Pusterviks quiz hämtas från deras kalender
+    start <- nasta_quizdatum(nar)
+    if (is.na(start)) next
+    stalle <- sub(",.*$", "", var)
+    rader[[length(rader) + 1]] <- ny_rad(
+      kategori = QUIZ, plats = var, titel = paste("Quiz på", stalle),
+      datum_text = paste0(toupper(substr(nar, 1, 1)), substring(nar, 2)),
+      start = start, slut = NA,
+      lank = if (is.na(lank)) guide else lank,
+      status = "Återkommande"
+    )
+  }
+  dplyr::bind_rows(tom_tabell(), rader)
+}
+
+# Folkteatern -------------------------------------------------------------------
+# Sidan är byggd med Next.js (app router). Kalendern finns inbäddad i
+# self.__next_f.push(...)-skripten som objekt {"__typename":"EventRecord",...}.
+# Kategorin anges bara på första förekomsten av varje titel; senare
+# förekomster är referenser ("$29:props:...").
+
+# Plockar ut ett JSON-objekt som börjar vid position `start` genom att räkna klamrar.
+las_json_objekt <- function(txt, start, max_langd = 20000) {
+  tecken <- strsplit(substr(txt, start, start + max_langd), "")[[1]]
+  djup <- 0; i_strang <- FALSE; escape <- FALSE
+  for (k in seq_along(tecken)) {
+    t <- tecken[k]
+    if (i_strang) {
+      if (escape) escape <- FALSE else if (t == "\\") escape <- TRUE else if (t == "\"") i_strang <- FALSE
+      next
+    }
+    if (t == "\"") i_strang <- TRUE
+    else if (t == "{") djup <- djup + 1
+    else if (t == "}") { djup <- djup - 1; if (djup == 0) return(substr(txt, start, start + k - 1)) }
+  }
+  NA_character_
+}
+
+hamta_folkteatern <- function() {
+  bas <- "https://www.folkteatern.se"
+  d <- hamta_html(paste0(bas, "/events"))
+  skript <- rvest::html_text(rvest::html_elements(d, "script"))
+  skript <- skript[grepl("^\\s*self\\.__next_f\\.push", skript)]
+  txt <- paste(vapply(skript, function(z) {
+    arg <- sub("^\\s*self\\.__next_f\\.push\\((.*)\\)\\s*;?\\s*$", "\\1", z)
+    v <- tryCatch(jsonlite::fromJSON(arg, simplifyVector = FALSE), error = function(e) NULL)
+    if (length(v) >= 2 && is.character(v[[2]])) v[[2]] else ""
+  }, ""), collapse = "")
+  pos <- gregexpr("{\"__typename\":\"EventRecord\"", txt, fixed = TRUE)[[1]]
+  if (pos[1] < 0) return(tom_tabell())
+  poster <- lapply(pos, function(p) {
+    j <- las_json_objekt(txt, p)
+    if (is.na(j)) NULL else tryCatch(jsonlite::fromJSON(j, simplifyVector = FALSE), error = function(e) NULL)
+  })
+  poster <- Filter(function(o) !is.null(o) && !is.null(o$startDateUnix), poster)
+  if (!length(poster)) return(tom_tabell())
+  kat_per_titel <- list()
+  for (o in poster) if (is.list(o$category) && is.null(kat_per_titel[[o$eventTitle]]))
+    kat_per_titel[[o$eventTitle]] <- o$category$title
+  df <- tibble::tibble(
+    titel = rensa(vapply(poster, function(o) o$eventTitle, "")),
+    titel_ra = vapply(poster, function(o) o$eventTitle, ""),
+    dag = as.Date(as.POSIXct(vapply(poster, function(o) o$startDateUnix / 1000, 0),
+                             origin = "1970-01-01", tz = "Europe/Stockholm"), tz = "Europe/Stockholm"),
+    scen = vapply(poster, function(o) if (is.character(o$hall)) o$hall else "", ""),
+    tag = vapply(poster, function(o) if (is.character(o$tag)) o$tag else "", ""),
+    slug = vapply(poster, function(o) o$urlSlug, ""),
+    kop = vapply(poster, function(o) if (is.character(o$purchaseUrl)) o$purchaseUrl else NA_character_, "")
+  )
+  df$kat <- vapply(df$titel_ra, function(t) kat_per_titel[[t]] %||% "", "")
+  df <- df[df$kat != "Övrigt", ]
+  grupper <- split(df, df$titel)
+  rader <- purrr::map(grupper, function(g) {
+    status <- if (all(g$tag == "SoldOut")) "Utsålt" else if (any(g$tag == "FewTickets")) "Få biljetter kvar"
+              else if (all(g$tag == "Free")) "Fri entré" else NA_character_
+    scen <- paste(unique(g$scen[nzchar(g$scen)]), collapse = ", ")
+    ny_rad(
+      kategori = if (g$kat[1] == "Musik") KONSERT else TEATER,
+      plats = if (nzchar(scen)) paste0("Folkteatern (", scen, ")") else "Folkteatern",
+      titel = g$titel[1], datum_text = sammanfatta_dagar(g$dag),
+      start = min(g$dag), slut = max(g$dag),
+      lank = if (nrow(g) == 1 && !is.na(g$kop[1])) g$kop[1] else paste0(bas, "/events/", g$slug[1]),
+      status = status
+    )
+  })
+  dplyr::bind_rows(tom_tabell(), unname(rader))
+}
+
+# Backa Teater ------------------------------------------------------------------
+# Startsidan har ett bildspel med varje produktion och en tabell "Kommande"
+# med datum, tid och biljettlänk per föreställning.
+hamta_backa <- function() {
+  bas <- "https://stadsteatern.goteborg.se"
+  d <- hamta_html(paste0(bas, "/backa-teater/"))
+  kort <- rvest::html_elements(d, ".slideshow-content-container")
+  rader <- purrr::map(kort, function(k) {
+    titel <- rvest::html_text2(rvest::html_element(k, "h2"))
+    las_mer <- rvest::html_attr(rvest::html_element(k, "a[href*='/produktioner/']"), "href")
+    if (is.na(titel) || is.na(las_mer)) return(NULL)
+    kop <- rvest::html_attr(rvest::html_element(k, ".splash__links a.button--cta"), "href")
+    dagar_txt <- rvest::html_text2(rvest::html_elements(k, ".slideshow-table tr td:first-child"))
+    dagar <- do.call(c, lapply(dagar_txt, tolka_dagar_manad))
+    rubrik <- rvest::html_text2(rvest::html_element(k, "h3"))
+    if (length(dagar)) {
+      start <- min(dagar); slut <- max(dagar); txt <- sammanfatta_dagar(dagar)
+    } else {
+      start <- tolka_fullt_datum(rubrik); slut <- NA; txt <- rubrik
+    }
+    ny_rad(
+      kategori = TEATER, plats = "Backa Teater",
+      # Titlarna står i versaler på sidan; "DR RÖNNERSTRANDS METOD" -> "Dr Rönnerstrands Metod"
+      titel = stringr::str_to_title(titel, locale = "sv"), datum_text = txt,
+      start = start, slut = slut,
+      lank = if (is.na(kop)) paste0(bas, las_mer) else kop
+    )
+  })
+  dplyr::distinct(dplyr::bind_rows(tom_tabell(), rader), titel, .keep_all = TRUE)
+}
+
+# Got Event (Scandinavium, Ullevi m.fl.) ----------------------------------------------
+# Evenemangslistan på gotevent.se hämtas av sidans JavaScript från
+# POST /api/v2/event/GetEventsTeasers. Gränssnittets kategorifilter ger inga
+# träffar, så sport sorteras bort med regler nedan i stället. Reglerna är
+# tumregler – justera GOT_SPORT om något hamnar fel.
+GOT_SPORTARENOR <- c("Frölundaborg", "Valhallabadet", "Valhalla IP", "Gamla Ullevi", "Slottsskogsvallen")
+GOT_SPORT <- "HC |IBK|IS Herr|IS Dam|Trophy|Horse Show|Boule|UTS |varv|[Gg]alan|VM|EM |SM |Cup|[[:alpha:]]–[[:alpha:]]"
+GOT_FAMILJ <- "Disney|Tomten|[Mm]usikal|[Ss]how|[Cc]irkus|[Bb]alett"
+
+hamta_gotevent <- function() {
+  bas <- "https://gotevent.se"
+  rader <- list(); skip <- 0
+  repeat {
+    Sys.sleep(1)
+    svar <- httr2::request(paste0(bas, "/api/v2/event/GetEventsTeasers")) |>
+      httr2::req_user_agent(ANVANDARAGENT) |>
+      httr2::req_headers(`x-language` = "sv") |>
+      httr2::req_body_json(list(categories = list(), arenas = list(), dates = list(),
+                                searchWord = "", skip = skip, take = 50)) |>
+      httr2::req_timeout(30) |> httr2::req_perform()
+    j <- jsonlite::fromJSON(httr2::resp_body_string(svar), simplifyVector = FALSE)
+    kort <- j$teaserCards$`$values`
+    for (e in kort) {
+      titel <- rensa(e$title %||% ""); arena <- e$arena %||% "Got Event"
+      datum_text <- e$dateSpan %||% ""
+      if (arena %in% GOT_SPORTARENOR || grepl("[Ss]äsong", datum_text) || grepl(GOT_SPORT, titel)) next
+      start <- as.Date(substr(e$eventStartDate %||% NA, 1, 10))
+      # "18 december – 20 december, 2026" -> slutdatum
+      slut <- start
+      intervall <- stringr::str_match(datum_text, "–\\s*(\\d{1,2}\\s+[[:alpha:]]+),\\s*(\\d{4})")
+      if (!is.na(intervall[1, 1])) slut <- tolka_fullt_datum(paste(intervall[1, 2], intervall[1, 3]))
+      rader[[length(rader) + 1]] <- ny_rad(
+        kategori = if (grepl(GOT_FAMILJ, titel)) TEATER else KONSERT,
+        plats = arena, titel = titel,
+        datum_text = sub("^[[:alpha:]]+dag\\s+", "", datum_text),
+        start = start, slut = slut, lank = paste0(bas, e$toPageUrl$url)
+      )
+    }
+    skip <- skip + length(kort)
+    if (!length(kort) || skip >= (j$totalHits %||% 0) || skip > 500) break
+  }
+  dplyr::distinct(dplyr::bind_rows(tom_tabell(), rader), lank, .keep_all = TRUE)
+}
+
+# Partille Arena --------------------------------------------------------------------
+# Listsidan hämtar JSON från /_api/eventlistpage/getdata (sida för sida).
+hamta_partille <- function() {
+  bas <- "https://www.partillearena.se"
+  rader <- list(); sida <- 1
+  repeat {
+    Sys.sleep(1)
+    url <- sprintf("%s/_api/eventlistpage/getdata?tick=%d&tag=&year=&month=&day=&currentPage=%d",
+                   bas, as.integer(Sys.time()), sida)
+    j <- httr2::request(url) |> httr2::req_user_agent(ANVANDARAGENT) |>
+      httr2::req_timeout(30) |> httr2::req_perform() |>
+      httr2::resp_body_string() |> jsonlite::fromJSON(simplifyVector = FALSE)
+    for (e in j$ResultList) {
+      typ <- e$Tag %||% ""
+      if (typ %in% c("Mässa", "Tävling")) next
+      # Listan visar bara kommande evenemang, så ett datum före i dag hör till nästa år.
+      dagar <- tolka_dagar_manad(e$EventDates %||% "", bakat_dagar = 0)
+      if (!length(dagar)) next
+      rader[[length(rader) + 1]] <- ny_rad(
+        kategori = if (typ == "Musik") KONSERT else TEATER,
+        plats = "Partille Arena", titel = e$Headline,
+        datum_text = e$EventDates, start = min(dagar), slut = max(dagar),
+        lank = paste0(bas, e$Url),
+        status = if (isTRUE(e$IsCancelled)) "Inställt" else NA_character_
+      )
+    }
+    if (is.null(j$Pages) || sida >= j$Pages || sida >= 10) break
+    sida <- sida + 1
+  }
+  dplyr::bind_rows(tom_tabell(), rader)
+}
+
+KALLOR <- list(
+  folkteatern = hamta_folkteatern,
+  backa = hamta_backa,
+  gotevent = hamta_gotevent,
+  partille = hamta_partille,
+  pubquiz = hamta_pubquiz,
+  operan = hamta_operan,
+  stadsteatern = hamta_stadsteatern,
+  konserthuset = hamta_konserthuset,
+  pustervik = hamta_pustervik,
+  hagabion = hamta_hagabion,
+  bioroy = hamta_bioroy
+)
