@@ -33,8 +33,91 @@ hamta_operan <- function() {
   dplyr::distinct(dplyr::bind_rows(tom_tabell(), rader), titel, start, .keep_all = TRUE)
 }
 
+# Göteborg & Co ------------------------------------------------------------------
+# api.goteborg.com/v1/events?lang=sv är det öppna gränssnitt som goteborg.com
+# själv använder: hela evenemangskalendern (drygt 500 evenemang, ca 7 MB) i ett
+# svar, med kategorier, plats och datum. `information$dates` anger första och
+# sista speldag (inte varje föreställning). Svaret hämtas en gång per körning
+# och delas av källorna nedan.
+GBG_CACHE <- new.env()
+
+gbg_evenemang <- function() {
+  if (is.null(GBG_CACHE$ev)) {
+    Sys.sleep(1)
+    j <- httr2::request("https://api.goteborg.com/v1/events?lang=sv") |>
+      httr2::req_user_agent(ANVANDARAGENT) |> httr2::req_timeout(90) |>
+      httr2::req_retry(max_tries = 3) |> httr2::req_perform() |>
+      httr2::resp_body_string() |> jsonlite::fromJSON(simplifyVector = FALSE)
+    GBG_CACHE$ev <- j$events
+  }
+  GBG_CACHE$ev
+}
+
+gbg_plats <- function(e) {
+  p <- e$information$place
+  if (is.list(p) && !is.null(p$title)) return(avkoda_html(p$title))
+  loc <- e$information$contact$location
+  if (is.list(loc) && !is.null(loc$name)) loc$name else ""
+}
+
+gbg_datum <- function(e) {
+  d <- as.Date(substr(vapply(e$information$dates, function(z) z$start %||% NA_character_, ""), 1, 10))
+  sort(d[!is.na(d)])
+}
+
+# Kategorinamnen, t.ex. "Musik &amp; konserter" (HTML-kodade; räcker för grepl).
+gbg_termer <- function(e) {
+  unlist(lapply(e$`_embedded`$`wp:term`, function(g) vapply(g, function(t) t$name %||% "", "")))
+}
+
+# Spelperioden c(start, slut) för en föreställning som finns i kalendern under
+# samma slug som titeln och på en plats som matchar `plats_monster`, annars NULL.
+hamta_gbg_period <- function(titel, plats_monster) {
+  slug <- slugga(titel)
+  ev <- Filter(function(e) grepl(paste0("^", slug, "(-\\d+)?$"), e$slug) &&
+                 grepl(plats_monster, gbg_plats(e)), gbg_evenemang())
+  for (e in ev) {
+    d <- gbg_datum(e)
+    if (length(d) && max(d) >= Sys.Date()) return(c(min(d), max(d)))
+  }
+  NULL
+}
+
+# Konserter från kalendern på scener som inte redan hämtas från egna källor.
+GBG_EGNA_SCENER <- paste(
+  "Konserthus", "Stora Teatern", "Pustervik", "Scandinavium", "Ullevi",
+  "Partille", "[Oo]peran", "Folkteatern", "Stadsteater", "Backa Teater",
+  "Aftonstj", "Roy", "Hagabion", "Frölundabion", "Angereds Bio", sep = "|"
+)
+
+hamta_goteborgco <- function() {
+  idag <- Sys.Date()
+  rader <- purrr::map(gbg_evenemang(), function(e) {
+    termer <- gbg_termer(e)
+    if (!any(grepl("konsert", termer, ignore.case = TRUE))) return(NULL)
+    plats <- gbg_plats(e)
+    if (grepl(GBG_EGNA_SCENER, plats)) return(NULL)
+    d <- gbg_datum(e)
+    if (!length(d) || max(d) < idag) return(NULL)
+    biljett <- e$information$contact$tickets %||% ""
+    ny_rad(
+      # Shower och musikaler är ofta märkta både musik och teater.
+      kategori = if (any(grepl("^Teater", termer))) TEATER else KONSERT,
+      plats = if (nzchar(plats)) plats else "Göteborg",
+      titel = avkoda_html(e$title$rendered),
+      datum_text = if (length(d) == 1) fmt_datum(d) else paste(fmt_datum(min(d)), "–", fmt_datum(max(d))),
+      start = min(d), slut = max(d),
+      lank = if (nzchar(biljett)) biljett else e$link
+    )
+  })
+  dplyr::bind_rows(tom_tabell(), rader)
+}
+
 # Göteborgs Stadsteater ------------------------------------------------------
-# Översikten anger bara premiärdatum; speldatumen laddas med JavaScript.
+# Översikten anger bara premiärdatum. Speldatumen finns i biljettsystemet, men
+# där spärrar robots.txt både /buyingflow/ och /api/. Spelperioden hämtas i
+# stället från Göteborg & Co:s kalender (se ovan). Föreställningar som inte
+# finns där ännu behåller premiärdatumet.
 hamta_stadsteatern <- function() {
   bas <- "https://stadsteatern.goteborg.se"
   d <- hamta_html(paste0(bas, "/pa-scen/"))
@@ -47,12 +130,19 @@ hamta_stadsteatern <- function() {
     scen <- rvest::html_text2(rvest::html_element(k, ".teaser__stage"))
     scen <- rensa(sub("^\\s*Scen", "", scen))
     biljett <- rvest::html_attr(rvest::html_element(k, "a.button--cta"), "href")
-    start <- tolka_fullt_datum(datum_text)
+    titel <- rvest::html_text2(a)
+    start <- tolka_fullt_datum(datum_text); slut <- NA
+    period <- tryCatch(hamta_gbg_period(titel, "Stadsteater"), error = function(e) NULL)
+    if (!is.null(period)) {
+      start <- period[1]; slut <- period[2]
+      datum_text <- if (start == slut) fmt_datum(start) else
+        paste(fmt_datum(start), "–", fmt_datum(slut))
+    }
     ny_rad(
       kategori = TEATER,
       plats = paste0("Göteborgs Stadsteater (", scen, ")"),
-      titel = rvest::html_text2(a), datum_text = datum_text,
-      start = start, slut = NA,
+      titel = titel, datum_text = datum_text,
+      start = start, slut = slut,
       lank = if (is.na(biljett)) paste0(bas, href) else biljett
     )
   })
@@ -358,7 +448,8 @@ hamta_folkteatern <- function() {
 
 # Backa Teater ------------------------------------------------------------------
 # Startsidan har ett bildspel med varje produktion och en tabell "Kommande"
-# med datum, tid och biljettlänk per föreställning.
+# med datum, tid och biljettlänk för de närmaste föreställningarna. Hela
+# spelperioden hämtas från Göteborg & Co när produktionen finns där.
 hamta_backa <- function() {
   bas <- "https://stadsteatern.goteborg.se"
   d <- hamta_html(paste0(bas, "/backa-teater/"))
@@ -375,6 +466,13 @@ hamta_backa <- function() {
       start <- min(dagar); slut <- max(dagar); txt <- sammanfatta_dagar(dagar)
     } else {
       start <- tolka_fullt_datum(rubrik); slut <- NA; txt <- rubrik
+    }
+    # Tabellen visar bara de närmaste speldagarna. Göteborg & Co anger ibland
+    # hela spelperioden; den används då den sträcker sig längre.
+    period <- tryCatch(hamta_gbg_period(titel, "Backa"), error = function(e) NULL)
+    if (!is.null(period) && (is.na(slut) || period[2] > slut)) {
+      start <- min(c(start, period[1]), na.rm = TRUE); slut <- period[2]
+      txt <- paste(fmt_datum(start), "–", fmt_datum(slut))
     }
     ny_rad(
       kategori = TEATER, plats = "Backa Teater",
@@ -564,5 +662,6 @@ KALLOR <- list(
   aftonstjarnan = hamta_aftonstjarnan,
   frolundabion = hamta_frolundabion,
   angeredsbio = hamta_angeredsbio,
+  goteborgco = hamta_goteborgco,   # sist: dubbletter mot källorna ovan tas bort i uppdatera.R
   bioroy = hamta_bioroy
 )
