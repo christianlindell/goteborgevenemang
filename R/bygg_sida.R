@@ -1,6 +1,7 @@
 # Bygger den statiska sidan _site/index.html från evenemangstabellen.
 
-esc <- function(x) htmltools::htmlEscape(ifelse(is.na(x), "", x))
+# Attributen skrivs inom enkelfnuttar, så ' måste också kodas.
+esc <- function(x) gsub("'", "&#39;", htmltools::htmlEscape(ifelse(is.na(x), "", x)), fixed = TRUE)
 
 datumkolumn <- function(start, slut, datum_text) {
   # Kort, jämförbar datumruta till vänster; fulltexten visas under titeln.
@@ -38,8 +39,13 @@ bygg_sida <- function(ev, varningar, fil, uppdaterad = Sys.time()) {
     del <- ev[ev$kategori == k, ]
     if (!nrow(del)) return("")
     rader <- vapply(seq_len(nrow(del)), function(i) rad_html(del[i, ]), "")
-    sprintf("<section data-kat='%s'><h2>%s <span class='antal'>%d</span></h2><ul>%s</ul></section>",
-            esc(k), esc(k), nrow(del), paste(rader, collapse = "\n"))
+    # Filmstaden spärrar automatiska anrop (Cloudflare), så den får bara en länk.
+    tips <- if (k == FILM) paste0(
+      "<p class='tips'>Filmstadens biografer finns inte med i listan. Se deras program på ",
+      "<a href='https://www.filmstaden.se/goteborg/' target='_blank' rel='noopener'>filmstaden.se</a>.</p>"
+    ) else ""
+    sprintf("<section data-kat='%s'><h2>%s <span class='antal'>%d</span></h2>%s<ul>%s</ul></section>",
+            esc(k), esc(k), nrow(del), tips, paste(rader, collapse = "\n"))
   }, "")
 
   varn <- if (length(varningar)) sprintf(
@@ -90,6 +96,9 @@ KALLLANKAR <- c(
   Konserthuset = "https://www.gso.se/program/konserter/",
   Pustervik = "https://www.pustervik.nu/kalender",
   Hagabion = "https://hagabion.se/",
+  `Bio Aftonstjärnan` = "https://bioaftonstjarnan.se/",
+  Frölundabion = "https://www.frolundabion.nu/",
+  `Angereds Bio` = "https://angeredsbio.se/",
   `Bio Roy` = "https://www.bioroy.se/",
   `Quizguiden (Göteborg & Co)` = "https://www.goteborg.com/guider/quizkvallar-i-goteborg"
 )
@@ -97,7 +106,7 @@ KALLLANKAR <- c(
 CSS <- "
 :root{--bg:#f7f5f0;--fg:#1d1b18;--mut:#6b655c;--line:#e3ded4;--acc:#9b2c2c;--card:#fff}
 @media (prefers-color-scheme:dark){:root{--bg:#161513;--fg:#ece8e1;--mut:#a39d93;--line:#2e2b27;--acc:#e07a6e;--card:#1e1c1a}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.45 system-ui,-apple-system,'Segoe UI',sans-serif}
+*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.45 system-ui,-apple-system,'Segoe UI',sans-serif}
 header,main,.filter,footer,.varning{max-width:860px;margin:0 auto;padding:0 20px}
 header{padding-top:40px}h1{font-size:2rem;margin:0 0 6px;letter-spacing:-.01em}
 .ingress{color:var(--mut);margin:0 0 20px}
@@ -112,6 +121,7 @@ ul{list-style:none;margin:0;padding:0}
 .datum{text-align:center;line-height:1.1}.dag{display:block;font-size:1.35rem;font-weight:650;font-variant-numeric:tabular-nums}.dag.nu{font-size:1rem;color:var(--acc)}.man{font-size:.75rem;text-transform:uppercase;color:var(--mut);letter-spacing:.05em}
 .titel{color:var(--fg);text-decoration:none;font-weight:600}.titel:hover{text-decoration:underline}
 .meta{color:var(--mut);font-size:.88rem;margin-top:2px}
+.tips{color:var(--mut);font-size:.88rem;margin:0 0 6px}.tips a{color:var(--acc)}
 .status{display:inline-block;margin-left:6px;font-size:.75rem;padding:1px 7px;border-radius:4px;background:var(--line);color:var(--fg)}
 .boka{color:var(--acc);font-weight:600;font-size:.9rem;text-decoration:none;white-space:nowrap}.boka:hover{text-decoration:underline}
 .varning{margin-top:4px;margin-bottom:12px;padding:10px 14px;border-left:3px solid var(--acc);background:var(--card);font-size:.9rem}
