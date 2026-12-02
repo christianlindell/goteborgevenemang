@@ -127,21 +127,68 @@ hamta_pustervik <- function() {
 }
 
 # Hagabion ----------------------------------------------------------------------
-hamta_hagabion <- function() {
+# hagabion.se ligger bakom Cloudflare, som stoppar anrop från GitHub Actions.
+# Biljetterna säljs via bio.se, vars öppna API ger alla bokningsbara visningar
+# med datum. Kommande premiärer utan bokningsbara visningar finns bara på
+# hagabion.se; de läggs till när den sidan går att nå.
+HAGABION_BIO_ID <- 17705   # från https://bio.se/api/cinemas/slug/hagabion
+
+slugga <- function(x) {
+  x <- chartr("åäöéü", "aaoeu", tolower(x))
+  gsub("^-|-$", "", gsub("[^a-z0-9]+", "-", x))
+}
+
+hamta_hagabion_premiarer <- function() {
   d <- hamta_html("https://hagabion.se/")
   kort <- rvest::html_elements(d, ".movie_card > a[href*='/filmer/']")
   rader <- purrr::map(kort, function(a) {
     leadin <- rvest::html_text2(rvest::html_element(a, ".leadin"))
-    premiar <- !is.na(leadin) && grepl("^Premiär", leadin)
-    start <- if (premiar) tolka_fullt_datum(leadin) else as.Date(NA)
+    if (is.na(leadin) || !grepl("^Premiär", leadin)) return(NULL)
     ny_rad(
       kategori = FILM, plats = "Hagabion",
       titel = rvest::html_text2(rvest::html_element(a, "h3")),
-      datum_text = if (premiar) leadin else "Går nu",
-      start = start, slut = NA, lank = rvest::html_attr(a, "href")
+      datum_text = leadin, start = tolka_fullt_datum(leadin), slut = NA,
+      lank = rvest::html_attr(a, "href")
     )
   })
   dplyr::distinct(dplyr::bind_rows(tom_tabell(), rader), lank, .keep_all = TRUE)
+}
+
+# Hämtar alla bokningsbara visningar för en biograf i bio.se (Folkets Bio och
+# andra oberoende biografer). `id` och `slug` finns i https://bio.se/api/cinemas.
+hamta_bio_se <- function(id, slug, plats) {
+  Sys.sleep(1)
+  j <- httr2::request("https://bio.se/api/cinemas/films") |>
+    httr2::req_user_agent(ANVANDARAGENT) |> httr2::req_timeout(30) |>
+    httr2::req_retry(max_tries = 3) |>
+    httr2::req_body_json(list(cinemaId = id)) |>
+    httr2::req_perform() |> httr2::resp_body_json()
+  rader <- purrr::map(j$movies, function(m) {
+    dagar <- as.Date(substr(vapply(m$sessions, function(s) s$show_date_time, ""), 1, 10))
+    dagar <- dagar[!is.na(dagar)]
+    if (!length(dagar)) return(NULL)
+    ny_rad(
+      kategori = FILM, plats = plats, titel = m$movie$title,
+      datum_text = sub("föreställningar", "visningar", sammanfatta_dagar(dagar)),
+      start = min(dagar), slut = max(dagar),
+      lank = sprintf("https://bio.se/biografer/%s/film/%s/%s", slug, m$movie$id, slugga(m$movie$title))
+    )
+  })
+  dplyr::bind_rows(tom_tabell(), rader)
+}
+
+hamta_aftonstjarnan <- function() hamta_bio_se(17706, "aftonstjarnan", "Bio Aftonstjärnan")
+hamta_frolundabion <- function() hamta_bio_se(40528, "frolundabion", "Frölundabion")
+hamta_angeredsbio <- function() hamta_bio_se(12320, "angereds-bio", "Angereds Bio")
+
+hamta_hagabion <- function() {
+  rader <- hamta_bio_se(HAGABION_BIO_ID, "hagabion", "Hagabion")
+  premiarer <- tryCatch(hamta_hagabion_premiarer(), error = function(e) {
+    message("hagabion: premiärlistan på hagabion.se kunde inte hämtas - ", conditionMessage(e))
+    tom_tabell()
+  })
+  premiarer <- premiarer[!tolower(premiarer$titel) %in% tolower(rader$titel), ]
+  dplyr::bind_rows(rader, premiarer)
 }
 
 # Bio Roy -----------------------------------------------------------------------
@@ -514,5 +561,8 @@ KALLOR <- list(
   konserthuset = hamta_konserthuset,
   pustervik = hamta_pustervik,
   hagabion = hamta_hagabion,
+  aftonstjarnan = hamta_aftonstjarnan,
+  frolundabion = hamta_frolundabion,
+  angeredsbio = hamta_angeredsbio,
   bioroy = hamta_bioroy
 )

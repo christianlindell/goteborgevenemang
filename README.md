@@ -15,7 +15,8 @@ En automatiskt uppdaterad lista över teater, konserter, film och pubquiz i Göt
 | Partille Arena | `hamta_partille()` | JSON från `/_api/eventlistpage/getdata`; mässor och tävlingar hoppas över |
 | Konserthuset (GSO) | `hamta_konserthuset()` | /program/konserter/, bläddrar med "Nästa sida" |
 | Pustervik | `hamta_pustervik()` | /kalender, månadsblock; quiz hamnar under Pubquiz |
-| Hagabion | `hamta_hagabion()` | Filmkorten på startsidan |
+| Hagabion | `hamta_hagabion()` | bio.se:s API (POST `/api/cinemas/films`) med alla bokningsbara visningar; premiärer utan visningar från filmkorten på hagabion.se när den svarar (Cloudflare stoppar ofta GitHub Actions) |
+| Bio Aftonstjärnan, Frölundabion, Angereds Bio | `hamta_aftonstjarnan()`, `hamta_frolundabion()`, `hamta_angeredsbio()` | Samma bio.se-API via `hamta_bio_se(id, slug, plats)`; id och slug finns i `https://bio.se/api/cinemas` |
 | Bio Roy | `hamta_bioroy()` | JSON i `__NEXT_DATA__` med alla visningar |
 | Pubquiz | `hamta_pubquiz()` | Göteborg & Co:s guide "Quizkvällar i Göteborg"; nästa datum räknas fram från veckodagen |
 
