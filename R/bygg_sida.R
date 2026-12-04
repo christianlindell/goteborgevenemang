@@ -132,6 +132,7 @@ KALLLANKAR <- c(
   `Angereds Bio` = "https://angeredsbio.se/",
   `Bio Roy` = "https://www.bioroy.se/",
   `Övriga konserter (Göteborg & Co)` = "https://www.goteborg.com/evenemang",
+  `Övriga konserter (spelning.se)` = "https://www.spelning.se/goteborg",
   `Quizguiden (Göteborg & Co)` = "https://www.goteborg.com/guider/quizkvallar-i-goteborg"
 )
 

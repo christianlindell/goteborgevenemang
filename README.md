@@ -19,6 +19,7 @@ En automatiskt uppdaterad lista över teater, konserter, film och pubquiz i Göt
 | Bio Aftonstjärnan, Frölundabion, Angereds Bio | `hamta_aftonstjarnan()`, `hamta_frolundabion()`, `hamta_angeredsbio()` | Samma bio.se-API via `hamta_bio_se(id, slug, plats)`; id och slug finns i `https://bio.se/api/cinemas` |
 | Bio Roy | `hamta_bioroy()` | JSON i `__NEXT_DATA__` med alla visningar |
 | Övriga konserter (Göteborg & Co) | `hamta_goteborgco()` | Öppna `api.goteborg.com/v1/events?lang=sv` (hela kalendern i ett svar, hämtas en gång per körning med `gbg_evenemang()`). Bara kategorin konserter och bara scener som inte har en egen källa (`GBG_EGNA_SCENER`); kvarvarande dubbletter (samma titel och startdatum) tas bort i `uppdatera.R`. Kalendern anger första och sista dag, inte varje tillfälle |
+| Övriga konserter (spelning.se) | `hamta_spelning()` | Listan `/goteborg?sida=N` (50 per sida) med datan inbäddad som SvelteKit-objekt i sidan. Täcker kyrkor, klubbar och små scener som saknas hos Göteborg & Co. Scener med egen källa (`GBG_EGNA_SCENER`) hoppas över. Lägst prioritet: i `uppdatera.R` tas rader bort som har samma titel och startdatum som en annan källa, eller samma scen och startdatum och minst ett gemensamt titelord |
 | Pubquiz | `hamta_pubquiz()` | Göteborg & Co:s guide "Quizkvällar i Göteborg"; nästa datum räknas fram från veckodagen |
 
 Saknas: Filmstaden. Webbplatsen skyddas av Cloudflares bot-kontroll och svarar 403 på automatiska anrop, så den hämtas inte.
@@ -37,7 +38,7 @@ Resultatet hamnar i `_site/index.html` och rådata i `data/`.
 
 Fliken **Karta** visar scenerna på en OpenStreetMap-karta (Leaflet från unpkg). I panelen till vänster väljer man vilka scener som visas; bortvalda scener sparas i webbläsaren (localStorage). Klick på en scen visar de närmaste evenemangen och en knapp som öppnar listan filtrerad på scenen.
 
-Positionerna finns i `data/scener.csv` (scen, lat, lng, källa) och hanteras av `R/karta.R`. En ny scen slås upp en gång: först i Göteborg & Co:s kalender, annars adressen i `plats` via OpenStreetMaps Nominatim. Scener som inte går att placera sparas med tom position och visas inte på kartan; rätta dem för hand i CSV-filen.
+Positionerna finns i `data/scener.csv` (scen, lat, lng, källa) och hanteras av `R/karta.R`. En ny scen slås upp en gång: först i Göteborg & Co:s kalender, sedan på scenens sida på spelning.se (koordinater i JSON-LD; positioner utanför Göteborgsområdet avvisas), annars adressen i `plats` via OpenStreetMaps Nominatim. Scener som inte går att placera sparas med tom position och visas inte på kartan; rätta dem för hand i CSV-filen.
 
 ## Om en källa slutar fungera
 

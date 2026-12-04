@@ -647,6 +647,100 @@ hamta_storateatern <- function(antal = 100) {
   dplyr::bind_rows(tom_tabell(), rader, unname(rader_extra))
 }
 
+# spelning.se ------------------------------------------------------------------
+# Konsertsajt som samlar evenemang från biljettbolag (Tickster, Ticketmaster
+# m.fl.), även kyrkor och små scener som saknas hos Göteborg & Co. Listan
+# /goteborg?sida=N har 50 konserter per sida. Sidan är byggd med SvelteKit och
+# har datan inbäddad som JavaScript-objekt (inte strikt JSON) i ett
+# <script>-block; varje konsert börjar med {id:"...",slug:"...",title:"...".
+# robots.txt spärrar bara /api/, /go/ och sökningarna, inte listan.
+SPELNING_BAS <- "https://www.spelning.se"
+SPELNING_SCENER <- new.env()
+SPELNING_ORTER <- paste0(
+  "^(Göteborg|Mölndal|Mölnlycke|Partille|Torslanda|Västra Frölunda|Hisings",
+  "|Angered|Askim|Billdal|Kållered|Lindome|Sävedalen|Landvetter|Kungälv|Lerum)"
+)
+
+# Läser en JavaScript-sträng (utan citattecken) som JSON-sträng, så att
+# escape-sekvenser som \" och å avkodas.
+js_strang <- function(x) {
+  vapply(x, function(s) {
+    if (is.na(s)) return(NA_character_)
+    tryCatch(jsonlite::fromJSON(paste0("\"", s, "\"")), error = function(e) s)
+  }, "", USE.NAMES = FALSE)
+}
+
+spelning_sida <- function(nr) {
+  url <- paste0(SPELNING_BAS, "/goteborg", if (nr > 1) paste0("?sida=", nr) else "")
+  Sys.sleep(1)
+  txt <- httr2::request(url) |>
+    httr2::req_user_agent(ANVANDARAGENT) |> httr2::req_timeout(30) |>
+    httr2::req_retry(max_tries = 3) |> httr2::req_perform() |>
+    httr2::resp_body_string()
+  str <- '"((?:[^"\\\\]|\\\\.)*)"'
+  m <- stringr::str_match_all(txt, paste0(
+    '\\{id:"[^"]+",slug:', str, ',title:', str, ',eventDate:', str,
+    ',ticketUrl:(?:null|', str, '),status:"([a-z_]+)",venueTimezone:[^,]+,dateOnly:(true|false)',
+    '.{0,800}?stockLevel:(?:null|"([a-z_]+)").{0,200}?venue:\\{name:', str,
+    ',slug:"([^"]*)",city:(?:null|', str, '),parentName:(?:null|', str, ')'
+  ))[[1]]
+  df <- tibble::tibble(
+    slug = m[, 2], titel = js_strang(m[, 3]), tid = m[, 4], biljett = js_strang(m[, 5]),
+    status = m[, 6], bara_dag = m[, 7] == "true", lager = m[, 8], plats = js_strang(m[, 9]),
+    scen_slug = m[, 10], ort = js_strang(m[, 11]), huvudscen = js_strang(m[, 12])
+  )
+  # En scen inne i en annan ("Stora Scen" i Musikens Hus) skrivs
+  # "Musikens Hus (Stora Scen)", som Pustervik; kartan använder namnet före parentesen.
+  under <- !is.na(df$huvudscen) & nzchar(df$huvudscen)
+  df$plats[under] <- paste0(df$huvudscen[under], " (", df$plats[under], ")")
+  # Samma konsert kan stå två gånger på sidan (utvald + listan).
+  df <- df[!duplicated(df$slug), ]
+  attr(df, "fler") <- grepl(sprintf('href="/goteborg\\?sida=%d"', nr + 1), txt)
+  df
+}
+
+hamta_spelning <- function(max_sidor = 40) {
+  sidor <- list()
+  for (nr in seq_len(max_sidor)) {
+    s <- spelning_sida(nr)
+    sidor[[nr]] <- s
+    if (!nrow(s) || !isTRUE(attr(s, "fler"))) break
+  }
+  df <- dplyr::bind_rows(sidor)
+  df <- df[!duplicated(df$slug) & df$status == "scheduled", ]
+  # Scenernas slugs sparas för kartan (scen_koordinater() i karta.R), som
+  # hämtar positionen från scenens sida på spelning.se.
+  k <- df[!duplicated(kort_plats(df$plats)), ]
+  SPELNING_SCENER$slug <- stats::setNames(k$scen_slug, kort_plats(k$plats))
+  # Behåll bara scener i Göteborg med närmaste grannkommuner. Obs: GSO:s
+  # gästspel (t.ex. National Concert Hall Dublin) har ändå orten "Göteborg" på
+  # spelning.se; de försvinner i stället som dubbletter mot Konserthuset i
+  # uppdatera.R (samma titel och datum).
+  df <- df[is.na(df$ort) | grepl(SPELNING_ORTER, df$ort), ]
+  # Konserter på scener med egen källa hoppas över (samma lista som för
+  # Göteborg & Co); spelning.se kallar Konserthuset "Göteborgs Konserthus".
+  df <- df[!grepl(GBG_EGNA_SCENER, df$plats), ]
+  # Tiden anges i UTC; speldagen räknas i svensk tid.
+  df$dag <- as.Date(ifelse(
+    df$bara_dag, substr(df$tid, 1, 10),
+    format(as.POSIXct(df$tid, format = "%Y-%m-%dT%H:%M:%OS", tz = "UTC"), "%Y-%m-%d", tz = "Europe/Stockholm")
+  ))
+  df <- df[!is.na(df$dag) & df$dag >= Sys.Date(), ]
+  # Flera föreställningar av samma konsert (t.ex. kl 15 och 19) blir en rad.
+  grupper <- split(df, paste(df$titel, df$plats, sep = "\r"))
+  rader <- purrr::map(grupper, function(g) {
+    g <- g[order(g$dag), ]
+    ny_rad(
+      kategori = KONSERT, plats = g$plats[1], titel = g$titel[1],
+      datum_text = sammanfatta_dagar(g$dag), start = min(g$dag), slut = max(g$dag),
+      lank = if (nrow(g) == 1 && !is.na(g$biljett[1]) && nzchar(g$biljett[1])) g$biljett[1]
+             else paste0(SPELNING_BAS, "/konsert/", g$slug[1]),
+      status = if (all(g$lager %in% "soldout")) "Utsålt" else NA_character_
+    )
+  })
+  dplyr::bind_rows(tom_tabell(), unname(rader))
+}
+
 KALLOR <- list(
   storateatern = hamta_storateatern,
   folkteatern = hamta_folkteatern,
@@ -662,6 +756,7 @@ KALLOR <- list(
   aftonstjarnan = hamta_aftonstjarnan,
   frolundabion = hamta_frolundabion,
   angeredsbio = hamta_angeredsbio,
-  goteborgco = hamta_goteborgco,   # sist: dubbletter mot källorna ovan tas bort i uppdatera.R
+  goteborgco = hamta_goteborgco,   # dubbletter mot de egna källorna tas bort i uppdatera.R
+  spelning = hamta_spelning,       # lägst prioritet: dubbletter mot alla andra tas bort i uppdatera.R
   bioroy = hamta_bioroy
 )

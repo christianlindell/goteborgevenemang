@@ -41,10 +41,31 @@ resultat <- purrr::imap(KALLOR, function(fn, namn) {
 
 # Göteborg & Co:s kalender kan innehålla samma konsert som en egen källa;
 # ta bort sådana rader (samma titel och startdatum).
+nyckel <- function(x) paste(tolower(rensa(x$titel)), x$start)
 if (!is.null(resultat$goteborgco)) {
-  nyckel <- function(x) paste(tolower(rensa(x$titel)), x$start)
-  ovriga <- dplyr::bind_rows(resultat[names(resultat) != "goteborgco"])
+  ovriga <- dplyr::bind_rows(resultat[!names(resultat) %in% c("goteborgco", "spelning")])
   resultat$goteborgco <- resultat$goteborgco[!nyckel(resultat$goteborgco) %in% nyckel(ovriga), ]
+}
+
+# spelning.se har lägst prioritet. Där heter konserterna ofta något annat än hos
+# arrangören ("Ebba Forsberg – Hallelujah" / "Ebba Forsberg på Draken Live"),
+# så en rad räknas också som dubblett när scen och startdatum stämmer och
+# titlarna har minst ett ord på fyra bokstäver eller mer gemensamt.
+if (!is.null(resultat$spelning) && nrow(resultat$spelning)) {
+  ovriga <- dplyr::bind_rows(resultat[names(resultat) != "spelning"])
+  ord <- function(t) { w <- strsplit(tolower(t), "[^[:alnum:]]+")[[1]]; w[nchar(w) >= 4] }
+  plats_lik <- function(a, b) {
+    a <- gsub("[^[:alnum:]]", "", tolower(a)); b <- gsub("[^[:alnum:]]", "", tolower(b))
+    nzchar(a) & nzchar(b) & (a == b | startsWith(a, b) | startsWith(b, a))
+  }
+  sp <- resultat$spelning
+  dubblett <- nyckel(sp) %in% nyckel(ovriga) | vapply(seq_len(nrow(sp)), function(i) {
+    o <- ovriga[!is.na(ovriga$start) & ovriga$start == sp$start[i], ]
+    o <- o[plats_lik(o$plats, sp$plats[i]), ]
+    any(vapply(o$titel, function(t) length(intersect(ord(t), ord(sp$titel[i]))) > 0, TRUE))
+  }, TRUE)
+  message("spelning: ", sum(dubblett), " dubbletter borttagna")
+  resultat$spelning <- sp[!dubblett, ]
 }
 
 alla <- dplyr::bind_rows(resultat)
