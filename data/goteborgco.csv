@@ -1,5 +1,6 @@
 "kategori","plats","titel","datum_text","start","slut","lank","status"
 "Konserter","Slottsskogen","Way Out West 2027","12 aug – 14 aug",2027-08-12,2027-08-14,"https://www.wayoutwest.se/tickets/",NA
+"Teater, opera och dans","Gothenburg","West Pride 2027","7 jun – 13 jun",2027-06-07,2027-06-13,"https://www.goteborg.com/evenemang/west-pride/",NA
 "Konserter","Göteborgs domkyrka","Julsång i city","15 dec – 16 dec",2026-12-15,2026-12-16,"https://www.goteborg.com/evenemang/julsang-i-city/",NA
 "Teater, opera och dans","Gothenburg","Vetenskapsfestivalen 2027","22 apr – 25 apr",2027-04-22,2027-04-25,"https://www.goteborg.com/evenemang/vetenskapsfestivalen/",NA
 "Konserter","Lisebergsteatern","The Refreshments – Rock ‘n’ Roll X-mas","12 dec",2026-12-12,2026-12-12,"https://www.liseberg.se/parken/evenemang/alla/the-refreshments-rock-n-roll-x-mas/?activeTab=tab-99719",NA
@@ -26,14 +27,13 @@
 "Teater, opera och dans","Draken Live","Stjärnorna gnistra & glimma på Draken Live","9 dec",2026-12-09,2026-12-09,"https://drakenlive.se/evenemang/stjarnorna-gnistra-glimma/",NA
 "Konserter","Draken Live","No Business Like Show Business","17 apr",2027-04-17,2027-04-17,"https://drakenlive.se/evenemang/no-business-like-show-business/",NA
 "Konserter","Kajskjul 8","Arvingarna – Klart det ska bli jul, igen!","17 dec – 19 dec",2026-12-17,2026-12-19,"https://www.ticketmaster.se/event/1731442642?venueId=1205&amp;brand=se_kajskjul8",NA
-"Konserter","Trädgår’n","Anthems – Julshow på Trädgår’n","3 dec – 18 dec",2026-12-03,2026-12-18,"https://secure.tickster.com/sv/p4tj4k341r4r4d1/selectevent",NA
+"Konserter","Trädgår’n","Anthems – Julshow på Trädgår’n","4 dec – 18 dec",2026-12-04,2026-12-18,"https://secure.tickster.com/sv/p4tj4k341r4r4d1/selectevent",NA
 "Konserter","Filmstudion","Den Svenska Björnstammen","12 dec",2026-12-12,2026-12-12,"https://biljett.unitedtickets.se/event/den-svenska-bjornstammen-regnturne/filmstudion/3631628",NA
 "Konserter","Filmstudion","kentkören Göteborg","5 dec",2026-12-05,2026-12-05,"https://secure.tickster.com/sv/ngew0581zhenk5a/products",NA
 "Konserter","Trädgår’n","Rocknytt Indoor 2027","30 jan",2027-01-30,2027-01-30,"https://secure.tickster.com/sv/fd6myh2fmtr39yu/eventsaleclosed",NA
 "Konserter","Trädgår’n","Kim Wilde – The Singles Tour 2027","12 feb",2027-02-12,2027-02-12,"https://secure.tickster.com/sv/tjxtuj8y9cp18gm/eventsaleclosed",NA
 "Konserter","Trädgår’n","Dansbandsfestival","17 apr",2027-04-17,2027-04-17,"https://secure.tickster.com/sv/u9afvp018u1znwv/products",NA
 "Teater, opera och dans","Draken Live","Thomas Järvheden – Sveriges roligaste julkonsert","18 dec",2026-12-18,2026-12-18,"https://drakenlive.se/evenemang/thomas-jarvheden-sveriges-roligaste-julkonsert/",NA
-"Konserter","Nefertiti","ULD (NO)","3 dec",2026-12-03,2026-12-03,"https://secure.tickster.com/dep49rkl0haxg8j",NA
 "Konserter","Nefertiti","Erik Söderlind & Lars Jansson Quartet","11 dec",2026-12-11,2026-12-11,"https://secure.tickster.com/fgeult7gzfyzkp6",NA
 "Konserter","Lorensbergsteatern","En hyllning till Björn Afzelius – 80 år","7 apr",2027-04-07,2027-04-07,"https://lorensbergsteatern.se/shower/hyllning-bjorn-afzelius",NA
 "Konserter","Kajskjul 8","Eric Gadd","5 dec",2026-12-05,2026-12-05,"https://kajskjul8.se/show/eric-gadd/",NA
@@ -63,7 +63,7 @@
 "Konserter","Göteborgs domkyrka","Domkyrkans julkonserter","19 dec – 19 dec",2026-12-19,2026-12-19,"https://ksbiljettservice.se/",NA
 "Konserter","Göteborgs domkyrka","En glimrande jul","5 dec",2026-12-05,2026-12-05,"https://ksbiljettservice.se",NA
 "Konserter","Nefertiti","GrooveTrain","12 dec",2026-12-12,2026-12-12,"https://secure.tickster.com/2kmvu2ae5bulnb9",NA
-"Konserter","Bananpiren","Terra","3 dec – 4 dec",2026-12-03,2026-12-04,"https://www.ticketmaster.se/event/terra-biljetter/760261972",NA
+"Konserter","Bananpiren","Terra","4 dec",2026-12-04,2026-12-04,"https://www.ticketmaster.se/event/terra-biljetter/760261972",NA
 "Konserter","Carl Johans kyrka","Luciakonserter i Carl Johans kyrka","12 dec – 13 dec",2026-12-12,2026-12-13,"https://billetto.se/e/luciakonsert-i-carl-johans-kyrka-biljetter-2024232?utm_source=organiser&utm_medium=share&utm_campaign=copy_link&utm_content=2024232",NA
 "Konserter","Avenue Parade Street","Luciaparad och körsång på Avenyn","13 dec",2026-12-13,2026-12-13,"https://www.goteborg.com/evenemang/luciaparad-och-korsang-pa-avenyn/",NA
 "Konserter","Draken Live","Orsa spelmän, Tina Ahlin & Bengan Janson","12 mar",2027-03-12,2027-03-12,"https://drakenlive.se/evenemang/orsa-spelman/",NA
@@ -149,6 +149,7 @@
 "Konserter","Musikens Hus & Hängmattan Kök & Bar","The Flower Kings","19 feb",2027-02-19,2027-02-19,"https://secure.tickster.com/sv/wfmpzunmhb31cre/products",NA
 "Konserter","Musikens Hus & Hängmattan Kök & Bar","Roky Ericson Kväll – The Cold Alligators","11 dec",2026-12-11,2026-12-11,"https://secure.tickster.com/sv/cv9vj1wa9te2mx0/products",NA
 "Konserter","Musikens Hus & Hängmattan Kök & Bar","Dundertåget","4 dec",2026-12-04,2026-12-04,"https://secure.tickster.com/sv/jxu6fuky1dr9gf9/yra1b4c00zj5mnj/products",NA
+"Konserter","Nordstan","Luciakonserter i Nordstan","13 dec",2026-12-13,2026-12-13,"https://www.goteborg.com/evenemang/luciakonserter-i-nordstan/",NA
 "Konserter","Nordstan","Disneyinspirerad familjeshow i Nordstan","19 dec",2026-12-19,2026-12-19,"https://www.goteborg.com/evenemang/disneyinspirerad-familjeshow-i-nordstan/",NA
 "Konserter","Trädgår’n","Haaks","19 mar",2027-03-19,2027-03-19,"https://www.tickster.com/se/sv/events/lm8nh4gg29n7l3w/2027-03-19/haaks-live-2027",NA
 "Konserter","Annedalskyrkan","Julkonsert: Ljud av änglasång","19 dec – 19 dec",2026-12-19,2026-12-19,"https://tickets.nortic.se/ticket/event/87741",NA
@@ -183,8 +184,7 @@
 "Konserter","Draken Live","Sven Ingvars – igår, idag, imorgon…igen","11 apr",2027-04-11,2027-04-11,"https://drakenlive.se/evenemang/sven-ingvars-igar-idag-imorgon-igen/",NA
 "Konserter","Nefertiti","Redline 30 år","19 dec",2026-12-19,2026-12-19,"https://secure.tickster.com/97actc33xu6zau0",NA
 "Konserter","Nefertiti","Klyv-Olle Trio","12 feb",2027-02-12,2027-02-12,"https://secure.tickster.com/v4znv6n9xeb4ep0",NA
-"Teater, opera och dans","Teater Trixter","The Last Five Years","3 dec – 12 dec",2026-12-03,2026-12-12,"https://www.kulturpunkten.nu/arrangorer/teater-trixter/",NA
-"Konserter","Musikens Hus & Hängmattan Kök & Bar","Kountrykvintetten Med Ebbot Och Dave","3 dec",2026-12-03,2026-12-03,"https://www.goteborg.com/evenemang/kountrykvintetten-med-ebbot-och-dave/",NA
+"Teater, opera och dans","Teater Trixter","The Last Five Years","4 dec – 12 dec",2026-12-04,2026-12-12,"https://www.kulturpunkten.nu/arrangorer/teater-trixter/",NA
 "Konserter","Musikens Hus & Hängmattan Kök & Bar","Mandalai Lamas + Support","19 feb",2027-02-19,2027-02-19,"https://secure.tickster.com/sv/ggtrtvbhdp1ama0/products",NA
 "Konserter","Musikens Hus & Hängmattan Kök & Bar","City Saints 15 År + Support","23 apr – 24 apr",2027-04-23,2027-04-24,"https://secure.tickster.com/sv/zhpjkfjmhu5p8dt/products",NA
 "Konserter","Bältespännarparken","Vintersång i Bältespännarparken","5 dec – 19 dec",2026-12-05,2026-12-19,"https://www.goteborg.com/evenemang/vintersang-i-baltespannarparken/",NA
@@ -194,4 +194,8 @@
 "Konserter","Universitetsplatsen 1","Luciakonsert med Göteborgs Akademiska Kammarkör","13 dec – 13 dec",2026-12-13,2026-12-13,"https://billet.to/2028199-socialmedia",NA
 "Konserter","Slottsskogen","Kapten Röd i Slottsskogen","4 sep",2027-09-04,2027-09-04,"https://www.tickster.com/se/sv/events/pe8mt2hn6pv2me2/2027-09-04/kapten-rod-slottsskogen-goteborg",NA
 "Konserter","Jacy’z Hotel & Resort","Hardcore Superstar","28 maj",2027-05-28,2027-05-28,"https://www.tickster.com/se/sv/events/gpdvvv1e3bcrb6p/2027-05-28/hardcore-superstar",NA
+"Konserter","Wine Mechanics","Karakou – Live i vineriet","12 feb",2027-02-12,2027-02-12,"https://www.tickster.com/se/sv/events/ky3mpm6k92vrtcu/2027-02-12/karakou-live-i-vineriet-12-2",NA
 "Konserter","Made in Ringön","Ringön Riot Punk Night","5 dec",2026-12-05,2026-12-05,"https://billet.to/2044641-gbgoco",NA
+"Konserter","Liseberg","Shaggy","15 jun",2027-06-15,2027-06-15,"https://secure.tickster.com/sv/wemkzgtftf9w8xu/selectproductgroup",NA
+"Konserter","Liseberg","Meghan Trainor","3 jul",2027-07-03,2027-07-03,"https://secure.tickster.com/sv/8gdj2veyum0d3b5/selectproductgroup",NA
+"Konserter","Liseberg","The Hives","29 jul",2027-07-29,2027-07-29,"https://secure.tickster.com/sv/nunhzba7kfbpcef/selectproductgroup",NA
