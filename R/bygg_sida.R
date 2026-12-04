@@ -1,19 +1,31 @@
 # Bygger den statiska sidan _site/index.html från evenemangstabellen.
 
 # Attributen skrivs inom enkelfnuttar, så ' måste också kodas.
-esc <- function(x) gsub("'", "&#39;", htmltools::htmlEscape(ifelse(is.na(x), "", x)), fixed = TRUE)
+esc <- function(x) {
+  gsub(
+    "'",
+    "&#39;",
+    htmltools::htmlEscape(ifelse(is.na(x), "", x)),
+    fixed = TRUE
+  )
+}
 
 datumkolumn <- function(start, slut, datum_text) {
   # Kort, jämförbar datumruta till vänster; fulltexten visas under titeln.
-  if (is.na(start) || start < Sys.Date()) return("<span class='dag nu'>Nu</span>")
+  if (is.na(start) || start < Sys.Date()) {
+    return("<span class='dag nu'>Nu</span>")
+  }
   dag <- as.integer(format(start, "%d"))
   man <- KORT_MANAD[as.integer(format(start, "%m"))]
   sprintf("<span class='dag'>%d</span><span class='man'>%s</span>", dag, man)
 }
 
 rad_html <- function(r) {
-  status <- if (!is.na(r$status) && nzchar(r$status))
-    sprintf("<span class='status'>%s</span>", esc(r$status)) else ""
+  status <- if (!is.na(r$status) && nzchar(r$status)) {
+    sprintf("<span class='status'>%s</span>", esc(r$status))
+  } else {
+    ""
+  }
   sprintf(
     paste0(
       "<li class='ev' data-kat='%s' data-plats='%s' data-sok='%s'>",
@@ -22,43 +34,86 @@ rad_html <- function(r) {
       "<div class='meta'>%s · %s %s</div></div>",
       "<a class='boka' href='%s' target='_blank' rel='noopener'>%s</a></li>"
     ),
-    esc(r$kategori), esc(r$plats_kort), esc(tolower(paste(r$titel, r$plats))),
+    esc(r$kategori),
+    esc(r$plats_kort),
+    esc(tolower(paste(r$titel, r$plats))),
     datumkolumn(r$start, r$slut, r$datum_text),
-    esc(r$lank), esc(r$titel), esc(r$datum_text), esc(r$plats), status, esc(r$lank),
+    esc(r$lank),
+    esc(r$titel),
+    esc(r$datum_text),
+    esc(r$plats),
+    status,
+    esc(r$lank),
     if (r$kategori == QUIZ) "Mer info" else "Biljetter"
   )
 }
 
 # `scener`: tabell scen/lat/lng för kartfliken (se R/karta.R).
-bygg_sida <- function(ev, varningar, fil, uppdaterad = Sys.time(), scener = las_scener()) {
+bygg_sida <- function(
+  ev,
+  varningar,
+  fil,
+  uppdaterad = Sys.time(),
+  scener = las_scener()
+) {
   ev$plats_kort <- sub("\\s*\\(.*$|,.*$", "", ev$plats)
   ev <- ev[order(ev$kategori, !is.na(ev$start), ev$start, ev$titel), ]
   kategorier <- c(TEATER, KONSERT, FILM, QUIZ)
   platser <- sort(unique(ev$plats_kort))
 
-  sektioner <- vapply(kategorier, function(k) {
-    del <- ev[ev$kategori == k, ]
-    if (!nrow(del)) return("")
-    rader <- vapply(seq_len(nrow(del)), function(i) rad_html(del[i, ]), "")
-    # Filmstaden spärrar automatiska anrop (Cloudflare), så den får bara en länk.
-    tips <- if (k == FILM) paste0(
-      "<p class='tips'>Filmstadens biografer finns inte med i listan. Se deras program på ",
-      "<a href='https://www.filmstaden.se/goteborg/' target='_blank' rel='noopener'>filmstaden.se</a>.</p>"
-    ) else ""
-    sprintf("<section data-kat='%s'><h2>%s <span class='antal'>%d</span></h2>%s<ul>%s</ul></section>",
-            esc(k), esc(k), nrow(del), tips, paste(rader, collapse = "\n"))
-  }, "")
+  sektioner <- vapply(
+    kategorier,
+    function(k) {
+      del <- ev[ev$kategori == k, ]
+      if (!nrow(del)) {
+        return("")
+      }
+      rader <- vapply(seq_len(nrow(del)), function(i) rad_html(del[i, ]), "")
+      # Filmstaden spärrar automatiska anrop (Cloudflare), så den får bara en länk.
+      tips <- if (k == FILM) {
+        paste0(
+          "<p class='tips'>Filmstadens biografer finns inte med i listan. Se deras program på ",
+          "<a href='https://www.filmstaden.se/goteborg/' target='_blank' rel='noopener'>filmstaden.se</a>.</p>"
+        )
+      } else {
+        ""
+      }
+      sprintf(
+        "<section data-kat='%s'><h2>%s <span class='antal'>%d</span></h2>%s<ul>%s</ul></section>",
+        esc(k),
+        esc(k),
+        nrow(del),
+        tips,
+        paste(rader, collapse = "\n")
+      )
+    },
+    ""
+  )
 
-  varn <- if (length(varningar)) sprintf(
-    "<div class='varning'><strong>Kunde inte uppdateras i dag:</strong> %s. Visar senast hämtade uppgifter.</div>",
-    esc(paste(varningar, collapse = ", "))) else ""
+  varn <- if (length(varningar)) {
+    sprintf(
+      "<div class='varning'><strong>Kunde inte uppdateras i dag:</strong> %s. Visar senast hämtade uppgifter.</div>",
+      esc(paste(varningar, collapse = ", "))
+    )
+  } else {
+    ""
+  }
 
   knappar <- paste0(
     "<button class='chip aktiv' data-filter='alla'>Alla</button>",
-    paste(sprintf("<button class='chip' data-filter='%s'>%s</button>", esc(kategorier), esc(kategorier)), collapse = "")
+    paste(
+      sprintf(
+        "<button class='chip' data-filter='%s'>%s</button>",
+        esc(kategorier),
+        esc(kategorier)
+      ),
+      collapse = ""
+    )
   )
-  val <- paste0("<option value=''>Alla scener</option>",
-                paste(sprintf("<option>%s</option>", esc(platser)), collapse = ""))
+  val <- paste0(
+    "<option value=''>Alla scener</option>",
+    paste(sprintf("<option>%s</option>", esc(platser)), collapse = "")
+  )
 
   # Kartdata: en post per scen med position, dess huvudkategori och evenemang.
   sc <- scener[!is.na(scener$lat) & scener$scen %in% platser, ]
@@ -66,14 +121,31 @@ bygg_sida <- function(ev, varningar, fil, uppdaterad = Sys.time(), scener = las_
     d <- ev[ev$plats_kort == sc$scen[i], ]
     d <- d[order(is.na(d$start), d$start), ]
     huvud <- names(sort(table(d$kategori), decreasing = TRUE))[1]
-    list(n = sc$scen[i], lat = sc$lat[i], lng = sc$lng[i], k = match(huvud, kategorier) - 1,
-         ev = lapply(seq_len(nrow(d)), function(j)
-           list(t = d$titel[j], d = ifelse(is.na(d$datum_text[j]), "", d$datum_text[j]), l = d$lank[j])))
+    list(
+      n = sc$scen[i],
+      lat = sc$lat[i],
+      lng = sc$lng[i],
+      k = match(huvud, kategorier) - 1,
+      ev = lapply(seq_len(nrow(d)), function(j) {
+        list(
+          t = d$titel[j],
+          d = ifelse(is.na(d$datum_text[j]), "", d$datum_text[j]),
+          l = d$lank[j]
+        )
+      })
+    )
   })
   utan_position <- setdiff(platser, sc$scen)
-  kartjson <- gsub("</", "<\\/", jsonlite::toJSON(
-    list(kat = kategorier, scener = kartposter, utan = length(utan_position)),
-    auto_unbox = TRUE, digits = 6), fixed = TRUE)
+  kartjson <- gsub(
+    "</",
+    "<\\/",
+    jsonlite::toJSON(
+      list(kat = kategorier, scener = kartposter, utan = length(utan_position)),
+      auto_unbox = TRUE,
+      digits = 6
+    ),
+    fixed = TRUE
+  )
 
   tid <- format(uppdaterad, "%Y-%m-%d %H:%M", tz = "Europe/Stockholm")
   html <- paste0(
@@ -86,30 +158,49 @@ bygg_sida <- function(ev, varningar, fil, uppdaterad = Sys.time(), scener = las_
     "<title>På scen i Göteborg</title>",
     "<link rel='stylesheet' href='https://unpkg.com/leaflet@1.9.4/dist/leaflet.css' ",
     "integrity='sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=' crossorigin=''>",
-    "<style>", CSS, "</style></head><body>",
+    "<style>",
+    CSS,
+    "</style></head><body>",
     "<header><h1>På scen i Göteborg</h1>",
     "<p class='ingress'>Teater, konserter, film och pubquiz – med länkar till biljettbokningen. ",
-    "Uppdateras automatiskt varje natt. Senast: ", tid, ".</p></header>",
+    "Uppdateras automatiskt varje natt. Senast: ",
+    tid,
+    ".</p></header>",
     varn,
     "<nav class='flikar'><button class='flik aktiv' data-flik='lista'>Lista</button>",
     "<button class='flik' data-flik='karta'>Karta</button></nav>",
     "<div id='listvy'>",
-    "<div class='filter'>", knappar,
-    "<select id='plats'>", val, "</select>",
+    "<div class='filter'>",
+    knappar,
+    "<select id='plats'>",
+    val,
+    "</select>",
     "<input id='sok' type='search' placeholder='Sök titel eller scen'></div>",
-    "<main>", paste(sektioner, collapse = "\n"), "<p id='tomt' hidden>Inga träffar.</p></main>",
+    "<main>",
+    paste(sektioner, collapse = "\n"),
+    "<p id='tomt' hidden>Inga träffar.</p></main>",
     "</div>",
     "<div id='kartvy' hidden><aside class='scenval'>",
     "<div class='valknappar'><button class='chip' id='valj-alla'>Alla</button>",
     "<button class='chip' id='valj-inga'>Inga</button></div>",
     "<div id='scenlista'></div><p class='tips' id='utan'></p></aside>",
     "<div id='karta'></div></div>",
-    "<footer>Källor: ", paste(sprintf("<a href='%s'>%s</a>", KALLLANKAR, names(KALLLANKAR)), collapse = " · "),
+    "<footer>Källor: ",
+    paste(
+      sprintf("<a href='%s'>%s</a>", KALLLANKAR, names(KALLLANKAR)),
+      collapse = " · "
+    ),
     ". Datum och biljettläge kan ändras – kontrollera alltid på arrangörens sida. ",
-    "Karta: © <a href='https://www.openstreetmap.org/copyright'>OpenStreetMap</a>.</footer>",
+    "Karta: © <a href='https://www.openstreetmap.org/copyright'>OpenStreetMap</a>, ",
+    "kartbilder från <a href='https://www.openstreetmap.fr/'>OpenStreetMap France</a>.</footer>",
     "<script src='https://unpkg.com/leaflet@1.9.4/dist/leaflet.js' ",
     "integrity='sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=' crossorigin=''></script>",
-    "<script>const KARTA=", kartjson, ";", JS, KARTJS, "</script></body></html>"
+    "<script>const KARTA=",
+    kartjson,
+    ";",
+    JS,
+    KARTJS,
+    "</script></body></html>"
   )
   dir.create(dirname(fil), showWarnings = FALSE, recursive = TRUE)
   writeLines(html, fil, useBytes = TRUE)
@@ -222,7 +313,7 @@ g.checked=n===sc.length;g.indeterminate=n>0&&n<sc.length});spara()}
 function startaKarta(){if(karta)return;
 if(!window.L){document.getElementById('karta').innerHTML=`<p class='tips' style='padding:20px'>Kartan kunde inte laddas.</p>`;return}
 karta=L.map('karta').setView([57.70,11.97],12);
-L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(karta);
+L.tileLayer('https://{s}.tile.openstreetmap.fr/osmfr/{z}/{x}/{y}.png',{maxZoom:18,subdomains:'abc',attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>, kartbilder från <a href="https://www.openstreetmap.fr/">OSM France</a>'}).addTo(karta);
 KARTA.scener.forEach((s,i)=>{mark[i]=L.circleMarker([s.lat,s.lng],{radius:8,color:'#fff',weight:2,fillColor:FARG[s.k],fillOpacity:.9}).bindPopup(popup(s,i),{maxWidth:320}).bindTooltip(s.n)});
 rita();const syns=mark.filter((m,i)=>valda.has(KARTA.scener[i].n));
 if(syns.length)karta.fitBounds(L.featureGroup(syns).getBounds(),{padding:[30,30],maxZoom:14})}
