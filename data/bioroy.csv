@@ -9,7 +9,7 @@
 "Film","Bio Roy","Party Along: Mamma Mia!","12 maj",2027-05-12,2027-05-12,"https://www.bioroy.se/program/party-along-mamma-mia",NA
 "Film","Bio Roy","Balett: Nötknäpparen","9 dec",2026-12-09,2026-12-09,"https://www.bioroy.se/program/balett-notknapparen",NA
 "Film","Bio Roy","The Holdovers","23 dec",2026-12-23,2026-12-23,"https://www.bioroy.se/program/the-holdovers",NA
-"Film","Bio Roy","Amelie från Montmartre","4 dec",2026-12-04,2026-12-04,"https://www.bioroy.se/program/amelie-fran-montmartre",NA
+"Film","Bio Roy","Amelie från Montmartre","Kommer snart",NA,NA,"https://www.bioroy.se/program/amelie-fran-montmartre",NA
 "Film","Bio Roy","Twin Peaks: Fire Walk With Me","24 feb",2027-02-24,2027-02-24,"https://www.bioroy.se/program/twin-peaks-fire-walk-with-me",NA
 "Film","Bio Roy","Sing Along: The Nightmare Before Christmas","Kommer snart",NA,NA,"https://www.bioroy.se/program/sing-along-the-nightmare-before-christmas",NA
 "Film","Bio Roy","Sing Along: Bohemian Rhapsody","13 mar",2027-03-13,2027-03-13,"https://www.bioroy.se/program/sing-along-bohemian-rhapsody",NA
@@ -37,7 +37,7 @@
 "Film","Bio Roy","Look Back","Premiär 19 feb 2027",2027-02-19,NA,"https://www.bioroy.se/program/look-back",NA
 "Film","Bio Roy","Fatherland","7 dec",2026-12-07,2026-12-07,"https://www.bioroy.se/program/fatherland",NA
 "Film","Bio Roy","Behemoth","9 jan",2027-01-09,2027-01-09,"https://www.bioroy.se/program/behemoth",NA
-"Film","Bio Roy","Jönssonligan & Wall Enberg","4 dec – 19 dec",2026-12-04,2026-12-19,"https://www.bioroy.se/program/jonssonligan-wall-enberg",NA
+"Film","Bio Roy","Jönssonligan & Wall Enberg","5 dec – 19 dec",2026-12-05,2026-12-19,"https://www.bioroy.se/program/jonssonligan-wall-enberg",NA
 "Film","Bio Roy","Dune: Part Three","15 dec",2026-12-15,2026-12-15,"https://www.bioroy.se/program/dune-part-three",NA
 "Film","Bio Roy","Den älskade","18 dec – 21 dec",2026-12-18,2026-12-21,"https://www.bioroy.se/program/den-alskade",NA
 "Film","Bio Roy","André Rieu - Let it Snow","15 dec – 19 dec",2026-12-15,2026-12-19,"https://www.bioroy.se/program/andre-rieu-let-it-snow",NA
@@ -66,17 +66,17 @@
 "Film","Bio Roy","Woman Unknown","Premiär 19 feb 2027",2027-02-19,NA,"https://www.bioroy.se/program/woman-unknown",NA
 "Film","Bio Roy","The Debut","6 jan",2027-01-06,2027-01-06,"https://www.bioroy.se/program/the-debut",NA
 "Film","Bio Roy","Hösten med Göran","25 dec – 28 dec",2026-12-25,2026-12-28,"https://www.bioroy.se/program/hosten-med-goran",NA
-"Film","Bio Roy","Dubbelfel","4 dec – 8 dec",2026-12-04,2026-12-08,"https://www.bioroy.se/program/dubbelfel",NA
+"Film","Bio Roy","Dubbelfel","8 dec",2026-12-08,2026-12-08,"https://www.bioroy.se/program/dubbelfel",NA
 "Film","Bio Roy","Pavarotti 90 - The Man Who Moved the World","5 dec – 18 dec",2026-12-05,2026-12-18,"https://www.bioroy.se/program/pavarotti-90-the-man-who-moved-the-world",NA
 "Film","Bio Roy","Primetime","5 jan",2027-01-05,2027-01-05,"https://www.bioroy.se/program/primetime",NA
 "Film","Bio Roy","Wildwood","5 jan",2027-01-05,2027-01-05,"https://www.bioroy.se/program/wildwood",NA
 "Film","Bio Roy","The History of Concrete","9 jan",2027-01-09,2027-01-09,"https://www.bioroy.se/program/the-history-of-concrete",NA
 "Film","Bio Roy","The Christophers","6 dec – 16 dec",2026-12-06,2026-12-16,"https://www.bioroy.se/program/the-christophers",NA
 "Film","Bio Roy","I Play Rocky","18 dec",2026-12-18,2026-12-18,"https://www.bioroy.se/program/i-play-rocky",NA
-"Film","Bio Roy","You Can See Everything","4 dec – 6 jan",2026-12-04,2027-01-06,"https://www.bioroy.se/program/you-can-see-everything",NA
+"Film","Bio Roy","You Can See Everything","17 dec – 6 jan",2026-12-17,2027-01-06,"https://www.bioroy.se/program/you-can-see-everything",NA
 "Film","Bio Roy","National Theatre: Hay Fever","7 mar",2027-03-07,2027-03-07,"https://www.bioroy.se/program/national-theatre-hay-fever",NA
 "Film","Bio Roy","Valter Nilsson & Stigberget - Live på Bananpiren","7 dec – 27 dec",2026-12-07,2026-12-27,"https://www.bioroy.se/program/valter-nilsson-stigberget-live-pa-bananpiren",NA
-"Film","Bio Roy","La Bola Negra","Premiär 22 jan 2027",2027-01-22,NA,"https://www.bioroy.se/program/la-bola-negra",NA
+"Film","Bio Roy","La Bola Negra","14 jan",2027-01-14,2027-01-14,"https://www.bioroy.se/program/la-bola-negra",NA
 "Film","Bio Roy","Elsinore","Premiär 26 feb 2027",2027-02-26,NA,"https://www.bioroy.se/program/elsinore",NA
 "Film","Bio Roy","Everybody Digs Bill Evans","Premiär 12 feb 2027",2027-02-12,NA,"https://www.bioroy.se/program/everybody-digs-bill-evans",NA
 "Film","Bio Roy","Ink","Premiär 22 jan 2027",2027-01-22,NA,"https://www.bioroy.se/program/ink",NA
@@ -100,3 +100,5 @@
 "Film","Bio Roy","An American Werewolf in London","5 jan",2027-01-05,2027-01-05,"https://www.bioroy.se/program/an-american-werewolf-in-london",NA
 "Film","Bio Roy","Everytime","28 jan",2027-01-28,2027-01-28,"https://www.bioroy.se/program/everytime",NA
 "Film","Bio Roy","Begotten","17 mar",2027-03-17,2027-03-17,"https://www.bioroy.se/program/begotten",NA
+"Film","Bio Roy","Heaven's Gate","9 maj",2027-05-09,2027-05-09,"https://www.bioroy.se/program/heavens-gate",NA
+"Film","Bio Roy","The Adventures of Prince Achmed","22 maj",2027-05-22,2027-05-22,"https://www.bioroy.se/program/the-adventures-of-prince-achmed",NA

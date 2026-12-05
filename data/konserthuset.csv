@@ -1,9 +1,9 @@
 "kategori","plats","titel","datum_text","start","slut","lank","status"
-"Konserter","Konserthuset","The Gothenburg Sound","4, 5 dec",2026-12-04,2026-12-05,"https://www.gso.se/program/konserter/the-gothenburg-sound/","Utsålt!"
-"Konserter","Konserthuset","Julkonserten Änglaljus","4, 10 dec",2026-12-04,2026-12-10,"https://www.gso.se/program/konserter/julkonserten-anglaljus/",NA
 "Konserter","Konserthuset","Fikastråket","5 dec 11.00",2026-12-05,2026-12-05,"https://www.gso.se/program/konserter/fikastraket-2026-2027-3/","Utsålt!"
+"Konserter","Konserthuset","The Gothenburg Sound","5 dec 19.00",2026-12-05,2026-12-05,"https://www.gso.se/program/konserter/the-gothenburg-sound/","Utsålt!"
 "Konserter","Konserthuset","Mozart & Beethoven på nära håll","6 dec 18.00",2026-12-06,2026-12-06,"https://www.gso.se/program/konserter/mozart-och-beethoven-pa-nara-hall/","Utsålt!"
 "Konserter","Konserthuset","Vinterorgel med Johannes Landgren","6 dec 18.00",2026-12-06,2026-12-06,"https://www.gso.se/program/konserter/vinterorgel-med-johannes-landgren/",NA
+"Konserter","Konserthuset","Julkonserten Änglaljus","10 dec 19.00",2026-12-10,2026-12-10,"https://www.gso.se/program/konserter/julkonserten-anglaljus/",NA
 "Konserter","Konserthuset","Víkingur Ólafsson och Manfred Honeck","10, 11 dec",2026-12-10,2026-12-11,"https://www.gso.se/program/konserter/https-www-gso-se-program-konserter-vikingur-olafsson-herbert-blomstedt/",NA
 "Konserter","Konserthuset","Lucia Oriental 2026","11 dec 20.00",2026-12-11,2026-12-11,"https://www.gso.se/program/konserter/lucia-oriental-2026/",NA
 "Konserter","Konserthuset","Víkingur Ólafsson spelar Bach & Beethoven","12 dec 15.00",2026-12-12,2026-12-12,"https://www.gso.se/program/konserter/vikingur-olafsson-spelar-bach-och-beethoven/",NA
@@ -12,7 +12,7 @@
 "Konserter","Konserthuset","Magnus Carlsson - Änglarnas tid","15 dec 19.00",2026-12-15,2026-12-15,"https://www.gso.se/program/konserter/anglarnas-tid/",NA
 "Konserter","Konserthuset","Magnus Betnér - Mellan oss","16 dec, 15 maj",2026-12-16,2027-05-15,"https://www.gso.se/program/konserter/magnus-betner-mellan-oss/",NA
 "Konserter","Konserthuset","En Strålande Jul – älskade julsånger från förr och nu","17 dec 19.00",2026-12-17,2026-12-17,"https://www.gso.se/program/konserter/en-stralande-jul-alskade-julsanger-fran-forr-och-nu-2/",NA
-"Konserter","Konserthuset","Ein deutsches Requiem","17, 18 dec",2026-12-17,2026-12-18,"https://www.gso.se/program/konserter/ein-deutsches-requiem/","Utsålt!"
+"Konserter","Konserthuset","Ein deutsches Requiem","17, 18 dec",2026-12-17,2026-12-18,"https://www.gso.se/program/konserter/ein-deutsches-requiem/",NA
 "Konserter","Konserthuset","Vinterkväll med Sabina Ddumba","18 dec 19.30",2026-12-18,2026-12-18,"https://www.gso.se/program/konserter/vinterkvall-med-sabina-ddumba/",NA
 "Konserter","Konserthuset","Alfons Åberg firar jul","19 dec",2026-12-19,2026-12-19,"https://www.gso.se/program/konserter/alfons-aberg-firar-jul-2/",NA
 "Konserter","Konserthuset","EMD – Välkommen hem 2026","19 dec 20.00",2026-12-19,2026-12-19,"https://www.gso.se/program/konserter/e-m-d-valkommen-hem-2026/",NA
@@ -39,7 +39,7 @@
 "Konserter","Konserthuset","Skolkonsert: Relaxed Performance","5 feb 13.00",2027-02-05,2027-02-05,"https://www.gso.se/program/konserter/skolkonsert-relaxed-performance-2026-2027/","Utsålt!"
 "Konserter","Konserthuset","Swedish National Orchestra Academy","5 feb 18.00",2027-02-05,2027-02-05,"https://www.gso.se/program/konserter/swedish-national-orchestra-academy-2026-2027-2/",NA
 "Konserter","Konserthuset","Relaxed Performance","6 feb 13.00",2027-02-06,2027-02-06,"https://www.gso.se/program/konserter/relaxed-performance-2026-2027-2/",NA
-"Konserter","Konserthuset","The Dire Straits Experience - Hand Upon The Lever World Tour 2027","6 feb 20.00",2027-02-06,2027-02-06,"https://www.gso.se/program/konserter/the-dire-straits-experience-hand-upon-the-lever-2027-world-tour/",NA
+"Konserter","Konserthuset","The Dire Straits Experience - Hand Upon The Lever World Tour 2027","6 feb 20.00",2027-02-06,2027-02-06,"https://www.gso.se/program/konserter/the-dire-straits-experience-hand-upon-the-lever-2027-world-tour/","Utsålt!"
 "Konserter","Konserthuset","Georgian National Ballet Sukhishvili","7 feb 19.00",2027-02-07,2027-02-07,"https://www.gso.se/program/konserter/georgian-national-ballet-sukhishvili/",NA
 "Konserter","Konserthuset","Bach Jazz","8 feb 19.00",2027-02-08,2027-02-08,"https://www.gso.se/program/konserter/bach-jazz/","Utsålt!"
 "Konserter","Konserthuset","Pekka Kuusisto i Sibelius violinkonsert","10, 11 feb",2027-02-10,2027-02-11,"https://www.gso.se/program/konserter/pekka-kuusisto-i-sibelius-violinkonsert/",NA
@@ -59,6 +59,7 @@
 "Konserter","Konserthuset","Iskallt med Terje Isungset Ice Quartet","26 feb 19.00",2027-02-26,2027-02-26,"https://www.gso.se/program/konserter/iskallt-med-terje-isungset-ice-quartet/",NA
 "Konserter","Konserthuset","Fikastråket","27 feb 11.00",2027-02-27,2027-02-27,"https://www.gso.se/program/konserter/fikastraket-2026-2027-4/",NA
 "Konserter","Konserthuset","The Tallest Man on Earth – Just Beyond Endless Mountain","27 feb 19.00",2027-02-27,2027-02-27,"https://www.gso.se/program/konserter/the-tallest-man-on-earth-just-beyond-endless-mountain/","Utsålt!"
+"Konserter","Konserthuset","M.A.N. – The Story of Us | Ettårsjubileum","28 feb 12.00",2027-02-28,2027-02-28,"https://www.gso.se/program/konserter/m-a-n-the-story-of-us-ettarsjubileum/",NA
 "Konserter","Konserthuset","Klassisk AW: La voix humaine","3 mar 18.00",2027-03-03,2027-03-03,"https://www.gso.se/program/konserter/klassisk-aw-la-voix-humaine/",NA
 "Konserter","Konserthuset","La voix humaine & Metamorfoser","4 mar 19.00",2027-03-04,2027-03-04,"https://www.gso.se/program/konserter/la-voix-humaine-metamorfoser/",NA
 "Konserter","Konserthuset","Bröderna Johansson spelar Jan Johansson","5 mar 19.30",2027-03-05,2027-03-05,"https://www.gso.se/program/konserter/broderna-johansson-spelar-jan-johansson/",NA
