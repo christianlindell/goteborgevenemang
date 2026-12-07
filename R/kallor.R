@@ -1146,41 +1146,31 @@ spelning_sida <- function(nr) {
     httr2::req_retry(max_tries = 3) |>
     httr2::req_perform() |>
     httr2::resp_body_string()
+  # Varje konsert börjar med {id:"...",slug:"...". Fälten läses var för sig
+  # inom konsertens del av texten (fram till nästa konsert), så att fältens
+  # ordning och nya fält (listenSpotifyId och runCount tillkom i dec 2026)
+  # inte spelar någon roll. Ett fält som saknas eller är null blir NA.
   str <- '"((?:[^"\\\\]|\\\\.)*)"'
-  m <- stringr::str_match_all(
-    txt,
-    paste0(
-      '\\{id:"[^"]+",slug:',
-      str,
-      ',title:',
-      str,
-      ',eventDate:',
-      str,
-      ',ticketUrl:(?:null|',
-      str,
-      '),status:"([a-z_]+)",venueTimezone:[^,]+,dateOnly:(true|false)',
-      '.{0,800}?stockLevel:(?:null|"([a-z_]+)").{0,200}?venue:\\{name:',
-      str,
-      ',slug:"([^"]*)",city:(?:null|',
-      str,
-      '),parentName:(?:null|',
-      str,
-      ')'
-    )
-  )[[1]]
+  start <- stringr::str_locate_all(txt, '\\{id:"[^"]+",slug:"')[[1]][, 1]
+  slut <- c(start[-1] - 1, nchar(txt))[seq_along(start)]
+  bitar <- if (length(start)) substring(txt, start, pmin(slut, start + 4000)) else character()
+  falt <- function(x, monster) stringr::str_match(x, monster)[, 2]
+  # Scenen ligger i ett eget objekt, venue:{name:...,slug:...,city:...}.
+  scen <- falt(bitar, "venue:(\\{[^{}]*\\})")
   df <- tibble::tibble(
-    slug = m[, 2],
-    titel = js_strang(m[, 3]),
-    tid = m[, 4],
-    biljett = js_strang(m[, 5]),
-    status = m[, 6],
-    bara_dag = m[, 7] == "true",
-    lager = m[, 8],
-    plats = js_strang(m[, 9]),
-    scen_slug = m[, 10],
-    ort = js_strang(m[, 11]),
-    huvudscen = js_strang(m[, 12])
+    slug = falt(bitar, paste0('^\\{id:"[^"]+",slug:', str)),
+    titel = js_strang(falt(bitar, paste0(",title:", str))),
+    tid = falt(bitar, paste0(",eventDate:", str)),
+    biljett = js_strang(falt(bitar, paste0(",ticketUrl:", str))),
+    status = falt(bitar, ',status:"([a-z_]+)"'),
+    bara_dag = falt(bitar, ",dateOnly:(true|false)") %in% "true",
+    lager = falt(bitar, ',stockLevel:"([a-z_]+)"'),
+    plats = js_strang(falt(scen, paste0("[{,]name:", str))),
+    scen_slug = falt(scen, '[{,]slug:"([^"]*)"'),
+    ort = js_strang(falt(scen, paste0("[{,]city:", str))),
+    huvudscen = js_strang(falt(scen, paste0("[{,]parentName:", str)))
   )
+  df <- df[!is.na(df$slug) & !is.na(df$tid) & !is.na(df$plats), ]
   # En scen inne i en annan ("Stora Scen" i Musikens Hus) skrivs
   # "Musikens Hus (Stora Scen)", som Pustervik; kartan använder namnet före parentesen.
   under <- !is.na(df$huvudscen) & nzchar(df$huvudscen)
@@ -1199,7 +1189,8 @@ hamta_spelning <- function(max_sidor = 40) {
     if (!nrow(s) || !isTRUE(attr(s, "fler"))) break
   }
   df <- dplyr::bind_rows(sidor)
-  df <- df[!duplicated(df$slug) & df$status == "scheduled", ]
+  # Konserter utan status (oftast utan biljettlänk) tas inte med, som förut.
+  df <- df[!duplicated(df$slug) & df$status %in% "scheduled", ]
   # Scenernas slugs sparas för kartan (scen_koordinater() i karta.R), som
   # hämtar positionen från scenens sida på spelning.se.
   k <- df[!duplicated(kort_plats(df$plats)), ]
