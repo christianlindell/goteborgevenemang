@@ -73,7 +73,7 @@
 "Konserter","Folkteatern (Lilla scenen)","Tenniscoats (JP) + Tape (SE)","14 maj",2027-05-14,2027-05-14,"https://biljetter.folkteatern.se/sv/buyingflow/tickets/34171/138269/",NA
 "Teater, opera och dans","Folkteatern (Lilla scenen)","Vildhundar","18, 19 och 20 mar",2027-03-18,2027-03-20,"https://www.folkteatern.se/events/vildhundar",NA
 "Teater, opera och dans","Folkteatern (Lilla scenen)","Welcome to the Meatlife","25 och 26 feb",2027-02-25,2027-02-26,"https://www.folkteatern.se/events/welcome-to-the-meatlife-feb-2027",NA
-"Teater, opera och dans","Backa Teater","Cross","10 och 15 dec",2026-12-10,2026-12-15,"https://ticketsbacka.stadsteatern.goteborg.se/sv/buyingflow/tickets/30564/",NA
+"Teater, opera och dans","Backa Teater","Cross","15 dec",2026-12-15,2026-12-15,"https://ticketsbacka.stadsteatern.goteborg.se/sv/buyingflow/tickets/30564/",NA
 "Teater, opera och dans","Backa Teater","Dr Rönnerstrands Metod","16 dec",2026-12-16,2026-12-16,"https://ticketsbacka.stadsteatern.goteborg.se/sv/buyingflow/tickets/30568/",NA
 "Teater, opera och dans","Backa Teater","1984","18, 19 och 23 feb",2027-02-18,2027-02-23,"https://ticketsbacka.stadsteatern.goteborg.se/sv/buyingflow/tickets/32342/",NA
 "Teater, opera och dans","Backa Teater","Om Tyranni","4, 5 och 9 mar",2027-03-04,2027-03-09,"https://ticketsbacka.stadsteatern.goteborg.se/sv/buyingflow/tickets/32420/",NA
@@ -93,10 +93,14 @@
 "Konserter","Partille Arena","Manowar","15 mars - 14 mars",2027-03-14,2027-03-15,"https://www.partillearena.se/event/manowar/",NA
 "Konserter","Partille Arena","Viking - A Live Action Musical","29 jan.",2027-01-29,2027-01-29,"https://www.partillearena.se/event/viking-a-live-action-musical/",NA
 "Pubquiz","Restaurang Olivedal, Ranängsgatan 8","Quiz på Restaurang Olivedal","Tisdagar, 19.00 (startar 4 november)",2026-12-15,NA,"https://olivedal.se/quiz-goteborg/","Återkommande"
+"Pubquiz","Kellys, Andra långgatan 28","Quiz på Kellys","Onsdagar och söndagar, 19.00",2026-12-13,NA,"https://www.facebook.com/kellysgbg","Återkommande"
 "Pubquiz","Brygg, Vasaplatsen 2","Quiz på Brygg","Tisdagar, 19.00",2026-12-15,NA,"https://www.vasabrygg.se/","Återkommande"
 "Pubquiz","Jerntorgets Brygghus, Järntorget 4","Quiz på Jerntorgets Brygghus","Torsdagar, 19.00",2026-12-10,NA,"https://www.goteborg.com/guider/quizkvallar-i-goteborg","Återkommande"
+"Pubquiz","Grace Sports Bar, Kungsportsavenyen 9","Quiz på Grace Sports Bar","Onsdagar, 18.30",2026-12-16,NA,"https://www.gracesportsbar.se/quiz","Återkommande"
 "Pubquiz","Notting Hill, Nordhemsgatan 19A","Quiz på Notting Hill","Allmänbildning på tisdagar, 19.00 och musik på söndagar, 18.00",2026-12-13,NA,"https://www.nottinghill.se/","Återkommande"
 "Pubquiz","Nordic Sportsbar, Mölndalsvägen 95","Quiz på Nordic Sportsbar","Sista tisdagen i månaden, 19.00",2026-12-29,NA,"https://nordicsportsbar.se/quiz-goteborg/","Återkommande"
+"Pubquiz","Papa Mastani, Linnégatan 5","Quiz på Papa Mastani","Onsdag, 19.00",2026-12-16,NA,"https://papamastani.se/quiz","Återkommande"
+"Pubquiz","Kville Biljard Bar & Kök, Kvilletorget 2","Quiz på Kville Biljard Bar & Kök","Onsdag och fredag, 19.00",2026-12-11,NA,"https://kvillebiljard.se/","Återkommande"
 "Teater, opera och dans","GöteborgsOperan (Stora scenen)","See you Sunday & We made a mess (dans)","29 nov. — 10 dec. 2026",2026-11-29,2026-12-10,"https://www.opera.se/forestallningar/sasong-2026-2027/see-you-sunday-we-made-a-mess/",NA
 "Teater, opera och dans","GöteborgsOperan (Stora scenen)","Wicked (musikal)","03 dec. 2026 — 27 mars 2027",2026-12-03,2027-03-27,"https://www.opera.se/forestallningar/sasong-2026-2027/wicked/",NA
 "Konserter","GöteborgsOperan (GöteborgsOperans foajé)","Kammarkonserter (konsert)","05 dec. 2026 — 07 mars 2027",2026-12-05,2027-03-07,"https://www.opera.se/forestallningar/sasong-2026-2027/kammarkonserter/",NA
@@ -118,8 +122,8 @@
 "Teater, opera och dans","GöteborgsOperan (Lilla scenen)","Upptäck opera: Barberaren (barn & unga)","09 — 16 maj 2027",2027-05-09,2027-05-16,"https://www.opera.se/forestallningar/sasong-2026-2027/upptack-opera-barberaren/",NA
 "Teater, opera och dans","GöteborgsOperan (Lilla scenen)","Vägval (barn & unga)","22 — 23 maj 2027",2027-05-22,2027-05-23,"https://www.opera.se/forestallningar/sasong-2026-2027/vagval/",NA
 "Teater, opera och dans","Göteborgs Stadsteater (Stora Scen)","Trettondagsafton","17 dec – 5 jan",2026-12-17,2027-01-05,"https://tickets.stadsteatern.goteborg.se/sv/buyingflow/tickets/30512/",NA
-"Teater, opera och dans","Göteborgs Stadsteater (Lilla Scen)","V.D.","9 dec – 30 jan",2026-12-09,2027-01-30,"https://tickets.stadsteatern.goteborg.se/sv/buyingflow/tickets/30513/",NA
-"Teater, opera och dans","Göteborgs Stadsteater (Stora Scen)","Livet är underbart!","9 dec – 13 mar",2026-12-09,2027-03-13,"https://tickets.stadsteatern.goteborg.se/sv/buyingflow/tickets/30514/",NA
+"Teater, opera och dans","Göteborgs Stadsteater (Lilla Scen)","V.D.","10 dec – 30 jan",2026-12-10,2027-01-30,"https://tickets.stadsteatern.goteborg.se/sv/buyingflow/tickets/30513/",NA
+"Teater, opera och dans","Göteborgs Stadsteater (Stora Scen)","Livet är underbart!","10 dec – 13 mar",2026-12-10,2027-03-13,"https://tickets.stadsteatern.goteborg.se/sv/buyingflow/tickets/30514/",NA
 "Teater, opera och dans","Göteborgs Stadsteater (Studion)","Edward Albees Vem är rädd för Virginia Woolf?","11 dec – 13 feb",2026-12-11,2027-02-13,"https://tickets.stadsteatern.goteborg.se/sv/buyingflow/tickets/30516/",NA
 "Teater, opera och dans","Göteborgs Stadsteater (Stora Scen)","Misantropen","Premiär 30 januari 2027",2027-01-30,NA,"https://tickets.stadsteatern.goteborg.se/sv/buyingflow/tickets/31870/",NA
 "Teater, opera och dans","Göteborgs Stadsteater (Stora Scen)","Tolvskillingsoperan","Premiär 19 mars 2027",2027-03-19,NA,"https://tickets.stadsteatern.goteborg.se/sv/buyingflow/tickets/31875/",NA
@@ -134,7 +138,7 @@
 "Konserter","Konserthuset","Magnus Carlsson - Änglarnas tid","15 dec 19.00",2026-12-15,2026-12-15,"https://www.gso.se/program/konserter/anglarnas-tid/",NA
 "Konserter","Konserthuset","Magnus Betnér - Mellan oss","16 dec, 15 maj",2026-12-16,2027-05-15,"https://www.gso.se/program/konserter/magnus-betner-mellan-oss/",NA
 "Konserter","Konserthuset","En Strålande Jul – älskade julsånger från förr och nu","17 dec 19.00",2026-12-17,2026-12-17,"https://www.gso.se/program/konserter/en-stralande-jul-alskade-julsanger-fran-forr-och-nu-2/",NA
-"Konserter","Konserthuset","Ein deutsches Requiem","17, 18 dec",2026-12-17,2026-12-18,"https://www.gso.se/program/konserter/ein-deutsches-requiem/",NA
+"Konserter","Konserthuset","Ein deutsches Requiem","17, 18 dec",2026-12-17,2026-12-18,"https://www.gso.se/program/konserter/ein-deutsches-requiem/","Utsålt!"
 "Konserter","Konserthuset","Vinterkväll med Sabina Ddumba","18 dec 19.30",2026-12-18,2026-12-18,"https://www.gso.se/program/konserter/vinterkvall-med-sabina-ddumba/",NA
 "Konserter","Konserthuset","Alfons Åberg firar jul","19 dec",2026-12-19,2026-12-19,"https://www.gso.se/program/konserter/alfons-aberg-firar-jul-2/",NA
 "Konserter","Konserthuset","EMD – Välkommen hem 2026","19 dec 20.00",2026-12-19,2026-12-19,"https://www.gso.se/program/konserter/e-m-d-valkommen-hem-2026/",NA
@@ -304,6 +308,7 @@
 "Konserter","Pustervik (Stenhammarsalen)","Damien Jurado & Alela Diane - Stenhammarsalen","22 apr 18:30",2027-04-22,2027-04-22,"https://tickets.gso.se/sv/specialoffer/py2t2aknhlbf4",NA
 "Konserter","Pustervik (Stora Klubben)","Sync24 + Aes Dana","23 apr 19:00",2027-04-23,2027-04-23,"https://secure.tickster.com/v2/sv/zlvna157f4j6en6/qutk00/tickets",NA
 "Konserter","Pustervik (Matsalen)","Det Stora Monstret + Support: Staf","24 apr 21:30",2027-04-24,2027-04-24,"https://secure.tickster.com/e2tw0bbxxdpkx86",NA
+"Konserter","Pustervik (19:00)","Året Var","30 apr",2027-04-30,2027-04-30,"https://secure.tickster.com/v2/sv/yhfzyvbeggx560l/qutk00/tickets",NA
 "Konserter","Pustervik (Stora Klubben)","The Brian Jonestown Massacre","3 maj 19:00",2027-05-03,2027-05-03,"https://secure.tickster.com/ck5crzaymy1jlf4",NA
 "Konserter","Pustervik (Stora Klubben)","The Orb","5 maj 19:00",2027-05-05,2027-05-05,"https://secure.tickster.com/uz8h1fcu1yur5v1",NA
 "Konserter","Pustervik (Stora Klubben)","Hästpojken","7 maj 19:00",2027-05-07,2027-05-07,"https://secure.tickster.com/f4pfgzjgyty0fbt",NA
@@ -315,7 +320,6 @@
 "Konserter","Pustervik (Stora Klubben)","José González","26 maj 19:00",2027-05-26,2027-05-26,"https://secure.tickster.com/duylvj9paxmftp2",NA
 "Konserter","Pustervik (Stora Klubben)","The Pineapple Thief","28 maj 19:00",2027-05-28,2027-05-28,"https://secure.tickster.com/1nbhre3hrrxn8p2",NA
 "Konserter","Pustervik (Stora Klubben)","Steel Pulse","4 jun 19:00",2027-06-04,2027-06-04,"https://secure.tickster.com/v2/sv/lnvldtlvy93glrb/qutk00/tickets",NA
-"Film","Hagabion","NAZA","10 dec",2026-12-10,2026-12-10,"https://bio.se/biografer/hagabion/film/46865/naza",NA
 "Film","Hagabion","You Can See Everything","10 dec – 22 dec (4 visningar)",2026-12-10,2026-12-22,"https://bio.se/biografer/hagabion/film/50093/you-can-see-everything",NA
 "Film","Hagabion","Vindens sång","11 dec – 20 dec (5 visningar)",2026-12-11,2026-12-20,"https://bio.se/biografer/hagabion/film/42026/vindens-sang",NA
 "Film","Hagabion","Ett hus i Portugal","11 dec – 19 dec (4 visningar)",2026-12-11,2026-12-19,"https://bio.se/biografer/hagabion/film/50588/ett-hus-i-portugal",NA
@@ -350,7 +354,6 @@
 "Film","Frölundabion","Sjung för mig Arja","15 och 16 dec",2026-12-15,2026-12-16,"https://bio.se/biografer/frolundabion/film/43310/sjung-for-mig-arja",NA
 "Film","Frölundabion","Tony","16 dec",2026-12-16,2026-12-16,"https://bio.se/biografer/frolundabion/film/43444/tony",NA
 "Film","Frölundabion","Jakten på Jultomtens verkstad","20 dec",2026-12-20,2026-12-20,"https://bio.se/biografer/frolundabion/film/47021/jakten-pa-jultomtens-verkstad",NA
-"Film","Angereds Bio","Jävla karlar","10 dec",2026-12-10,2026-12-10,"https://bio.se/biografer/angereds-bio/film/42364/javla-karlar",NA
 "Film","Angereds Bio","Sjung för mig Arja","13 dec",2026-12-13,2026-12-13,"https://bio.se/biografer/angereds-bio/film/43310/sjung-for-mig-arja",NA
 "Teater, opera och dans","Gothenburg","West Pride 2027","7 jun – 13 jun",2027-06-07,2027-06-13,"https://www.goteborg.com/evenemang/west-pride/",NA
 "Konserter","Göteborgs domkyrka","Julsång i city","15 dec – 16 dec",2026-12-15,2026-12-16,"https://www.goteborg.com/evenemang/julsang-i-city/",NA
@@ -373,7 +376,7 @@
 "Konserter","Draken Live","The Fantastic Four 2026","20 dec",2026-12-20,2026-12-20,"https://drakenlive.se/evenemang/the-fantastic-four-2026/",NA
 "Konserter","Draken Live","No Business Like Show Business","17 apr",2027-04-17,2027-04-17,"https://drakenlive.se/evenemang/no-business-like-show-business/",NA
 "Konserter","Kajskjul 8","Arvingarna – Klart det ska bli jul, igen!","17 dec – 19 dec",2026-12-17,2026-12-19,"https://www.ticketmaster.se/event/1731442642?venueId=1205&amp;brand=se_kajskjul8",NA
-"Konserter","Trädgår’n","Anthems – Julshow på Trädgår’n","9 dec – 18 dec",2026-12-09,2026-12-18,"https://secure.tickster.com/sv/p4tj4k341r4r4d1/selectevent",NA
+"Konserter","Trädgår’n","Anthems – Julshow på Trädgår’n","10 dec – 18 dec",2026-12-10,2026-12-18,"https://secure.tickster.com/sv/p4tj4k341r4r4d1/selectevent",NA
 "Konserter","Filmstudion","Den Svenska Björnstammen","12 dec",2026-12-12,2026-12-12,"https://biljett.unitedtickets.se/event/den-svenska-bjornstammen-regnturne/filmstudion/3631628",NA
 "Konserter","Trädgår’n","Rocknytt Indoor 2027","30 jan",2027-01-30,2027-01-30,"https://secure.tickster.com/sv/fd6myh2fmtr39yu/eventsaleclosed",NA
 "Konserter","Trädgår’n","Kim Wilde – The Singles Tour 2027","12 feb",2027-02-12,2027-02-12,"https://secure.tickster.com/sv/tjxtuj8y9cp18gm/eventsaleclosed",NA
@@ -390,7 +393,7 @@
 "Konserter","Trädgår’n","Nyårsafton – på Trädgår’n","31 dec",2026-12-31,2026-12-31,"https://secure.tickster.com/sv/nagt82zvfrlfa07/products",NA
 "Konserter","Monument","Mental Cruelty + support","13 dec",2026-12-13,2026-12-13,"https://www.eventim.se/event/21696895/?affiliate=FKS",NA
 "Konserter","Monument","Elder + support: Temple Fang","8 feb",2027-02-08,2027-02-08,"https://www.eventim.se/event/21696646/?affiliate=FKS",NA
-"Konserter","Christinae kyrka","Göteborg Baroque presenterar: Händels Messias","9 dec – 10 dec",2026-12-09,2026-12-10,"https://billetto.se/users/goteborg-baroque",NA
+"Konserter","Christinae kyrka","Göteborg Baroque presenterar: Händels Messias","10 dec",2026-12-10,2026-12-10,"https://billetto.se/users/goteborg-baroque",NA
 "Konserter","Christinae kyrka","Göteborg Baroque presenterar: Från ljus till mörker – Leçons de Ténèbres","10 feb – 11 feb",2027-02-10,2027-02-11,"https://billetto.se/users/goteborg-baroque",NA
 "Konserter","Christinae kyrka","Göteborg Baroque presenterar: Säsongsfinal: Händel & Roman","21 apr – 22 apr",2027-04-21,2027-04-22,"https://billetto.se/users/goteborg-baroque",NA
 "Konserter","Draken Live","Banna Sona Band Christmas Edition på Draken Live","12 dec – 12 dec",2026-12-12,2026-12-12,"https://drakenlive.se/evenemang/banna-sona-band-christmas-edition/",NA
@@ -459,7 +462,7 @@
 "Konserter","Nefertiti","Johan Airijoki","18 mar – 20 mar",2027-03-18,2027-03-20,"https://secure.tickster.com/b4bu54tkz7ctd5t",NA
 "Konserter","Nefertiti","Maia Hirasawa","21 mar",2027-03-21,2027-03-21,"https://secure.tickster.com/cv92u9vz3reth2n",NA
 "Konserter","Nefertiti","The Vernon Spring (UK)","1 apr",2027-04-01,2027-04-01,"https://secure.tickster.com/tlemcrl5vpuk541",NA
-"Konserter","Nefertiti","Decembernatt","17 dec",2026-12-17,2026-12-17,"https://secure.tickster.com/nr8az20wxfdxn5b",NA
+"Konserter","Nefertiti","Decembernatt","16 dec – 17 dec",2026-12-16,2026-12-17,"https://secure.tickster.com/nr8az20wxfdxn5b",NA
 "Konserter","Nefertiti","Luciana Sousa – The Color of My Voice","18 dec",2026-12-18,2026-12-18,"https://secure.tickster.com/vyhe5f3cu4yd6xj",NA
 "Konserter","Grönsakstorget","Jul på Grönsakstorget","12 dec – 19 dec",2026-12-12,2026-12-19,"https://www.goteborg.com/evenemang/jul-pa-gronsakstorget/",NA
 "Konserter","Nordstan","Jazzig jul i Nordstan","17 dec",2026-12-17,2026-12-17,"https://www.goteborg.com/evenemang/jazzig-jul-i-nordstan/",NA
@@ -507,7 +510,7 @@
 "Konserter","Draken Live","Sven Ingvars – igår, idag, imorgon…igen","11 apr",2027-04-11,2027-04-11,"https://drakenlive.se/evenemang/sven-ingvars-igar-idag-imorgon-igen/",NA
 "Konserter","Nefertiti","Redline 30 år","19 dec",2026-12-19,2026-12-19,"https://secure.tickster.com/97actc33xu6zau0",NA
 "Konserter","Nefertiti","Klyv-Olle Trio","12 feb",2027-02-12,2027-02-12,"https://secure.tickster.com/v4znv6n9xeb4ep0",NA
-"Teater, opera och dans","Teater Trixter","The Last Five Years","9 dec – 12 dec",2026-12-09,2026-12-12,"https://www.kulturpunkten.nu/arrangorer/teater-trixter/",NA
+"Teater, opera och dans","Teater Trixter","The Last Five Years","10 dec – 12 dec",2026-12-10,2026-12-12,"https://www.kulturpunkten.nu/arrangorer/teater-trixter/",NA
 "Konserter","Musikens Hus & Hängmattan Kök & Bar","Mandalai Lamas + Support","19 feb",2027-02-19,2027-02-19,"https://secure.tickster.com/sv/ggtrtvbhdp1ama0/products",NA
 "Konserter","Musikens Hus & Hängmattan Kök & Bar","City Saints 15 År + Support","23 apr – 24 apr",2027-04-23,2027-04-24,"https://secure.tickster.com/sv/zhpjkfjmhu5p8dt/products",NA
 "Konserter","Bältespännarparken","Vintersång i Bältespännarparken","12 dec – 19 dec",2026-12-12,2026-12-19,"https://www.goteborg.com/evenemang/vintersang-i-baltespannarparken/",NA
@@ -524,7 +527,13 @@
 "Konserter","Nefertiti","I Am An Instrument (DK/US)","13 mar",2027-03-13,2027-03-13,"https://secure.tickster.com/zebk34b82j4rhw5",NA
 "Konserter","Nefertiti","Sofie Birch (DK)","8 apr",2027-04-08,2027-04-08,"https://secure.tickster.com/977mh32ne0k0f10",NA
 "Konserter","Cinnober Teater","New Music Islands","17 dec",2026-12-17,2026-12-17,"https://billet.to/4iz3l/evenemangskalendern",NA
-"Konserter","Clarion Hotel Post","✨▪︎ #dadopolumenta ▪︎ #coby - 🔥 GLAMOUR. MUSIK. EXKLUSIVITET. 🔥","23 dec",2026-12-23,2026-12-23,"https://nortic.se/ticket/event/89077",NA
+"Konserter","Jacy’z Hotel & Resort","Candlelight Concert","20 dec – 20 dec",2026-12-20,2026-12-20,"https://www.goteborg.com/evenemang/candlelight-concert/",NA
+"Konserter","Nefertiti","River","13 feb",2027-02-13,2027-02-13,"https://secure.tickster.com/3965c8wlw44frvp",NA
+"Konserter","Nefertiti","Keisha","21 feb",2027-02-21,2027-02-21,"https://secure.tickster.com/f6hfc8z3pmjat3d",NA
+"Konserter","Nefertiti","Uje Brandelius och Halva Hans Familj","27 feb",2027-02-27,2027-02-27,"https://secure.tickster.com/uy0t96f2gnf1m12",NA
+"Konserter","Nefertiti","Baba Stiltz","16 jan",2027-01-16,2027-01-16,"https://secure.tickster.com/7debedhbfa99cl8",NA
+"Konserter","Nefertiti","Mansur Brown (UK)","28 maj",2027-05-28,2027-05-28,"https://secure.tickster.com/jreuejemhz8uu8g",NA
+"Konserter","Bananpiren","En Hemlig Artist – Världsrekordet","5 jun",2027-06-05,2027-06-05,"https://www.enhemligartist.se/",NA
 "Konserter","Porter Pelle","6/2-2027 Vier Brillen","6 feb",2027-02-06,2027-02-06,"https://secure.tickster.com/htf7rlrlv4wn6hj",NA
 "Konserter","Trädgår'n","60 Minutes Of Soul, A Tribute To Tom Jones!","2 apr",2027-04-02,2027-04-02,"https://www.ticketmaster.se/event/60-minutes-of-soul-a-tribute-to-tom-jones-biljetter/1478239254",NA
 "Konserter","Valand","A Tribute To Lemmy Kilmister","26 dec",2026-12-26,2026-12-26,"https://secure.tickster.com/8b1ptgg96nydpep",NA
@@ -535,9 +544,9 @@
 "Konserter","Kajskjul 105","ANIS DON DEMINA - JULDAGEN 25 DEC - KAJSKJUL 105","25 dec",2026-12-25,2026-12-25,"https://secure.tickster.com/w35vnlmp000t0bd",NA
 "Konserter","Fässbergs kyrka","Anna-Lotta Larsson","19 dec",2026-12-19,2026-12-19,"https://nortic.se/ticket/event/86817",NA
 "Konserter","Liseberg (Rondo)","Army of Lovers with a symphony orchestra – 40 år","10 apr",2027-04-10,2027-04-10,"https://secure.tickster.com/vv6z48lplxy68gt",NA
-"Konserter","Nefertiti","Baba Stiltz","16 jan",2027-01-16,2027-01-16,"https://secure.tickster.com/7debedhbfa99cl8",NA
 "Konserter","Musikens Hus (Hängmattan)","Baba Vanga + Murvel","19 dec",2026-12-19,2026-12-19,"https://secure.tickster.com/n2rlufj2hl34wxw",NA
 "Konserter","Liseberg (Lisebergsteatern)","Babblarna & Klonks Klapp-kalas","26 mar",2027-03-26,2027-03-26,"https://secure.tickster.com/sv/ue2utpgnxwdbdld/selectevent",NA
+"Konserter","Nefertiti","Backlura","17 apr",2027-04-17,2027-04-17,"https://secure.tickster.com/uc20xdrrx2avgwv",NA
 "Konserter","Valand Nattklubb","Balkan | Nucci","23 dec",2026-12-23,2026-12-23,"https://secure.tickster.com/mgh8p631j7ke4vh",NA
 "Konserter","Bardot","BARDOT New Year's Eve - 2026","31 dec",2026-12-31,2026-12-31,"https://www.ticketmaster.se/event/bardot-new-years-eve-2026-biljetter/751038451",NA
 "Konserter","Monument","Bed By 10pm 6/3","6 mar",2027-03-06,2027-03-06,"https://www.monument031.com/event/bed-by-10pm-6-3/",NA
@@ -554,7 +563,6 @@
 "Konserter","Skeppet GBG","Bohuslän Big Band: Revisited","23 jan",2027-01-23,2027-01-23,"https://billetto.se/e/2047538",NA
 "Konserter","Skeppet GBG","Boy With Apple + Knitting [CA]","22 jan",2027-01-22,2027-01-22,"https://billetto.se/e/1995114",NA
 "Konserter","Musikens Hus (Stora Scen)","Brekky Boy (AUS)","4 maj",2027-05-04,2027-05-04,"https://secure.tickster.com/cjt4h02fmz7r7gz",NA
-"Konserter","Draken Live","Candlelight: Coldplay & Imagine Dragons","13 dec, 23 jan, 6 mar",2026-12-13,2027-03-06,"https://www.spelning.se/konsert/candlelight-coldplay-imagine-dragons-draken-live-13-december",NA
 "Konserter","Draken Live","Candlelight: Det bästa av Hans Zimmer","13 dec, 23 jan, 19 feb",2026-12-13,2027-02-19,"https://www.spelning.se/konsert/candlelight-det-basta-av-hans-zimmer-draken-live-13-december",NA
 "Konserter","Jacy'z","Candlelight: Disney Love Songs","10 jan",2027-01-10,2027-01-10,"https://www.spelning.se/konsert/candlelight-disney-love-songs-jacyz-hotel-resort-10-januari",NA
 "Konserter","Draken Live","Candlelight: Hyllning till Adele","20 feb",2027-02-20,2027-02-20,"https://feverup.com/m/777600",NA
@@ -570,6 +578,7 @@
 "Konserter","Oceanen","Clandestino: Mohammad Syfkhan","19 mar",2027-03-19,2027-03-19,"https://billetto.se/e/clandestino-mohammad-syfkhan-biljetter-2103338?utm_campaign=websites&utm_content=SE+7113237&utm_medium=publishers&utm_source=billetto+advertising",NA
 "Konserter","The Abyss","CLUB 90s NEW YEARS","31 dec",2026-12-31,2026-12-31,"https://billetto.se/e/club-90s-new-years-biljetter-2093121?utm_campaign=websites&utm_content=SE+7113237&utm_medium=publishers&utm_source=billetto+advertising",NA
 "Konserter","The Abyss","Club Emo","5 feb",2027-02-05,2027-02-05,"https://billetto.se/e/club-emo-biljetter-2103185?utm_campaign=websites&utm_content=SE+7113237&utm_medium=publishers&utm_source=billetto+advertising",NA
+"Konserter","Clarion Hotel Post","Coby & Dado Polumenta","23 dec",2026-12-23,2026-12-23,"https://nortic.se/ticket/event/89077",NA
 "Konserter","Musikens Hus","Colin Edwin & John Wesley’s VOYAGE 35","4 mar",2027-03-04,2027-03-04,"https://nortic.se/ticket/event/87182",NA
 "Konserter","Råda Rum","Creedence Tribute, Best of CCR & John Fogerty Tour","7 mar",2027-03-07,2027-03-07,"https://secure.tickster.com/r0jy944vjxm3ux2",NA
 "Konserter","Annedalskyrkan","Dad Harmony – Harmony for the Holidays","17 dec",2026-12-17,2026-12-17,"https://www.nortic.se/ticket/event/83863","Utsålt"
@@ -625,27 +634,27 @@
 "Konserter","Musikens Hus (Hängmattan)","Hot Wings","18 feb",2027-02-18,2027-02-18,"https://secure.tickster.com/wfgwete1m9eza02",NA
 "Konserter","Haga Konserthall","i samklang - I samarbete med Högskolan för scen och musik.","25 feb",2027-02-25,2027-02-25,"https://tix.se/sv/gwo/buyingflow/tickets/34422/139899/",NA
 "Konserter","Skeppet GBG","IKAROS presenterar: En alldeles underbar julkonsert","15 dec",2026-12-15,2026-12-15,"https://www.skeppetgbg.se/?tribe_events=ikaros-presenterar-en-alldeles-underbar-julkonsert-2",NA
+"Konserter","Oceanen","Inåt Bakåt: Linear Movement + Angel in Shade + Var + Alyssa","6 mar",2027-03-06,2027-03-06,"https://billetto.se/e/inat-bakat-linear-movement-angel-in-shade-var-alyssa-biljetter-2102368?utm_campaign=websites&utm_content=SE+7113237&utm_medium=publishers&utm_source=billetto+advertising",NA
 "Konserter","Jacy'z","Jacy'z New Years Club","31 dec",2026-12-31,2026-12-31,"https://secure.tickster.com/k6l7n500x4jyw7e",NA
 "Konserter","Skeppet GBG","James Felice & Will Lawrence (The Felice Brothers)","10 mar",2027-03-10,2027-03-10,"https://billetto.se/e/2049474",NA
 "Konserter","Skeppet GBG","James Yorkston | Förband: Peter Morén","20 jan",2027-01-20,2027-01-20,"https://billetto.se/e/2018843",NA
 "Konserter","Råda Rum","Joel Nunez (USA) - Get Ready - Mölnlycke Råda Rum","25 apr",2027-04-25,2027-04-25,"https://nortic.se/ticket/event/84269",NA
 "Konserter","Musikens Hus (Hängmattan)","Johan Johanssons Trio med gäster","20 dec",2026-12-20,2026-12-20,"https://secure.tickster.com/rjbhtrb9t7uyjmb",NA
+"Konserter","Nefertiti","Jonathan Ferr (BR)","28 apr",2027-04-28,2027-04-28,"https://secure.tickster.com/zjaal48v1x01bjp",NA
 "Konserter","Fyrens Ölkafé","Joni Ekman Group + Electric Friend","30 jan",2027-01-30,2027-01-30,"https://secure.tickster.com/f5mtjmmw806yhn1",NA
 "Konserter","Valand (Jazzklubben Playhouse)","Jorge Rossy Vibes Quartet","23 jan",2027-01-23,2027-01-23,"https://secure.tickster.com/2dmu72r13vf40cu",NA
 "Konserter","Surr Arena","JOVANI × BÄSELLO–DET STORA DISCOTEKET I GÖTEBORG!","26 feb",2027-02-26,2027-02-26,"https://secure.tickster.com/eajrd2kyg7g62jb",NA
 "Konserter","Fässbergs kyrka","Jul, Folk & Fest 2026","11 dec",2026-12-11,2026-12-11,"https://secure.tickster.com/7vhxgmnfjhjzt6r/umf0ng0fp8jgatu",NA
 "Konserter","Haga Konserthall","Julens svängigaste toner - Storbandsjazz i Hagafoajén","15 dec",2026-12-15,2026-12-15,"https://tix.se/sv/gwo/buyingflow/tickets/34338/138722/",NA
-"Konserter","Stora Holms Säteri","Julfesten","10 dec",2026-12-10,2026-12-10,"https://secure.tickster.com/d8kbnwvx0rpfly5",NA
+"Konserter","Stora Holms Säteri","Julfesten","11 dec",2026-12-11,2026-12-11,"https://secure.tickster.com/d8kbnwvx0rpfly5",NA
 "Konserter","St Jakobs kyrka","Julkonsert","14 dec",2026-12-14,2026-12-14,"https://billetto.se/e/julkonsert-biljetter-2047537?utm_campaign=websites&utm_content=SE+7113237&utm_medium=publishers&utm_source=billetto+advertising",NA
 "Konserter","Skeppet GBG","Julkonsert med Dino Big Band","11 dec",2026-12-11,2026-12-11,"https://billetto.se/e/2040281",NA
 "Konserter","Frölunda Kulturhus","Julkonsert med Frölunda Storband","12 dec",2026-12-12,2026-12-12,"https://www.ticketmaster.se/event/julkonsert-med-frolunda-storband-biljetter/1516402541",NA
-"Konserter","Haga Konserthall","Julkonsert med LM Engströms gymnasium - Gnistrande gästspel","14 dec",2026-12-14,2026-12-14,"https://gwo.se/event/julkonsert-med-lm-engstroms-gymnasium-gnistrande-gastspel/",NA
-"Konserter","Nefertiti","Julmiddag och konsert på Nefertiti - Decembernatt","16 och 17 dec",2026-12-16,2026-12-17,"https://www.spelning.se/konsert/julmiddag-och-konsert-pa-nefertiti-decembernatt-nefertiti-16-december",NA
 "Konserter","Sankta Birgittas kapell","Julsång i vintertid med Kungsbacka Kammarkör","20 dec",2026-12-20,2026-12-20,"https://secure.tickster.com/cwrv57hfp99n78r",NA
-"Konserter","Trädgår'n","JULSHOW 2026 - ANTHEMS","10 dec",2026-12-10,2026-12-10,"https://secure.tickster.com/p4tj4k341r4r4d1",NA
+"Konserter","Trädgår'n","JULSHOW 2026 - ANTHEMS","11 dec",2026-12-11,2026-12-11,"https://secure.tickster.com/p4tj4k341r4r4d1",NA
 "Konserter","Brödernas Nordstan","Kafana Night Göteborg II - GRAND OPENING","19 dec",2026-12-19,2026-12-19,"https://secure.tickster.com/4lm462hbw8pxarn",NA
 "Konserter","Fyrens Ölkafé","Kalle & Dådet + Nora Lundmark","19 dec",2026-12-19,2026-12-19,"https://secure.tickster.com/gm9fp0ucbugbdlb",NA
-"Konserter","Nefertiti","Keisha","21 feb",2027-02-21,2027-02-21,"https://secure.tickster.com/f6hfc8z3pmjat3d","Utsålt"
+"Konserter","Jacy'z","Kee Marcello & Storbandet","16 apr",2027-04-16,2027-04-16,"https://secure.tickster.com/y4t25vu51y19715",NA
 "Konserter","Musikens Hus","Kentfest 2027","30 jan",2027-01-30,2027-01-30,"https://secure.tickster.com/j7uemwucrcc7lyw",NA
 "Konserter","Draken Live","kentkören Draken live","10 apr",2027-04-10,2027-04-10,"https://nortic.se/ticket/event/89630",NA
 "Konserter","Frihamnskyrkan","KISS","30 jan",2027-01-30,2027-01-30,"https://www.nortic.se/ticket/event/74712",NA
@@ -656,6 +665,7 @@
 "Konserter","Oceanen","Klubb Mameluck","29 jan",2027-01-29,2027-01-29,"https://billetto.se/e/klubb-mameluck-biljetter-2106808?utm_campaign=websites&utm_content=SE+7113237&utm_medium=publishers&utm_source=billetto+advertising",NA
 "Konserter","Musikens Hus (Hängmattan)","Klubb Punkterad","13 mar",2027-03-13,2027-03-13,"https://secure.tickster.com/2n0h6457d9kgr8m",NA
 "Konserter","Skeppet GBG","Koala Bar + Odessa K","19 feb",2027-02-19,2027-02-19,"https://billetto.se/e/2100906",NA
+"Konserter","Oceanen","Koloni: Rakta","26 feb",2027-02-26,2027-02-26,"https://billetto.se/e/koloni-rakta-biljetter-2104810?utm_campaign=websites&utm_content=SE+7113237&utm_medium=publishers&utm_source=billetto+advertising",NA
 "Konserter","Landvetters kulturhus","Konsert: Expeditionen","17 apr",2027-04-17,2027-04-17,"https://nortic.se/ticket/event/89698",NA
 "Konserter","Trädgår'n","LATIN FLOW ✘ X-MAS LATINO 2026 ✘ TRÄDGÅR´N","23 dec",2026-12-23,2026-12-23,"https://billetto.se/e/latin-flow-x-mas-latino-2026-tradgar-n-biljetter-2104801?utm_campaign=websites&utm_content=SE+7113237&utm_medium=publishers&utm_source=billetto+advertising",NA
 "Konserter","Råda Rum","LEGACY - Celebrating the Music of Dolly Parton - Mölnlycke, Råda Rum","13 feb",2027-02-13,2027-02-13,"https://nortic.se/ticket/event/87177",NA
@@ -667,18 +677,18 @@
 "Konserter","Rockbaren","Maiden Sweden","9 jan",2027-01-09,2027-01-09,"https://secure.tickster.com/bjej77mp6lybxcv",NA
 "Konserter","Monument","Makthaverskan 8/5","8 maj",2027-05-08,2027-05-08,"https://www.monument031.com/event/makthaverskan-8-5/",NA
 "Konserter","Jacy'z","Mansplaining med Solala","29 maj",2027-05-29,2027-05-29,"https://secure.tickster.com/v7hggpp1xp4zra8",NA
-"Konserter","Nefertiti","Mansur Brown (UK)","28 maj",2027-05-28,2027-05-28,"https://secure.tickster.com/jreuejemhz8uu8g",NA
 "Konserter","Oceanen","Maria W Horn presents: Melting Pillars of Snow","22 apr",2027-04-22,2027-04-22,"https://billetto.se/e/maria-w-horn-presents-melting-pillars-of-snow-biljetter-2104688?utm_campaign=websites&utm_content=SE+7113237&utm_medium=publishers&utm_source=billetto+advertising",NA
 "Konserter","Filmstudion","Mastodon","20 apr",2027-04-20,2027-04-20,"https://www.ticketmaster.se/event/mastodon-biljetter/1568885150",NA
+"Konserter","Skeppet GBG","Matthew Paige [i Salongen]","14 jan",2027-01-14,2027-01-14,"https://www.skeppetgbg.se/?tribe_events=matthew-paige-i-salongen",NA
 "Konserter","Skeppet GBG","Mattis","19 mar",2027-03-19,2027-03-19,"https://billetto.se/e/2101201",NA
 "Konserter","Monument","Mgła, Kampfar & In Slaughter Natives 28/3","28 mar",2027-03-28,2027-03-28,"https://www.monument031.com/event/mgla-kampfar-in-slaughter-natives-28-3/",NA
 "Konserter","Musikens Hus","Mia Karlsson – Coming Home Tour 2026","11 dec",2026-12-11,2026-12-11,"https://biljett.kulturaktiebolaget.se/dct9z02k4a04ww6",NA
 "Konserter","Filmstudion","Moonspell - God Is A Vampire Tour Gothenburg 15/4","15 apr",2027-04-15,2027-04-15,"https://secure.tickster.com/23h4efuvm6cwmd8",NA
 "Konserter","Monument","Moonspell – God Is A Vampire Tour Gothenburg 15/4","15 apr",2027-04-15,2027-04-15,"https://www.monument031.com/event/moonspell-god-is-a-vampire-tour-gothenburg-15-4/",NA
+"Konserter","Trädgår'n","MORAD - EU & UK TOUR 2027 - 10 APRIL - TRÄDGÅR'N","10 apr",2027-04-10,2027-04-10,"https://secure.tickster.com/607ylmcj3pplghw",NA
 "Konserter","Draken Live","Morgan Jay: La Dolce Vita Tour","13 mar",2027-03-13,2027-03-13,"https://secure.tickster.com/1cg5cxxhrkp15am",NA
 "Konserter","Monument","Mork (NO) + Gluttony 5/2","5 feb",2027-02-05,2027-02-05,"https://www.monument031.com/event/mork-no-gluttony-5-2/",NA
 "Konserter","Fässbergs kyrka","MUSIK I VINTERTID - SOFIA KÄLLGREN & ROBERT WELLS","18 dec",2026-12-18,2026-12-18,"https://www.ticketmaster.se/event/musik-i-vintertid-sofia-kallgren--robert-wells-biljetter/1988423941",NA
-"Konserter","Cinnober","Musikens gränsländer I","10 dec",2026-12-10,2026-12-10,"https://secure.tickster.com/d9gnpdk9l9ujw6l",NA
 "Konserter","Monument","My Secret Garden Synthfest 2027","25 mar",2027-03-25,2027-03-25,"https://secure.tickster.com/txwz55gprxkm7nt",NA
 "Konserter","Liseberg (Lisebergsteatern)","Nalle Puh och hans vänner","24 jan",2027-01-24,2027-01-24,"https://secure.tickster.com/9txke8x3w22ke9v",NA
 "Konserter","Trädgår'n","NEELIX - 16 APRIL - TRÄDGÅR'N","16 apr",2027-04-16,2027-04-16,"https://secure.tickster.com/84bkbelmp72nfx2",NA
@@ -693,12 +703,17 @@
 "Konserter","Nefertiti","Omasta (PL)","2 feb",2027-02-02,2027-02-02,"https://secure.tickster.com/36atye08a8x174n",NA
 "Konserter","Valand (Jazzklubben Playhouse)","Per-Erik Hallin","16 apr",2027-04-16,2027-04-16,"https://secure.tickster.com/j7zgth2f7y4nkx9",NA
 "Konserter","Skeppet GBG","Pernilla Andersson – Vintersånger från Garbo","17 dec",2026-12-17,2026-12-17,"https://billetto.se/e/1954533",NA
+"Konserter","Atalante","Piano Curiosity – Anna Brolin & Polina Pohozha","23 jan",2027-01-23,2027-01-23,"https://secure.tickster.com/e3kbkct8huyldu0",NA
+"Konserter","Atalante","Piano Equality - Katarina Ström & Henrik Kilhamn","24 jan",2027-01-24,2027-01-24,"https://secure.tickster.com/ht9hrdd2ly4tfcg",NA
+"Konserter","Atalante","Piano Evolutions - Henrik Kilhamn & Helena Sul","22 jan",2027-01-22,2027-01-22,"https://secure.tickster.com/66kf535k2k0dvx0",NA
+"Konserter","Atalante","Piano Fragmentations – Miłosz Sroczyński","23 jan",2027-01-23,2027-01-23,"https://secure.tickster.com/w3tl9zxzlygw390",NA
+"Konserter","Atalante","Piano Impressions – Kalle Stenbäcken","24 jan",2027-01-24,2027-01-24,"https://secure.tickster.com/w38ntemh16th45p",NA
+"Konserter","Atalante","Piano Reflections 2027 - Jonas Olsson","23 jan",2027-01-23,2027-01-23,"https://secure.tickster.com/mgpz8fltm124gfg",NA
 "Konserter","Skeppet GBG","Pom Femme | Förband: Sunhill","16 jan",2027-01-16,2027-01-16,"https://billetto.se/e/2006394",NA
 "Konserter","Oceanen","Popcorn Superhet Receiver + Stormhatt + Nettle Skin","9 jan",2027-01-09,2027-01-09,"https://billetto.se/e/popcorn-superhet-receiver-stormhatt-nettle-skin-biljetter-2106821?utm_campaign=websites&utm_content=SE+7113237&utm_medium=publishers&utm_source=billetto+advertising",NA
 "Konserter","Musikens Hus (Hängmattan)","Poseidon + The Valve","9 jan",2027-01-09,2027-01-09,"https://secure.tickster.com/dtcbyzvzwv6pemh",NA
 "Konserter","Monument","Prince Daddy & the Hyena + I Love Your Lifestyle & Mundane 20/2","20 feb",2027-02-20,2027-02-20,"https://www.monument031.com/event/prince-daddy-the-hyena-i-love-your-lifestyle-mundane-20-2/",NA
 "Konserter","Annedalskyrkan","Psalmgalan Sjung för livet 2027","10 apr",2027-04-10,2027-04-10,"https://nortic.se/ticket/event/89154",NA
-"Konserter","Fyrens Ölkafé","Psyklucia med Satmarkisatet","13 dec",2026-12-13,2026-12-13,"https://secure.tickster.com/v0ukhvv2ujcwkfj",NA
 "Konserter","Trädgår'n","PUNKHUNDRINGEN - 5 FEB - TRÄDGÅR'N","5 feb",2027-02-05,2027-02-05,"https://secure.tickster.com/g9lw8cgp3xtc2bx",NA
 "Konserter","Push","Push-New Year's 2026","31 dec",2026-12-31,2026-12-31,"https://www.ticketmaster.se/event/push-new-years-2026-biljetter/1318873200",NA
 "Konserter","Trädgår'n","Queen of The Night - Whitney Houston Friday","12 mar",2027-03-12,2027-03-12,"https://secure.tickster.com/lunbtu4kmupwred",NA
@@ -707,7 +722,6 @@
 "Konserter","Trädgår'n","Restricted","9 apr",2027-04-09,2027-04-09,"https://secure.tickster.com/avm8fk3drew2kac",NA
 "Konserter","Nefertiti","Richard Spaven (UK)","17 mar",2027-03-17,2027-03-17,"https://secure.tickster.com/8updr48hh4h6z6h",NA
 "Konserter","Haga Konserthall","Rising Stars - I samarbete med Högskolan för scen och musik","21 jan",2027-01-21,2027-01-21,"https://tix.se/sv/gwo/buyingflow/tickets/34355/138756/",NA
-"Konserter","Nefertiti","RIVER","13 feb",2027-02-13,2027-02-13,"https://secure.tickster.com/3965c8wlw44frvp",NA
 "Konserter","Valand","ROCK THE NIGHT – XMAS SHOW","17 dec",2026-12-17,2026-12-17,"https://secure.tickster.com/dbwallybk40fyyb",NA
 "Konserter","Musikens Hus (Stora Scen)","Rosalie Cunningham","15 apr",2027-04-15,2027-04-15,"https://secure.tickster.com/ve49zhy9n6xywc0",NA
 "Konserter","Wallenstam Arena","Sabaton - Mölnlycke","25 feb",2027-02-25,2027-02-25,"https://secure.tickster.com/vzm2dvf74hpp66h","Utsålt"
@@ -720,6 +734,7 @@
 "Konserter","Monument","Shrek Rave 5/3","5 mar",2027-03-05,2027-03-05,"https://www.monument031.com/event/shrek-rave-5-3/",NA
 "Konserter","Oceanen","SHXCXCHCXSH + ANDF","16 jan",2027-01-16,2027-01-16,"https://billetto.se/e/shxcxchcxsh-andf-biljetter-2027433?utm_campaign=websites&utm_content=SE+7113237&utm_medium=publishers&utm_source=billetto+advertising",NA
 "Konserter","Filmstudion","Signs of The Swarm","8 feb",2027-02-08,2027-02-08,"https://www.eventim.se/en/event/signs-of-the-swarm-filmstudion-22081732/",NA
+"Konserter","Atalante","Sirenfestivalen 2027","12 jan",2027-01-12,2027-01-12,"https://secure.tickster.com/rkfnc3dlrza34z9",NA
 "Konserter","Valand (Jazzklubben Playhouse)","SLAK / Shirai, Linder, Arkö, Kawaguchi","5 mar",2027-03-05,2027-03-05,"https://secure.tickster.com/xjvfadr2rva5np6",NA
 "Konserter","Trädgår'n","Soolking","26 dec",2026-12-26,2026-12-26,"https://secure.tickster.com/jlctrgka0d8pb2c",NA
 "Konserter","Fyrens Ölkafé","Soul Droppers - Fri entré!","18 dec",2026-12-18,2026-12-18,"https://secure.tickster.com/zh923b47fdllfuu",NA
@@ -728,7 +743,7 @@
 "Konserter","Jacy'z","Stonefunkers","13 feb",2027-02-13,2027-02-13,"https://secure.tickster.com/ab0n76dj1kumpm7",NA
 "Konserter","Liseberg (Lisebergsteatern)","Stora Jubileumskalaset, 50-years, Peter Jezewski","15 maj",2027-05-15,2027-05-15,"https://secure.tickster.com/ljpjnd96htm9ewf",NA
 "Konserter","Tyska kyrkan | Deutsche Christinenkirche","Strålande jul med Göteborgs Gosskör","20 dec",2026-12-20,2026-12-20,"https://secure.tickster.com/10u2nmheve32bek",NA
-"Konserter","Haga Konserthall","Strålande Jul med GWO och vänner - En jultradition","10 dec",2026-12-10,2026-12-10,"https://tix.se/sv/gwo/buyingflow/tickets/32081/131380/",NA
+"Konserter","Musikens Hus (Hängmattan)","Strange Tales + CRED","5 feb",2027-02-05,2027-02-05,"https://secure.tickster.com/1p3kcxlujb4z8ac",NA
 "Konserter","Monument","Stratovarious + Fabio Lione’s Dawn of Victory 2/6","2 jun",2027-06-02,2027-06-02,"https://www.monument031.com/event/stratovarious-fabio-liones-dawn-of-victory-2-6/",NA
 "Konserter","Nefertiti","Sullivan Fortner Trio (US)","11 apr",2027-04-11,2027-04-11,"https://secure.tickster.com/pgvm33xld7f4fu3",NA
 "Konserter","Skeppet GBG","Sumie","24 feb",2027-02-24,2027-02-24,"https://billetto.se/e/2107048",NA
@@ -756,11 +771,9 @@
 "Konserter","Haga Konserthall","Trettonhelgskonsert 2027 - Ett nytt år. Nya klanger. En gnistrande musikalisk start.","6 jan",2027-01-06,2027-01-06,"https://tix.se/sv/gwo/buyingflow/tickets/34421/139898/",NA
 "Konserter","Liseberg (Lisebergsteatern)","Trollkarlen från Oz","21 och 22 maj",2027-05-21,2027-05-22,"https://www.spelning.se/konsert/trollkarlen-fran-oz-lisebergsteatern-21-maj",NA
 "Konserter","Oceanen","Trots + Retch","6 feb",2027-02-06,2027-02-06,"https://billetto.se/e/trots-retch-biljetter-2106839?utm_campaign=websites&utm_content=SE+7113237&utm_medium=publishers&utm_source=billetto+advertising",NA
-"Konserter","Nefertiti","Uje Brandelius spelar Kjell Höglund","27 feb",2027-02-27,2027-02-27,"https://secure.tickster.com/uy0t96f2gnf1m12",NA
 "Konserter","Valand (Jazzklubben Playhouse)","Ulf Wakenius Organ Trio","8 apr",2027-04-08,2027-04-08,"https://secure.tickster.com/bclm6mcv3vwk284",NA
 "Konserter","Tyska kyrkan | Deutsche Christinenkirche","UTSÅLT: Göteborg Baroque: Händels Messias","10 dec",2026-12-10,2026-12-10,"https://billetto.se/e/utsalt-goteborg-baroque-handels-messias-biljetter-1912762?utm_campaign=websites&utm_content=SE+7113237&utm_medium=publishers&utm_source=billetto+advertising","Utsålt"
 "Konserter","Råda Rum","Vår underbara värld - Bohuslän Big Band","16 jan",2027-01-16,2027-01-16,"https://nortic.se/ticket/event/86842",NA
-"Konserter","Bananpiren","VÄRLDSREKORDET","5 jun",2027-06-05,2027-06-05,"https://www.universe.com/events/varldsrekordet-en-hemlig-artist-tickets-J5N87V",NA
 "Konserter","Filmstudion","Väster-Ut","17 apr",2027-04-17,2027-04-17,"https://secure.tickster.com/1hxgdh4r7lefe1m",NA
 "Konserter","Valand Nattklubb","Vegedream","12 dec",2026-12-12,2026-12-12,"https://secure.tickster.com/wmtjr0f7fkf38kd",NA
 "Konserter","Trädgår'n","VENGABOYS - 23 JAN - TRÄDGÅRN","23 jan",2027-01-23,2027-01-23,"https://secure.tickster.com/g3187hh69ukw5e1",NA
