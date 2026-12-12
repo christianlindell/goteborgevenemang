@@ -1,6 +1,4 @@
 "kategori","plats","titel","datum_text","start","slut","lank","status"
-"Konserter","Konserthuset","Víkingur Ólafsson och Manfred Honeck","11 dec 18.00",2026-12-11,2026-12-11,"https://www.gso.se/program/konserter/https-www-gso-se-program-konserter-vikingur-olafsson-herbert-blomstedt/",NA
-"Konserter","Konserthuset","Lucia Oriental 2026","11 dec 20.00",2026-12-11,2026-12-11,"https://www.gso.se/program/konserter/lucia-oriental-2026/",NA
 "Konserter","Konserthuset","Víkingur Ólafsson spelar Bach & Beethoven","12 dec 15.00",2026-12-12,2026-12-12,"https://www.gso.se/program/konserter/vikingur-olafsson-spelar-bach-och-beethoven/",NA
 "Konserter","Konserthuset","Fröken Elvis jul","12 dec 16.00",2026-12-12,2026-12-12,"https://www.gso.se/program/konserter/froken-elvis-jul-4/",NA
 "Konserter","Konserthuset","Amanda Ginsburg - Det är jul nu igen","13 dec 16.00",2026-12-13,2026-12-13,"https://www.gso.se/program/konserter/amanda-ginsburg-det-ar-jul-nu-igen/",NA
@@ -11,7 +9,7 @@
 "Konserter","Konserthuset","Vinterkväll med Sabina Ddumba","18 dec 19.30",2026-12-18,2026-12-18,"https://www.gso.se/program/konserter/vinterkvall-med-sabina-ddumba/",NA
 "Konserter","Konserthuset","Alfons Åberg firar jul","19 dec",2026-12-19,2026-12-19,"https://www.gso.se/program/konserter/alfons-aberg-firar-jul-2/",NA
 "Konserter","Konserthuset","EMD – Välkommen hem 2026","19 dec 20.00",2026-12-19,2026-12-19,"https://www.gso.se/program/konserter/e-m-d-valkommen-hem-2026/",NA
-"Konserter","Konserthuset","Weeping Willows Christmas","20 dec",2026-12-20,2026-12-20,"https://www.gso.se/program/konserter/weeping-willows-christmas/","Utsålt!"
+"Konserter","Konserthuset","Weeping Willows Christmas","20 dec",2026-12-20,2026-12-20,"https://www.gso.se/program/konserter/weeping-willows-christmas/",NA
 "Konserter","Konserthuset","Jul i Duvemåla hage - med Sköldbergska kapellet.","20 dec 18.00",2026-12-20,2026-12-20,"https://www.gso.se/program/konserter/jul-i-duvemala-hage-med-skoldbergska-kapellet/",NA
 "Konserter","Konserthuset","Nötknäpparen – klassisk julbalett med stråkkvartett","21 dec",2026-12-21,2026-12-21,"https://www.gso.se/program/konserter/notknapparen-klassisk-julbalett-med-strakkvartett/",NA
 "Konserter","Konserthuset","Christmas Night","22 dec 19.00",2026-12-22,2026-12-22,"https://www.gso.se/program/konserter/christmas-night-8/",NA
@@ -65,7 +63,7 @@
 "Konserter","Konserthuset","Skolkonsert: Allt jag begär","16 mar",2027-03-16,2027-03-16,"https://www.gso.se/program/konserter/skolkonsert-allt-jag-begar-2027/",NA
 "Konserter","Konserthuset","Vårkonsert med Heyward & Hardenberger","17, 18 mar",2027-03-17,2027-03-18,"https://www.gso.se/program/konserter/varkonsert-med-heyward-hardenberger/",NA
 "Konserter","Konserthuset","Bebisrytmik","19 mar",2027-03-19,2027-03-19,"https://www.gso.se/program/konserter/bebisrytmik-2026-2027-4/","Utsålt!"
-"Konserter","Konserthuset","Hermanos Gutiérrez","19 mar 19.30",2027-03-19,2027-03-19,"https://www.gso.se/program/konserter/hermanos-gutierrez/",NA
+"Konserter","Konserthuset","Hermanos Gutiérrez","19 mar 19.30",2027-03-19,2027-03-19,"https://www.gso.se/program/konserter/hermanos-gutierrez/","Utsålt!"
 "Konserter","Konserthuset","Vilma Flood","20 mar 20.00",2027-03-20,2027-03-20,"https://www.gso.se/program/konserter/vilma-flood/",NA
 "Konserter","Konserthuset","Tommy Körberg - Unplugged","21 mar 16.00",2027-03-21,2027-03-21,"https://www.gso.se/program/konserter/tommy-korberg-unplugged/",NA
 "Konserter","Konserthuset","Winterreise med Ingvar Grimberg","21 mar 18.00",2027-03-21,2027-03-21,"https://www.gso.se/program/konserter/winterreise-en-vandring-utanfor-den-manskliga-gemenskapen/",NA
@@ -96,7 +94,7 @@
 "Konserter","Konserthuset","BIANCA DEL RIO – IT GETS BITTER","8 maj 20.00",2027-05-08,2027-05-08,"https://www.gso.se/program/konserter/bianca-del-rio-it-gets-bitter/",NA
 "Konserter","Konserthuset","Aaron Parks Trio","10 maj 19.00",2027-05-10,2027-05-10,"https://www.gso.se/program/konserter/aaron-parks-trio/",NA
 "Konserter","Konserthuset","Barber Cellokonsert","12, 13 maj",2027-05-12,2027-05-13,"https://www.gso.se/program/konserter/barbers-cellokonsert/",NA
-"Konserter","Konserthuset","From A Great Height: Göteborgs Symfoniker tolkar Radiohead","21, 22 maj",2027-05-21,2027-05-22,"https://www.gso.se/program/konserter/from-a-great-height-goteborgs-symfoniker-tolkar-radiohead/","Utsålt!"
+"Konserter","Konserthuset","From A Great Height: Göteborgs Symfoniker tolkar Radiohead","20, 21, 22 maj",2027-05-20,2027-05-22,"https://www.gso.se/program/konserter/from-a-great-height-goteborgs-symfoniker-tolkar-radiohead/",NA
 "Konserter","Konserthuset","Försommar i tangons tecken","23 maj 18.00",2027-05-23,2027-05-23,"https://www.gso.se/program/konserter/forsommar-i-tangons-tecken/",NA
 "Konserter","Konserthuset","Chaplin Songs","27, 28 maj",2027-05-27,2027-05-28,"https://www.gso.se/program/konserter/chaplin-songs/",NA
 "Konserter","Konserthuset","Fikastråket","29 maj 11.00",2027-05-29,2027-05-29,"https://www.gso.se/program/konserter/fikastraket-2026-2027-6/",NA
