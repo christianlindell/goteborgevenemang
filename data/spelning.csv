@@ -1,6 +1,6 @@
 "kategori","plats","titel","datum_text","start","slut","lank","status"
 "Konserter","Porter Pelle","6/2-2027 Vier Brillen","6 feb",2027-02-06,2027-02-06,"https://secure.tickster.com/htf7rlrlv4wn6hj",NA
-"Konserter","Trädgår'n","60 Minutes Of Soul, A Tribute To Tom Jones!","2 apr",2027-04-02,2027-04-02,"https://www.ticketmaster.se/event/60-minutes-of-soul-a-tribute-to-tom-jones-biljetter/1478239254",NA
+"Konserter","Trädgår'n","60 Minutes Of Soul, A Tribute To Tom Jones!","2 och 3 apr",2027-04-02,2027-04-03,"https://www.spelning.se/konsert/soul-sessions-isaac-the-soul-machine-tradgarn-goteborg-2-april",NA
 "Konserter","Valand","A Tribute To Lemmy Kilmister","26 dec",2026-12-26,2026-12-26,"https://secure.tickster.com/8b1ptgg96nydpep",NA
 "Konserter","Nefertiti","Àbáse (DE)","19 feb",2027-02-19,2027-02-19,"https://secure.tickster.com/9x536rtb1l9velf",NA
 "Konserter","Nefertiti","Ablaye Cissoko & Cyrille Brotto (SN)","26 mar",2027-03-26,2027-03-26,"https://secure.tickster.com/g0ebgzc8hpwljfw",NA
@@ -47,7 +47,7 @@
 "Konserter","Jacy'z","Candlelight: Disney Love Songs","10 jan",2027-01-10,2027-01-10,"https://www.spelning.se/konsert/candlelight-disney-love-songs-jacyz-hotel-resort-10-januari",NA
 "Konserter","Draken Live","Candlelight: Hyllning till Adele","20 feb",2027-02-20,2027-02-20,"https://feverup.com/m/777600",NA
 "Konserter","Draken Live","Candlelight: Hyllning till Michael Jackson","17 jan",2027-01-17,2027-01-17,"https://feverup.com/m/694254",NA
-"Konserter","Draken Live","Candlelight: Queen vs. ABBA","17 jan, 19 feb",2027-01-17,2027-02-19,"https://www.spelning.se/konsert/candlelight-queen-vs-abba-draken-live-17-januari",NA
+"Konserter","Draken Live","Candlelight: Queen vs. ABBA","17 jan, 19 feb, 20 feb",2027-01-17,2027-02-20,"https://www.spelning.se/konsert/candlelight-queen-vs-abba-draken-live-17-januari",NA
 "Konserter","Draken Live","Candlelight: The Lord of the Rings","2 jan",2027-01-02,2027-01-02,"https://www.spelning.se/konsert/candlelight-the-lord-of-the-rings-draken-live-2-januari-1",NA
 "Konserter","Draken Live","Candlelight: Vivaldis Fyra årstider","2 jan",2027-01-02,2027-01-02,"https://feverup.com/m/651612",NA
 "Konserter","Musikens Hus","Cardinal Black","12 maj",2027-05-12,2027-05-12,"https://www.seetickets.com/event/cardinal-black-musikens-hus/musikens-hus/3750496",NA
@@ -156,6 +156,8 @@
 "Konserter","Musikens Hus (Hängmattan)","Jive Connection","23 jan",2027-01-23,2027-01-23,"https://secure.tickster.com/y375ypv89g9blxz",NA
 "Konserter","Råda Rum","Joel Nunez (USA) - Get Ready - Mölnlycke Råda Rum","25 apr",2027-04-25,2027-04-25,"https://nortic.se/ticket/event/84269",NA
 "Konserter","Nefertiti","Johan Airijoki - DAG 1","18 mar",2027-03-18,2027-03-18,"https://secure.tickster.com/tycw9afrn1mxcb5",NA
+"Konserter","Nefertiti","Johan Airijoki - DAG 2","19 mar",2027-03-19,2027-03-19,"https://secure.tickster.com/985xpfjd6x6un0a",NA
+"Konserter","Nefertiti","Johan Airijoki - DAG 3","20 mar",2027-03-20,2027-03-20,"https://secure.tickster.com/3l4b85vpkdkzvh0",NA
 "Konserter","Masthuggskyrkan","John Lundvik - Änglavakt 2027","10 apr",2027-04-10,2027-04-10,"https://nortic.se/ticket/event/90216",NA
 "Konserter","Nefertiti","Johnathan Blake (US)","18 apr",2027-04-18,2027-04-18,"https://secure.tickster.com/6t7g0je56herln2",NA
 "Konserter","Nefertiti","Jonathan Ferr (BR)","28 apr",2027-04-28,2027-04-28,"https://secure.tickster.com/zjaal48v1x01bjp",NA
@@ -163,7 +165,6 @@
 "Konserter","Valand (Jazzklubben Playhouse)","Jorge Rossy Vibes Quartet","23 jan",2027-01-23,2027-01-23,"https://secure.tickster.com/2dmu72r13vf40cu",NA
 "Konserter","Surr Arena","JOVANI × BÄSELLO–DET STORA DISCOTEKET I GÖTEBORG!","26 feb",2027-02-26,2027-02-26,"https://secure.tickster.com/eajrd2kyg7g62jb",NA
 "Konserter","Jacy'z","Judith Hill","21 maj",2027-05-21,2027-05-21,"https://secure.tickster.com/f91wznn5wjknjz9",NA
-"Konserter","Haga Konserthall","Julkonsert med Solid Gospel & Reningsborg - Gnistrande gästspel","21 dec",2026-12-21,2026-12-21,"https://tix.se/sv/gwo/buyingflow/tickets/33349/135697/",NA
 "Konserter","Monument","Kalandra 18/3","18 mar",2027-03-18,2027-03-18,"https://www.monument031.com/event/kalandra-18-3/",NA
 "Konserter","Filmstudion","Kamelot","12 mar",2027-03-12,2027-03-12,"https://secure.tickster.com/3guehf3pbrl73yp",NA
 "Konserter","Filmstudion","Kanonenfieber","25 nov",2027-11-25,2027-11-25,"https://www.eventim.se/en/event/kanonenfieber-filmstudion-21964073/",NA
@@ -207,18 +208,16 @@
 "Konserter","Oceanen","Maria W Horn presents: Melting Pillars of Snow","22 apr",2027-04-22,2027-04-22,"https://billetto.se/e/maria-w-horn-presents-melting-pillars-of-snow-biljetter-2104688?utm_campaign=websites&utm_content=SE+7113237&utm_medium=publishers&utm_source=billetto+advertising",NA
 "Konserter","Nefertiti","Maridalen (NO)","7 apr",2027-04-07,2027-04-07,"https://secure.tickster.com/d9bc31ugyjtfx8m",NA
 "Konserter","Nefertiti","Marit Kapla & Martin Hederos","12 mar",2027-03-12,2027-03-12,"https://secure.tickster.com/mymzh0bduwnjyvh",NA
-"Konserter","Filmstudion","Mastodon","20 apr",2027-04-20,2027-04-20,"https://www.ticketmaster.se/event/mastodon-biljetter/1568885150",NA
 "Konserter","Skeppet GBG","Matthew Paige [i Salongen]","14 jan",2027-01-14,2027-01-14,"https://www.skeppetgbg.se/?tribe_events=matthew-paige-i-salongen",NA
 "Konserter","Skeppet GBG","Mattis","19 mar",2027-03-19,2027-03-19,"https://billetto.se/e/2101201",NA
 "Konserter","Liseberg (Stora Scenen)","Meghan Trainor","3 jul",2027-07-03,2027-07-03,"https://secure.tickster.com/8gdj2veyum0d3b5",NA
 "Konserter","Monument","Mgła, Kampfar & In Slaughter Natives 28/3","28 mar",2027-03-28,2027-03-28,"https://www.monument031.com/event/mgla-kampfar-in-slaughter-natives-28-3/",NA
 "Konserter","Musikens Hus (Hängmattan)","Modele + Ond Cirkel","28 maj",2027-05-28,2027-05-28,"https://secure.tickster.com/lh0xllzt4ebwyu0",NA
 "Konserter","Filmstudion","Moonspell - God Is A Vampire Tour Gothenburg 15/4","15 apr",2027-04-15,2027-04-15,"https://secure.tickster.com/23h4efuvm6cwmd8",NA
-"Konserter","Monument","Moonspell – God Is A Vampire Tour Gothenburg 15/4","15 apr",2027-04-15,2027-04-15,"https://www.monument031.com/event/moonspell-god-is-a-vampire-tour-gothenburg-15-4/",NA
+"Konserter","Filmstudion","Moonspell – God Is A Vampire Tour Gothenburg 15/4","15 apr",2027-04-15,2027-04-15,"https://www.monument031.com/event/moonspell-god-is-a-vampire-tour-gothenburg-15-4/",NA
 "Konserter","Trädgår'n","MORAD - EU & UK TOUR 2027 - 10 APRIL - TRÄDGÅR'N","10 apr",2027-04-10,2027-04-10,"https://secure.tickster.com/607ylmcj3pplghw",NA
 "Konserter","Monument","Mork (NO) + Gluttony 5/2","5 feb",2027-02-05,2027-02-05,"https://www.monument031.com/event/mork-no-gluttony-5-2/",NA
 "Konserter","Jacy'z","Mustasch","19 mar",2027-03-19,2027-03-19,"https://secure.tickster.com/e14lathhbk66v77",NA
-"Konserter","Monument","My Secret Garden Synthfest 2027","25 mar",2027-03-25,2027-03-25,"https://secure.tickster.com/txwz55gprxkm7nt",NA
 "Konserter","Monument","My Secret Garden Synthfest 26/3","26 mar",2027-03-26,2027-03-26,"https://www.monument031.com/event/my-secret-garden-synthfest-26-3/",NA
 "Konserter","Liseberg (Lisebergsteatern)","Nalle Puh och hans vänner","24 jan",2027-01-24,2027-01-24,"https://secure.tickster.com/9txke8x3w22ke9v",NA
 "Konserter","Lorensbergsteatern","Nanne - Här är jag!","17 feb",2027-02-17,2027-02-17,"https://showtic.se/evenemangskalender/nanne-har-ar-jag",NA
@@ -242,7 +241,7 @@
 "Konserter","Draken Live","ORSA SPELMÄN, TINA AHLIN & BENGAN JANSON","12 mar",2027-03-12,2027-03-12,"https://www.eventim.se/en/event/orsa-spelmaen-tina-ahlin-bengan-janson-draken-live-22119599/",NA
 "Konserter","Draken Live","Oscar Zia – Tutto Passa Live","13 maj",2027-05-13,2027-05-13,"https://secure.tickster.com/zuj3me0675ena0y",NA
 "Konserter","Trädgår'n","OTTO KNOWS - JULDAGEN 25 DEC - TRÄDGÅR´N","25 dec",2026-12-25,2026-12-25,"https://secure.tickster.com/4fk2bc1zckt9zfg","Utsålt"
-"Konserter","Scandic Göteborg Central","OurPreParty","2 jul",2027-07-02,2027-07-02,"https://secure.tickster.com/n8mxl8pt7pbar2k",NA
+"Konserter","Scandic Göteborg Central","OurPreParty","2, 3 och 9 jul",2027-07-02,2027-07-09,"https://www.spelning.se/konsert/dj-och-dagsfest-scandic-goteborg-central-2-juli",NA
 "Konserter","Wine Mechanics","Parham - Live i vineriet 26/12","26 dec",2026-12-26,2026-12-26,"https://secure.tickster.com/pkdu62targyc9n5",NA
 "Konserter","Valand (Jazzklubben Playhouse)","Per-Erik Hallin","16 apr",2027-04-16,2027-04-16,"https://secure.tickster.com/j7zgth2f7y4nkx9",NA
 "Konserter","Atalante","Piano Curiosity – Anna Brolin & Polina Pohozha","23 jan",2027-01-23,2027-01-23,"https://secure.tickster.com/e3kbkct8huyldu0",NA
@@ -263,7 +262,7 @@
 "Konserter","Trädgår'n","Restricted","9 apr",2027-04-09,2027-04-09,"https://secure.tickster.com/avm8fk3drew2kac",NA
 "Konserter","Monument","Revocation + support Defeated Sanity, Gorod & Carnosus 12/4","12 apr",2027-04-12,2027-04-12,"https://www.monument031.com/event/revocation-defeatedsanity-gorod-carnosus/",NA
 "Konserter","Nefertiti","Richard Spaven (UK)","17 mar",2027-03-17,2027-03-17,"https://secure.tickster.com/8updr48hh4h6z6h",NA
-"Konserter","Haga Konserthall","Rising Stars - I samarbete med Högskolan för scen och musik","21 jan",2027-01-21,2027-01-21,"https://tix.se/sv/gwo/buyingflow/tickets/34355/138756/",NA
+"Konserter","Haga Konserthall","Rising Stars - Uruppföranden av nya verk","21 jan",2027-01-21,2027-01-21,"https://tix.se/sv/gwo/buyingflow/tickets/34355/138756/",NA
 "Konserter","Nefertiti","RIVER","13 feb",2027-02-13,2027-02-13,"https://secure.tickster.com/3965c8wlw44frvp",NA
 "Konserter","Musikens Hus (Stora Scen)","Rosalie Cunningham","15 apr",2027-04-15,2027-04-15,"https://secure.tickster.com/ve49zhy9n6xywc0",NA
 "Konserter","Wallenstam Arena","Sabaton - Mölnlycke","25 feb",2027-02-25,2027-02-25,"https://secure.tickster.com/vzm2dvf74hpp66h","Utsålt"
@@ -306,7 +305,7 @@
 "Konserter","Monument","Taake & Svartkonst 4/2","4 feb",2027-02-04,2027-02-04,"https://www.monument031.com/event/taake-svartkonst-4-2/",NA
 "Konserter","Skeppet GBG","Take Me To Church Country Club: Dagsedlarna + Ole Kirkeng","5 mar",2027-03-05,2027-03-05,"https://billetto.se/e/2022997",NA
 "Konserter","Skeppet GBG","Take Me To Church Country Club: Kiitos för allting + Paisley Fields (US) + Norma (NO)","14 maj",2027-05-14,2027-05-14,"https://billetto.se/e/2042856",NA
-"Konserter","Liseberg (Stora Scenen)","Take That","21 jun",2027-06-21,2027-06-21,"https://secure.tickster.com/vblbmv6znzflgka",NA
+"Konserter","Liseberg (Stora Scenen)","Take That","21 jun",2027-06-21,2027-06-21,"https://secure.tickster.com/en/vblbmv6znzflgka/selectproductgroup",NA
 "Konserter","Filmstudion","tAKiDA","3 apr",2027-04-03,2027-04-03,"https://www.eventim.se/en/event/takida-filmstudion-22357097/",NA
 "Konserter","Nefertiti","Tara Lily (UK)","22 apr",2027-04-22,2027-04-22,"https://secure.tickster.com/xhtf6bj7a1e4uhb",NA
 "Konserter","Gothenburg Film Studios","The Abyss Festival 2027","19 feb",2027-02-19,2027-02-19,"https://secure.tickster.com/zyu3m42xmfhfxkg",NA
@@ -347,7 +346,7 @@
 "Konserter","Draken Live","Tindersticks","26 apr",2027-04-26,2027-04-26,"https://secure.tickster.com/xe2cu5ykdy6t4rz",NA
 "Konserter","Nefertiti","Tomas Janzon med Charles McPherson & Rubem Farias","10 feb",2027-02-10,2027-02-10,"https://secure.tickster.com/urdp0vv03nu9jj2",NA
 "Konserter","Nefertiti","Tomode","6 mar",2027-03-06,2027-03-06,"https://secure.tickster.com/v18frvhzxwjp4d6",NA
-"Konserter","Oceanen","Ton och Rytmverket + Lovi did this","27 feb",2027-02-27,2027-02-27,"https://billetto.se/e/ton-och-rytmverket-lovi-did-this-biljetter-2121922?utm_campaign=websites&utm_content=SE+7113237&utm_medium=publishers&utm_source=billetto+advertising",NA
+"Konserter","Oceanen","Ton och rytmverket + Lovi did this","27 feb",2027-02-27,2027-02-27,"https://billetto.se/e/ton-och-rytmverket-lovi-did-this-biljetter-2121922?utm_campaign=websites&utm_content=SE+7113237&utm_medium=publishers&utm_source=billetto+advertising",NA
 "Konserter","Nefertiti","Too Many Zooz","31 jan",2027-01-31,2027-01-31,"https://secure.tickster.com/5aeyt4py5ttck01",NA
 "Konserter","Musikens Hus","Trettonhelgsblues","5 jan",2027-01-05,2027-01-05,"https://www.ticketmaster.se/event/trettonhelgsblues-biljetter/1573318376",NA
 "Konserter","Haga Konserthall","Trettonhelgskonsert 2027 - Ett nytt år. Nya klanger. En gnistrande musikalisk start.","6 jan",2027-01-06,2027-01-06,"https://tix.se/sv/gwo/buyingflow/tickets/34421/139898/",NA
@@ -359,6 +358,7 @@
 "Konserter","Fyrens Ölkafé","Ultra Lover + Laugh Track","16 jan",2027-01-16,2027-01-16,"https://secure.tickster.com/ppcxv9hgwrardch",NA
 "Konserter","Bananpiren","Valter Nilsson | Bananpiren | Göteborg","19 jun",2027-06-19,2027-06-19,"https://secure.tickster.com/ag38pdkbdrfpc5y",NA
 "Konserter","Råda Rum","Vår underbara värld - Bohuslän Big Band","16 jan",2027-01-16,2027-01-16,"https://nortic.se/ticket/event/86842",NA
+"Konserter","Bananpiren","VÄRLDSREKORDET","5 jun",2027-06-05,2027-06-05,"https://www.universe.com/events/varldsrekordet-en-hemlig-artist-tickets-J5N87V",NA
 "Konserter","Filmstudion","Väster-Ut","17 apr",2027-04-17,2027-04-17,"https://secure.tickster.com/1hxgdh4r7lefe1m",NA
 "Konserter","Trädgår'n","VENGABOYS - 23 JAN - TRÄDGÅRN","23 jan",2027-01-23,2027-01-23,"https://secure.tickster.com/g3187hh69ukw5e1",NA
 "Konserter","Råda Rum","Vier Brillen","21 jan",2027-01-21,2027-01-21,"https://nortic.se/ticket/event/88194",NA

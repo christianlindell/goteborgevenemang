@@ -85,6 +85,7 @@
 "Konserter","Partille Arena","Rock Sensation","12 feb.",2027-02-12,2027-02-12,"https://www.partillearena.se/event/rock-sensation/",NA
 "Teater, opera och dans","Partille Arena","Djungelboken - The Musical","13 mars",2027-03-13,2027-03-13,"https://www.partillearena.se/event/djungelboken/",NA
 "Konserter","Partille Arena","Manowar","15 mars - 14 mars",2027-03-14,2027-03-15,"https://www.partillearena.se/event/manowar/",NA
+"Teater, opera och dans","Partille Arena","Caporalesfestivalen","27 mars",2027-03-27,2027-03-27,"https://www.partillearena.se/event/caporalesfestivalen/",NA
 "Konserter","Partille Arena","The Human League","9 juni",2027-06-09,2027-06-09,"https://www.partillearena.se/event/the-human-league/","Inställt"
 "Konserter","Partille Arena","Viking - A Live Action Musical","29 jan.",2027-01-29,2027-01-29,"https://www.partillearena.se/event/viking-a-live-action-musical/",NA
 "Pubquiz","Restaurang Olivedal, Ranängsgatan 8","Quiz på Restaurang Olivedal","Tisdagar, 19.00 (startar 4 november)",2026-12-22,NA,"https://olivedal.se/quiz-goteborg/","Återkommande"
@@ -124,7 +125,6 @@
 "Teater, opera och dans","Göteborgs Stadsteater (Stora Scen)","Tolvskillingsoperan","Premiär 19 mars 2027",2027-03-19,NA,"https://tickets.stadsteatern.goteborg.se/sv/buyingflow/tickets/31875/",NA
 "Teater, opera och dans","Göteborgs Stadsteater (Studion)","Gengångare","Premiär 2 april 2027",2027-04-02,NA,"https://tickets.stadsteatern.goteborg.se/sv/buyingflow/tickets/31877/",NA
 "Teater, opera och dans","Göteborgs Stadsteater (Lilla Scen)","Död son","Urpremiär 16 april 2027",2027-04-16,NA,"https://tickets.stadsteatern.goteborg.se/sv/buyingflow/tickets/31883/",NA
-"Konserter","Konserthuset","Nötknäpparen – klassisk julbalett med stråkkvartett","21 dec",2026-12-21,2026-12-21,"https://www.gso.se/program/konserter/notknapparen-klassisk-julbalett-med-strakkvartett/",NA
 "Konserter","Konserthuset","Christmas Night","22 dec 19.00",2026-12-22,2026-12-22,"https://www.gso.se/program/konserter/christmas-night-8/",NA
 "Konserter","Konserthuset","Polstjärnepriset 2027","5 jan 15.00",2027-01-05,2027-01-05,"https://www.gso.se/program/konserter/polstjarnepriset-2027/",NA
 "Konserter","Konserthuset","GSOplay: Polstjärnepriset 2027","5 jan 15.00",2027-01-05,2027-01-05,"https://www.gso.se/gsoplay/klipp/polstjarnepriset-2027/",NA
@@ -186,7 +186,7 @@
 "Konserter","Konserthuset","Camerata Nordica String Octet","5 apr 19.00",2027-04-05,2027-04-05,"https://www.gso.se/program/konserter/camerata-nordica-string-octet/",NA
 "Konserter","Konserthuset","Kungliga Filharmonikerna och Bruce Liu","9 apr 18.00",2027-04-09,2027-04-09,"https://www.gso.se/program/konserter/kungliga-filharmonikerna-och-bruce-liu/",NA
 "Konserter","Konserthuset","Fikastråket","10 apr 11.00",2027-04-10,2027-04-10,"https://www.gso.se/program/konserter/fikastraket-2026-2027-5/",NA
-"Konserter","Konserthuset","Jag är Carola - -En musikalisk livsberättels","10 apr 19.00",2027-04-10,2027-04-10,"https://www.gso.se/program/konserter/jag-ar-carola-en-musikalisk-livsberattels/",NA
+"Konserter","Konserthuset","Jag är Carola - -En musikalisk livsberättelse","10 apr 19.00",2027-04-10,2027-04-10,"https://www.gso.se/program/konserter/jag-ar-carola-en-musikalisk-livsberattels/",NA
 "Konserter","Konserthuset","Karin Hammar Fab 4","12 apr 19.00",2027-04-12,2027-04-12,"https://www.gso.se/program/konserter/karin-hammar-fab-4/",NA
 "Konserter","Konserthuset","Symfoniska sagor","14 apr 19.00",2027-04-14,2027-04-14,"https://www.gso.se/program/konserter/symfoniska-sagor/",NA
 "Konserter","Konserthuset","Göteborgs Symfoniker gästar Vara Konserthus","15 apr 19.00",2027-04-15,2027-04-15,"https://www.gso.se/program/konserter/gso-jaime-martin-vara-konserthus/",NA
@@ -299,21 +299,21 @@
 "Konserter","Pustervik (Pustervik)","José González","26 maj",2027-05-26,2027-05-26,"https://secure.tickster.com/duylvj9paxmftp2",NA
 "Konserter","Pustervik (Pustervik)","The Pineapple Thief","28 maj",2027-05-28,2027-05-28,"https://secure.tickster.com/1nbhre3hrrxn8p2",NA
 "Konserter","Pustervik (Pustervik)","Steel Pulse","4 jun",2027-06-04,2027-06-04,"https://secure.tickster.com/v2/sv/lnvldtlvy93glrb/qutk00/tickets",NA
-"Film","Hagabion","You Can See Everything","22, 27 och 30 dec",2026-12-22,2026-12-30,"https://bio.se/biografer/hagabion/film/50093/you-can-see-everything",NA
-"Film","Hagabion","How to Divorce During the War","22, 26 och 28 dec",2026-12-22,2026-12-28,"https://bio.se/biografer/hagabion/film/50452/how-to-divorce-during-the-war",NA
+"Film","Hagabion","You Can See Everything","22 dec – 5 jan (5 visningar)",2026-12-22,2027-01-05,"https://bio.se/biografer/hagabion/film/50093/you-can-see-everything",NA
+"Film","Hagabion","How to Divorce During the War","22 dec – 7 jan (6 visningar)",2026-12-22,2027-01-07,"https://bio.se/biografer/hagabion/film/50452/how-to-divorce-during-the-war",NA
 "Film","Hagabion","Jakten på Jultomten","25, 26 och 30 dec",2026-12-25,2026-12-30,"https://bio.se/biografer/hagabion/film/49221/jakten-pa-jultomten",NA
-"Film","Hagabion","Dante & miljonerna","25 dec – 30 dec (5 visningar)",2026-12-25,2026-12-30,"https://bio.se/biografer/hagabion/film/42471/dante-miljonerna",NA
-"Film","Hagabion","Den älskade","25 dec – 29 dec (4 visningar)",2026-12-25,2026-12-29,"https://bio.se/biografer/hagabion/film/50726/den-alskade",NA
+"Film","Hagabion","Dante & miljonerna","25 dec – 5 jan (7 visningar)",2026-12-25,2027-01-05,"https://bio.se/biografer/hagabion/film/42471/dante-miljonerna",NA
+"Film","Hagabion","Den älskade","25 dec – 7 jan (9 visningar)",2026-12-25,2027-01-07,"https://bio.se/biografer/hagabion/film/50726/den-alskade",NA
 "Film","Hagabion","Family Time","25 dec",2026-12-25,2026-12-25,"https://bio.se/biografer/hagabion/film/35910/family-time",NA
-"Film","Hagabion","Fatherland","25 dec – 30 dec (6 visningar)",2026-12-25,2026-12-30,"https://bio.se/biografer/hagabion/film/49654/fatherland",NA
-"Film","Hagabion","Färskt vatten till blommorna","25 dec – 30 dec (5 visningar)",2026-12-25,2026-12-30,"https://bio.se/biografer/hagabion/film/45281/farskt-vatten-till-blommorna",NA
-"Film","Hagabion","Jävla karlar","25 och 29 dec",2026-12-25,2026-12-29,"https://bio.se/biografer/hagabion/film/42364/javla-karlar",NA
+"Film","Hagabion","Fatherland","25 dec – 7 jan (13 visningar)",2026-12-25,2027-01-07,"https://bio.se/biografer/hagabion/film/49654/fatherland",NA
+"Film","Hagabion","Färskt vatten till blommorna","25 dec – 6 jan (10 visningar)",2026-12-25,2027-01-06,"https://bio.se/biografer/hagabion/film/45281/farskt-vatten-till-blommorna",NA
+"Film","Hagabion","Jävla karlar","25 dec, 29 dec, 1 jan",2026-12-25,2027-01-01,"https://bio.se/biografer/hagabion/film/42364/javla-karlar",NA
 "Film","Hagabion","Stargate: En julberättelse","26 dec",2026-12-26,2026-12-26,"https://bio.se/biografer/hagabion/film/39717/stargate-en-julberattelse",NA
 "Film","Hagabion","Sirât","26 dec",2026-12-26,2026-12-26,"https://bio.se/biografer/hagabion/film/40468/sir-t",NA
-"Film","Hagabion","Away","27, 28 och 29 dec",2026-12-27,2026-12-29,"https://bio.se/biografer/hagabion/film/49859/away",NA
+"Film","Hagabion","Away","27 dec – 4 jan (5 visningar)",2026-12-27,2027-01-04,"https://bio.se/biografer/hagabion/film/49859/away",NA
 "Film","Hagabion","Sound of Falling","27 dec",2026-12-27,2026-12-27,"https://bio.se/biografer/hagabion/film/40435/sound-of-falling",NA
 "Film","Hagabion","The Little Sister","28 dec",2026-12-28,2026-12-28,"https://bio.se/biografer/hagabion/film/40456/the-little-sister",NA
-"Film","Hagabion","Vindens sång","28 dec",2026-12-28,2026-12-28,"https://bio.se/biografer/hagabion/film/42026/vindens-sang",NA
+"Film","Hagabion","Vindens sång","28 dec – 7 jan (4 visningar)",2026-12-28,2027-01-07,"https://bio.se/biografer/hagabion/film/42026/vindens-sang",NA
 "Film","Hagabion","VÄRN","29 dec",2026-12-29,2026-12-29,"https://bio.se/biografer/hagabion/film/40667/varn",NA
 "Film","Hagabion","Smugglaren","30 dec",2026-12-30,2026-12-30,"https://bio.se/biografer/hagabion/film/45857/smugglaren",NA
 "Film","Hagabion","Ett hus i Portugal","30 dec",2026-12-30,2026-12-30,"https://bio.se/biografer/hagabion/film/50588/ett-hus-i-portugal",NA
@@ -418,7 +418,6 @@
 "Konserter","Musikens Hus & Hängmattan Kök & Bar","Cardinal Black","12 maj",2027-05-12,2027-05-12,"https://www.seetickets.com/event/cardinal-black-musikens-hus/musikens-hus/3750496",NA
 "Konserter","Musikens Hus & Hängmattan Kök & Bar","The Flower Kings","19 feb",2027-02-19,2027-02-19,"https://secure.tickster.com/sv/wfmpzunmhb31cre/products",NA
 "Konserter","Trädgår’n","Haaks","19 mar",2027-03-19,2027-03-19,"https://www.tickster.com/se/sv/events/lm8nh4gg29n7l3w/2027-03-19/haaks-live-2027",NA
-"Konserter","Haga Konserthall","A Solid Christmas Concert","21 dec",2026-12-21,2026-12-21,"https://gwo.se/event/julkonsert-med-solid-gospel-reningsborg-gnistrande-gastspel/",NA
 "Konserter","Wine Mechanics","Parham – Live i vineriet","26 dec",2026-12-26,2026-12-26,"https://secure.tickster.com/sv/pkdu62targyc9n5/products",NA
 "Konserter","Wine Mechanics","Jelly Crystal – Live i Vineriet","7 jan",2027-01-07,2027-01-07,"https://secure.tickster.com/sv/wzyyy3jhx68uzwh/gtkpz7bmnxg4v6v/products",NA
 "Konserter","Wine Mechanics","Silvana Imam – Live i Vineriet","29 dec",2026-12-29,2026-12-29,"https://secure.tickster.com/sv/zh9a6pc60he9w4a/products",NA
@@ -511,8 +510,11 @@
 "Konserter","Nefertiti","Zacke","25 mar",2027-03-25,2027-03-25,"https://secure.tickster.com/96h6pven74jhu39",NA
 "Konserter","Nefertiti","Diset","2 apr",2027-04-02,2027-04-02,"https://secure.tickster.com/16e2wn95t5d6uck",NA
 "Konserter","Playhouse","Henning Ulléns trio","3 apr",2027-04-03,2027-04-03,"https://www.tickster.com/se/sv/events/j3d1jz39cm9xd04/2027-04-03/henning-ullen-trio",NA
+"Konserter","Made in Ringön","Ringön Riot Garage Night – Glädjens Hus + Pipistrella","16 jan",2027-01-16,2027-01-16,"https://billet.to/2105171-got",NA
+"Konserter","Vega Bryggeri","Ringön Riot Action Night at Vega Bryggeri","18 apr",2027-04-18,2027-04-18,"https://billet.to/2028072-got",NA
+"Konserter","Jacy’z Hotel & Resort","Gregory Porter","11 jun",2027-06-11,2027-06-11,"https://www.tickster.com/se/sv/events/27kahrxdfb8ghyw/2027-06-11/gregory-porter",NA
 "Konserter","Porter Pelle","6/2-2027 Vier Brillen","6 feb",2027-02-06,2027-02-06,"https://secure.tickster.com/htf7rlrlv4wn6hj",NA
-"Konserter","Trädgår'n","60 Minutes Of Soul, A Tribute To Tom Jones!","2 apr",2027-04-02,2027-04-02,"https://www.ticketmaster.se/event/60-minutes-of-soul-a-tribute-to-tom-jones-biljetter/1478239254",NA
+"Konserter","Trädgår'n","60 Minutes Of Soul, A Tribute To Tom Jones!","2 och 3 apr",2027-04-02,2027-04-03,"https://www.spelning.se/konsert/soul-sessions-isaac-the-soul-machine-tradgarn-goteborg-2-april",NA
 "Konserter","Valand","A Tribute To Lemmy Kilmister","26 dec",2026-12-26,2026-12-26,"https://secure.tickster.com/8b1ptgg96nydpep",NA
 "Konserter","Frihamnen Arena","Alex Warren","12 jun",2027-06-12,2027-06-12,"https://secure.tickster.com/x0lh7h4fkc2kzd0",NA
 "Konserter","Skeppet GBG","Angstbadan + Ebba & The Flat Tire Band","12 mar",2027-03-12,2027-03-12,"https://billetto.se/e/2105100",NA
@@ -543,7 +545,7 @@
 "Konserter","Frihamnen Arena","Butterfly Festival 2027","11 jun",2027-06-11,2027-06-11,"https://secure.tickster.com/vtb7cp0n35zy5vy",NA
 "Konserter","Draken Live","Candlelight: Hyllning till Adele","20 feb",2027-02-20,2027-02-20,"https://feverup.com/m/777600",NA
 "Konserter","Draken Live","Candlelight: Hyllning till Michael Jackson","17 jan",2027-01-17,2027-01-17,"https://feverup.com/m/694254",NA
-"Konserter","Draken Live","Candlelight: Queen vs. ABBA","17 jan, 19 feb",2027-01-17,2027-02-19,"https://www.spelning.se/konsert/candlelight-queen-vs-abba-draken-live-17-januari",NA
+"Konserter","Draken Live","Candlelight: Queen vs. ABBA","17 jan, 19 feb, 20 feb",2027-01-17,2027-02-20,"https://www.spelning.se/konsert/candlelight-queen-vs-abba-draken-live-17-januari",NA
 "Konserter","Draken Live","Candlelight: The Lord of the Rings","2 jan",2027-01-02,2027-01-02,"https://www.spelning.se/konsert/candlelight-the-lord-of-the-rings-draken-live-2-januari-1",NA
 "Konserter","Draken Live","Candlelight: Vivaldis Fyra årstider","2 jan",2027-01-02,2027-01-02,"https://feverup.com/m/651612",NA
 "Konserter","Skeppet GBG","CASHY – Johnny Cash & June Carter Tribute Show","5 jun",2027-06-05,2027-06-05,"https://billetto.se/e/2107078",NA
@@ -616,6 +618,8 @@
 "Konserter","Skeppet GBG","James Felice & Will Lawrence (The Felice Brothers)","10 mar",2027-03-10,2027-03-10,"https://billetto.se/e/2049474",NA
 "Konserter","Skeppet GBG","James Yorkston | Förband: Peter Morén","20 jan",2027-01-20,2027-01-20,"https://billetto.se/e/2018843",NA
 "Konserter","Råda Rum","Joel Nunez (USA) - Get Ready - Mölnlycke Råda Rum","25 apr",2027-04-25,2027-04-25,"https://nortic.se/ticket/event/84269",NA
+"Konserter","Nefertiti","Johan Airijoki - DAG 2","19 mar",2027-03-19,2027-03-19,"https://secure.tickster.com/985xpfjd6x6un0a",NA
+"Konserter","Nefertiti","Johan Airijoki - DAG 3","20 mar",2027-03-20,2027-03-20,"https://secure.tickster.com/3l4b85vpkdkzvh0",NA
 "Konserter","Masthuggskyrkan","John Lundvik - Änglavakt 2027","10 apr",2027-04-10,2027-04-10,"https://nortic.se/ticket/event/90216",NA
 "Konserter","Nefertiti","Jonathan Ferr (BR)","28 apr",2027-04-28,2027-04-28,"https://secure.tickster.com/zjaal48v1x01bjp",NA
 "Konserter","Fyrens Ölkafé","Joni Ekman Group + Electric Friend","30 jan",2027-01-30,2027-01-30,"https://secure.tickster.com/f5mtjmmw806yhn1",NA
@@ -641,13 +645,11 @@
 "Konserter","Jacy'z","Mansplaining med Solala","29 maj",2027-05-29,2027-05-29,"https://secure.tickster.com/v7hggpp1xp4zra8",NA
 "Konserter","Oceanen","Maria W Horn presents: Melting Pillars of Snow","22 apr",2027-04-22,2027-04-22,"https://billetto.se/e/maria-w-horn-presents-melting-pillars-of-snow-biljetter-2104688?utm_campaign=websites&utm_content=SE+7113237&utm_medium=publishers&utm_source=billetto+advertising",NA
 "Konserter","Nefertiti","Maridalen (NO)","7 apr",2027-04-07,2027-04-07,"https://secure.tickster.com/d9bc31ugyjtfx8m",NA
-"Konserter","Filmstudion","Mastodon","20 apr",2027-04-20,2027-04-20,"https://www.ticketmaster.se/event/mastodon-biljetter/1568885150",NA
 "Konserter","Skeppet GBG","Matthew Paige [i Salongen]","14 jan",2027-01-14,2027-01-14,"https://www.skeppetgbg.se/?tribe_events=matthew-paige-i-salongen",NA
 "Konserter","Skeppet GBG","Mattis","19 mar",2027-03-19,2027-03-19,"https://billetto.se/e/2101201",NA
 "Konserter","Musikens Hus (Hängmattan)","Modele + Ond Cirkel","28 maj",2027-05-28,2027-05-28,"https://secure.tickster.com/lh0xllzt4ebwyu0",NA
 "Konserter","Filmstudion","Moonspell - God Is A Vampire Tour Gothenburg 15/4","15 apr",2027-04-15,2027-04-15,"https://secure.tickster.com/23h4efuvm6cwmd8",NA
-"Konserter","Monument","Moonspell – God Is A Vampire Tour Gothenburg 15/4","15 apr",2027-04-15,2027-04-15,"https://www.monument031.com/event/moonspell-god-is-a-vampire-tour-gothenburg-15-4/",NA
-"Konserter","Monument","My Secret Garden Synthfest 2027","25 mar",2027-03-25,2027-03-25,"https://secure.tickster.com/txwz55gprxkm7nt",NA
+"Konserter","Filmstudion","Moonspell – God Is A Vampire Tour Gothenburg 15/4","15 apr",2027-04-15,2027-04-15,"https://www.monument031.com/event/moonspell-god-is-a-vampire-tour-gothenburg-15-4/",NA
 "Konserter","Liseberg (Lisebergsteatern)","Nalle Puh och hans vänner","24 jan",2027-01-24,2027-01-24,"https://secure.tickster.com/9txke8x3w22ke9v",NA
 "Konserter","Trädgår'n","NEELIX - 16 APRIL - TRÄDGÅR'N","16 apr",2027-04-16,2027-04-16,"https://secure.tickster.com/84bkbelmp72nfx2",NA
 "Konserter","Jacy'z","Newkid Akust-ish","6 mar",2027-03-06,2027-03-06,"https://secure.tickster.com/fkangzewhw8aj31","Utsålt"
@@ -674,7 +676,7 @@
 "Konserter","Trädgår'n","Queen of The Night - Whitney Houston Friday","12 mar",2027-03-12,2027-03-12,"https://secure.tickster.com/lunbtu4kmupwred",NA
 "Konserter","Trädgår'n","Queen of The Night - Whitney Houston Saturday","13 mar",2027-03-13,2027-03-13,"https://secure.tickster.com/ldndbydmrc1h8c7",NA
 "Konserter","Trädgår'n","Restricted","9 apr",2027-04-09,2027-04-09,"https://secure.tickster.com/avm8fk3drew2kac",NA
-"Konserter","Haga Konserthall","Rising Stars - I samarbete med Högskolan för scen och musik","21 jan",2027-01-21,2027-01-21,"https://tix.se/sv/gwo/buyingflow/tickets/34355/138756/",NA
+"Konserter","Haga Konserthall","Rising Stars - Uruppföranden av nya verk","21 jan",2027-01-21,2027-01-21,"https://tix.se/sv/gwo/buyingflow/tickets/34355/138756/",NA
 "Konserter","Wallenstam Arena","Sabaton - Mölnlycke","25 feb",2027-02-25,2027-02-25,"https://secure.tickster.com/vzm2dvf74hpp66h","Utsålt"
 "Konserter","Trädgår'n","SAGA - The Generations Tour 1977-2027","1 maj",2027-05-01,2027-05-01,"https://secure.tickster.com/kf386e9ry2euk86",NA
 "Konserter","Oceanen","Saint Just + Bad Lore","5 feb",2027-02-05,2027-02-05,"https://billetto.se/e/saint-just-bad-lore-biljetter-2106934?utm_campaign=websites&utm_content=SE+7113237&utm_medium=publishers&utm_source=billetto+advertising",NA
@@ -715,7 +717,7 @@
 "Konserter","Liseberg (Lisebergsteatern)","The Wall performed by Friends of Floyd","16 och 17 mar",2027-03-16,2027-03-17,"https://www.spelning.se/konsert/the-wall-performed-by-friends-of-floyd-lisebergsteatern-16-mars",NA
 "Konserter","Musikens Hus (Hängmattan)","There is a light","13 feb, 6 mar, 3 apr",2027-02-13,2027-04-03,"https://www.spelning.se/konsert/dj-isabelle-hangmattan-13-februari",NA
 "Konserter","Göteborgs Domkyrka","Tidlös – Rachmaninov & Lidholm","13 mar",2027-03-13,2027-03-13,"https://nortic.se/ticket/event/90153",NA
-"Konserter","Oceanen","Ton och Rytmverket + Lovi did this","27 feb",2027-02-27,2027-02-27,"https://billetto.se/e/ton-och-rytmverket-lovi-did-this-biljetter-2121922?utm_campaign=websites&utm_content=SE+7113237&utm_medium=publishers&utm_source=billetto+advertising",NA
+"Konserter","Oceanen","Ton och rytmverket + Lovi did this","27 feb",2027-02-27,2027-02-27,"https://billetto.se/e/ton-och-rytmverket-lovi-did-this-biljetter-2121922?utm_campaign=websites&utm_content=SE+7113237&utm_medium=publishers&utm_source=billetto+advertising",NA
 "Konserter","Haga Konserthall","Trettonhelgskonsert 2027 - Ett nytt år. Nya klanger. En gnistrande musikalisk start.","6 jan",2027-01-06,2027-01-06,"https://tix.se/sv/gwo/buyingflow/tickets/34421/139898/",NA
 "Konserter","Liseberg (Lisebergsteatern)","Trollkarlen från Oz","21 och 22 maj",2027-05-21,2027-05-22,"https://www.spelning.se/konsert/trollkarlen-fran-oz-lisebergsteatern-21-maj",NA
 "Konserter","Oceanen","Trots + Retch","6 feb",2027-02-06,2027-02-06,"https://billetto.se/e/trots-retch-biljetter-2106839?utm_campaign=websites&utm_content=SE+7113237&utm_medium=publishers&utm_source=billetto+advertising",NA
@@ -765,7 +767,7 @@
 "Film","Bio Roy","Behemoth","9 jan",2027-01-09,2027-01-09,"https://www.bioroy.se/program/behemoth",NA
 "Film","Bio Roy","Jönssonligan & Wall Enberg","22 dec",2026-12-22,2026-12-22,"https://www.bioroy.se/program/jonssonligan-wall-enberg",NA
 "Film","Bio Roy","Dune: Part Three","26 dec",2026-12-26,2026-12-26,"https://www.bioroy.se/program/dune-part-three",NA
-"Film","Bio Roy","Den älskade","21 dec",2026-12-21,2026-12-21,"https://www.bioroy.se/program/den-alskade",NA
+"Film","Bio Roy","Den älskade","29 dec",2026-12-29,2026-12-29,"https://www.bioroy.se/program/den-alskade",NA
 "Film","Bio Roy","Färskt vatten till blommorna","25 dec – 11 jan",2026-12-25,2027-01-11,"https://www.bioroy.se/program/farskt-vatten-till-blommorna",NA
 "Film","Bio Roy","Wicker","26 dec",2026-12-26,2026-12-26,"https://www.bioroy.se/program/wicker",NA
 "Film","Bio Roy","The Unknown","Premiär 26 mar 2027",2027-03-26,NA,"https://www.bioroy.se/program/the-unknown",NA
@@ -781,7 +783,7 @@
 "Film","Bio Roy","Club Kid","7 jan",2027-01-07,2027-01-07,"https://www.bioroy.se/program/club-kid",NA
 "Film","Bio Roy","The Comeback King","Premiär 26 mar 2027",2027-03-26,NA,"https://www.bioroy.se/program/the-comeback-king",NA
 "Film","Bio Roy","Narnia: Min morbror trollkarlen","Premiär 12 feb 2027",2027-02-12,NA,"https://www.bioroy.se/program/narnia-min-morbror-trollkarlen",NA
-"Film","Bio Roy","Chopin - en sonat i Paris","21 dec",2026-12-21,2026-12-21,"https://www.bioroy.se/program/chopin-en-sonat-i-paris",NA
+"Film","Bio Roy","Chopin - en sonat i Paris","7 jan",2027-01-07,2027-01-07,"https://www.bioroy.se/program/chopin-en-sonat-i-paris",NA
 "Film","Bio Roy","Artificial","13 feb",2027-02-13,2027-02-13,"https://www.bioroy.se/program/artificial",NA
 "Film","Bio Roy","Kvinna okänd","Premiär 19 feb 2027",2027-02-19,NA,"https://www.bioroy.se/program/kvinna-okand",NA
 "Film","Bio Roy","The Debut","6 jan",2027-01-06,2027-01-06,"https://www.bioroy.se/program/the-debut",NA
@@ -792,7 +794,7 @@
 "Film","Bio Roy","I Play Rocky","29 dec",2026-12-29,2026-12-29,"https://www.bioroy.se/program/i-play-rocky",NA
 "Film","Bio Roy","You Can See Everything","22 dec – 6 jan",2026-12-22,2027-01-06,"https://www.bioroy.se/program/you-can-see-everything",NA
 "Film","Bio Roy","National Theatre: Hay Fever","7 mar",2027-03-07,2027-03-07,"https://www.bioroy.se/program/national-theatre-hay-fever",NA
-"Film","Bio Roy","Valter Nilsson & Stigberget - Live på Bananpiren","21 dec – 27 dec",2026-12-21,2026-12-27,"https://www.bioroy.se/program/valter-nilsson-stigberget-live-pa-bananpiren",NA
+"Film","Bio Roy","Valter Nilsson & Stigberget - Live på Bananpiren","27 dec",2026-12-27,2026-12-27,"https://www.bioroy.se/program/valter-nilsson-stigberget-live-pa-bananpiren",NA
 "Film","Bio Roy","La Bola Negra","14 jan",2027-01-14,2027-01-14,"https://www.bioroy.se/program/la-bola-negra",NA
 "Film","Bio Roy","Elsinore","26 feb",2027-02-26,2027-02-26,"https://www.bioroy.se/program/elsinore",NA
 "Film","Bio Roy","Everybody Digs Bill Evans","Premiär 12 feb 2027",2027-02-12,NA,"https://www.bioroy.se/program/everybody-digs-bill-evans",NA
