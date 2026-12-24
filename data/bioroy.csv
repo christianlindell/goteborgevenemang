@@ -1,11 +1,11 @@
 "kategori","plats","titel","datum_text","start","slut","lank","status"
 "Film","Bio Roy","Häxan","30 okt",2027-10-30,2027-10-30,"https://www.bioroy.se/program/haxan",NA
 "Film","Bio Roy","Sing Along: Grease","13 apr",2027-04-13,2027-04-13,"https://www.bioroy.se/program/sing-along-grease",NA
-"Film","Bio Roy","Love Actually","23 dec",2026-12-23,2026-12-23,"https://www.bioroy.se/program/love-actually",NA
+"Film","Bio Roy","Love Actually","Kommer snart",NA,NA,"https://www.bioroy.se/program/love-actually",NA
 "Film","Bio Roy","Sagan om ringen - trilogin","Kommer snart",NA,NA,"https://www.bioroy.se/program/sagan-om-ringen-trilogin",NA
 "Film","Bio Roy","Berlinfilharmonikernas Nyårskonsert","31 dec",2026-12-31,2026-12-31,"https://www.bioroy.se/program/berlinfilharmonikernas-nyarskonsert",NA
 "Film","Bio Roy","Party Along: Mamma Mia!","12 maj",2027-05-12,2027-05-12,"https://www.bioroy.se/program/party-along-mamma-mia",NA
-"Film","Bio Roy","The Holdovers","23 dec",2026-12-23,2026-12-23,"https://www.bioroy.se/program/the-holdovers",NA
+"Film","Bio Roy","The Holdovers","Premiär 5 jan 2024",2024-01-05,NA,"https://www.bioroy.se/program/the-holdovers",NA
 "Film","Bio Roy","Twin Peaks: Fire Walk With Me","24 feb",2027-02-24,2027-02-24,"https://www.bioroy.se/program/twin-peaks-fire-walk-with-me",NA
 "Film","Bio Roy","Sing Along: Bohemian Rhapsody","13 mar",2027-03-13,2027-03-13,"https://www.bioroy.se/program/sing-along-bohemian-rhapsody",NA
 "Film","Bio Roy","Biosalongen abonnerad","Kommer snart",NA,NA,"https://www.bioroy.se/program/biosalongen-abonnerad",NA
@@ -70,7 +70,7 @@
 "Film","Bio Roy","Arne Goes to Space","28 dec",2026-12-28,2026-12-28,"https://www.bioroy.se/program/arne-goes-to-space",NA
 "Film","Bio Roy","The Last Supper - The Passion by Leonardo da Vinci","28 feb",2027-02-28,2027-02-28,"https://www.bioroy.se/program/the-last-supper-the-passion-by-leonardo-da-vinci",NA
 "Film","Bio Roy","Jim Queen","10 feb",2027-02-10,2027-02-10,"https://www.bioroy.se/program/jim-queen",NA
-"Film","Bio Roy","Black Christmas","23 dec",2026-12-23,2026-12-23,"https://www.bioroy.se/program/black-christmas",NA
+"Film","Bio Roy","Black Christmas","Kommer snart",NA,NA,"https://www.bioroy.se/program/black-christmas",NA
 "Film","Bio Roy","Sex, lögner och videoband","8 apr",2027-04-08,2027-04-08,"https://www.bioroy.se/program/sex-logner-och-videoband",NA
 "Film","Bio Roy","Marie Antoinette","2 jan",2027-01-02,2027-01-02,"https://www.bioroy.se/program/marie-antoinette",NA
 "Film","Bio Roy","Cabaret","23 jun",2027-06-23,2027-06-23,"https://www.bioroy.se/program/cabaret",NA
@@ -93,3 +93,4 @@
 "Film","Bio Roy","Tender Loving Care","Premiär 26 mar 2027",2027-03-26,NA,"https://www.bioroy.se/program/tender-loving-care",NA
 "Film","Bio Roy","Vår orkester heter bob hund och vi är dom enda som kan säga det","Premiär 2 apr 2027",2027-04-02,NA,"https://www.bioroy.se/program/var-orkester-heter-bob-hund-och-vi-ar-dom-enda-som-kan-saga-det",NA
 "Film","Bio Roy","Panic Carefully","Premiär 9 apr 2027",2027-04-09,NA,"https://www.bioroy.se/program/panic-carefully",NA
+"Film","Bio Roy","Carlo Acutis - the Millennial Saint","18 jan",2027-01-18,2027-01-18,"https://www.bioroy.se/program/carlo-acutis-the-millennial-saint",NA
