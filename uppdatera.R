@@ -4,7 +4,8 @@
 # Körs från projektmappen:  Rscript uppdatera.R
 #
 # Om en källa misslyckas eller plötsligt ger noll rader används den senast
-# sparade filen i data/ för den källan, och sidan visar en varning.
+# sparade filen i data/ för den källan, och sidan visar en varning. Undantag:
+# källorna i TOMT_OK (R/kallor.R) får vara tomma.
 
 source("R/hjalp.R")
 source("R/kallor.R")
@@ -16,12 +17,15 @@ HORISONT <- IDAG + 180   # visa evenemang ett halvår framåt
 
 dir.create("data", showWarnings = FALSE)
 varningar <- character()
+utan_program <- character()
 
 las_cache <- function(namn) {
   f <- file.path("data", paste0(namn, ".csv"))
   if (!file.exists(f)) return(tom_tabell())
   x <- utils::read.csv(f, encoding = "UTF-8", stringsAsFactors = FALSE)
+  if (!nrow(x)) return(tom_tabell())
   x$start <- as.Date(x$start); x$slut <- as.Date(x$slut)
+  if (is.null(x$biljett)) x$biljett <- x$lank   # filer sparade före 2026-12-29
   tibble::as_tibble(x)
 }
 
@@ -29,7 +33,10 @@ resultat <- purrr::imap(KALLOR, function(fn, namn) {
   ny <- tryCatch(fn(), error = function(e) {
     message(namn, ": FEL - ", conditionMessage(e)); NULL
   })
-  if (is.null(ny) || nrow(ny) == 0) {
+  if (!is.null(ny) && nrow(ny) == 0 && namn %in% names(TOMT_OK)) {
+    message(namn, ": inga kommande visningar")
+    utan_program <<- c(utan_program, TOMT_OK[[namn]])
+  } else if (is.null(ny) || nrow(ny) == 0) {
     message(namn, ": använder sparad data")
     varningar <<- c(varningar, namn)
     return(las_cache(namn))
@@ -83,5 +90,5 @@ utils::write.csv(ev, "data/evenemang.csv", row.names = FALSE, fileEncoding = "UT
 scener <- tryCatch(scen_koordinater(ev), error = function(e) {
   message("karta: positioner kunde inte uppdateras - ", conditionMessage(e)); las_scener()
 })
-bygg_sida(ev, varningar, "_site/index.html", scener = scener)
+bygg_sida(ev, varningar, "_site/index.html", scener = scener, utan_program = utan_program)
 message("Klart: ", nrow(ev), " evenemang, ", length(varningar), " källor med varning.")

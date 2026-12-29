@@ -44,9 +44,11 @@ Positionerna finns i `data/scener.csv` (scen, lat, lng, källa) och hanteras av 
 
 Om en källa ger fel eller noll rader använder skriptet den senast sparade filen `data/<källa>.csv` och sidan visar en varning högst upp. Rätta då motsvarande funktion i `R/kallor.R` – oftast har webbplatsen bytt CSS-klasser.
 
+Biograferna i `TOMT_OK` (Bio Aftonstjärnan, Frölundabion och Angereds Bio) har uppehåll mellan säsongerna. Svarar bio.se utan fel men med noll visningar töms deras fil, och under Film står det att de saknar kommande visningar. Nya filmer kommer med automatiskt när de går att boka på bio.se.
+
 ## Lägga till en källa
 
-1. Skriv en funktion i `R/kallor.R` som returnerar samma kolumner som `tom_tabell()` i `R/hjalp.R`.
+1. Skriv en funktion i `R/kallor.R` som returnerar samma kolumner som `tom_tabell()` i `R/hjalp.R`. `lank` ska gå till beskrivningen av evenemanget (titeln på sidan) och `biljett` till bokningen (länken "Biljetter"). Utan `biljett` används `lank` för båda.
 2. Lägg till den i listan `KALLOR` längst ned i samma fil.
 3. Lägg till en länk i `KALLLANKAR` i `R/bygg_sida.R`.
 

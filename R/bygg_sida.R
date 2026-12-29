@@ -43,18 +43,20 @@ rad_html <- function(r) {
     esc(r$datum_text),
     esc(r$plats),
     status,
-    esc(r$lank),
+    esc(r$biljett),
     if (r$kategori == QUIZ) "Mer info" else "Biljetter"
   )
 }
 
 # `scener`: tabell scen/lat/lng för kartfliken (se R/karta.R).
+# `utan_program`: namn på biografer som just nu saknar kommande visningar.
 bygg_sida <- function(
   ev,
   varningar,
   fil,
   uppdaterad = Sys.time(),
-  scener = las_scener()
+  scener = las_scener(),
+  utan_program = character()
 ) {
   ev$plats_kort <- sub("\\s*\\(.*$|,.*$", "", ev$plats)
   ev <- ev[order(ev$kategori, !is.na(ev$start), ev$start, ev$titel), ]
@@ -73,7 +75,19 @@ bygg_sida <- function(
       tips <- if (k == FILM) {
         paste0(
           "<p class='tips'>Filmstadens biografer finns inte med i listan. Se deras program på ",
-          "<a href='https://www.filmstaden.se/goteborg/' target='_blank' rel='noopener'>filmstaden.se</a>.</p>"
+          "<a href='https://www.filmstaden.se/goteborg/' target='_blank' rel='noopener'>filmstaden.se</a>.</p>",
+          if (length(utan_program)) {
+            lankar <- sprintf(
+              "<a href='%s' target='_blank' rel='noopener'>%s</a>",
+              KALLLANKAR[utan_program],
+              esc(utan_program)
+            )
+            paste0(
+              "<p class='tips'>Inga kommande visningar just nu: ",
+              paste(lankar, collapse = ", "),
+              ".</p>"
+            )
+          }
         )
       } else {
         ""

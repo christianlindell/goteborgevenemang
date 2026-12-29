@@ -1,18 +1,18 @@
-"kategori","plats","titel","datum_text","start","slut","lank","status"
-"Konserter","Scandinavium","Valter Nilsson","30 december, 2026, 19:30",2026-12-30,2026-12-30,"https://gotevent.se/evenemang/valter-nilsson/",NA
-"Teater, opera och dans","Scandinavium","Disney On Ice","15 januari – 17 januari, 2027",2027-01-15,2027-01-17,"https://gotevent.se/evenemang/disney-on-ice/",NA
-"Konserter","Scandinavium","Melodifestivalen 2027","12 februari – 13 februari, 2027",2027-02-12,2027-02-13,"https://gotevent.se/evenemang/melodifestivalen/",NA
-"Konserter","Scandinavium","James Blunt","17 mars, 2027, 19:30",2027-03-17,2027-03-17,"https://gotevent.se/evenemang/james-blunt/",NA
-"Konserter","Scandinavium","The World of Hans Zimmer - A New Dimension","23 april, 2027, 19:30",2027-04-23,2027-04-23,"https://gotevent.se/evenemang/hans-zimmer/",NA
-"Konserter","Scandinavium","Bryan Adams","2 maj, 2027, 20:00",2027-05-02,2027-05-02,"https://gotevent.se/evenemang/bryan-adams/",NA
-"Konserter","Scandinavium","Gabriel Fluffy Iglesias","13 maj, 2027, 20:00",2027-05-13,2027-05-13,"https://gotevent.se/evenemang/gabriel-fluffy-iglesias/",NA
-"Konserter","Scandinavium","Mia Skäringer","22 maj, 2027, 20:00",2027-05-22,2027-05-22,"https://gotevent.se/evenemang/mia-skaringer/",NA
-"Konserter","Scandinavium","Mr Vegas Swedish Darts Masters","4 juni – 5 juni, 2027",2027-06-04,2027-06-05,"https://gotevent.se/evenemang/mr-vegas-swedish-darts-masters/",NA
-"Konserter","Scandinavium","Westlife","16 juni, 2027, 19:30",2027-06-16,2027-06-16,"https://gotevent.se/evenemang/westlife/",NA
-"Konserter","Ullevi","Swedish House Mafia","2 juli – 10 juli, 2027",2027-07-02,2027-07-10,"https://gotevent.se/evenemang/swedish-house-mafia/",NA
-"Konserter","Scandinavium","Nickelback","11 juli, 2027, 20:00",2027-07-11,2027-07-11,"https://gotevent.se/evenemang/nickelback/",NA
-"Konserter","Ullevi","Benjamin Ingrosso","30 juli – 31 juli, 2027",2027-07-30,2027-07-31,"https://gotevent.se/evenemang/benjamin-ingrosso/",NA
-"Konserter","Scandinavium","Ronan Keating","11 september, 2027, 19:30",2027-09-11,2027-09-11,"https://gotevent.se/evenemang/ronan-keating/",NA
-"Konserter","Scandinavium","Heilung","12 november, 2027, 19:30",2027-11-12,2027-11-12,"https://gotevent.se/evenemang/heilung/",NA
-"Konserter","Scandinavium","Laura Pausini","21 november, 2027, 19:30",2027-11-21,2027-11-21,"https://gotevent.se/evenemang/laura-pausini/",NA
-"Konserter","Scandinavium","Powerwolf","12 december, 2027, 18:30",2027-12-12,2027-12-12,"https://gotevent.se/evenemang/powerwolf/",NA
+"kategori","plats","titel","datum_text","start","slut","lank","biljett","status"
+"Konserter","Scandinavium","Valter Nilsson","30 december, 2026, 19:30",2026-12-30,2026-12-30,"https://gotevent.se/evenemang/valter-nilsson/","https://gotevent.se/evenemang/valter-nilsson/",NA
+"Teater, opera och dans","Scandinavium","Disney On Ice","15 januari – 17 januari, 2027",2027-01-15,2027-01-17,"https://gotevent.se/evenemang/disney-on-ice/","https://gotevent.se/evenemang/disney-on-ice/",NA
+"Konserter","Scandinavium","Melodifestivalen 2027","12 februari – 13 februari, 2027",2027-02-12,2027-02-13,"https://gotevent.se/evenemang/melodifestivalen/","https://gotevent.se/evenemang/melodifestivalen/",NA
+"Konserter","Scandinavium","James Blunt","17 mars, 2027, 19:30",2027-03-17,2027-03-17,"https://gotevent.se/evenemang/james-blunt/","https://gotevent.se/evenemang/james-blunt/",NA
+"Konserter","Scandinavium","The World of Hans Zimmer - A New Dimension","23 april, 2027, 19:30",2027-04-23,2027-04-23,"https://gotevent.se/evenemang/hans-zimmer/","https://gotevent.se/evenemang/hans-zimmer/",NA
+"Konserter","Scandinavium","Bryan Adams","2 maj, 2027, 20:00",2027-05-02,2027-05-02,"https://gotevent.se/evenemang/bryan-adams/","https://gotevent.se/evenemang/bryan-adams/",NA
+"Konserter","Scandinavium","Gabriel Fluffy Iglesias","13 maj, 2027, 20:00",2027-05-13,2027-05-13,"https://gotevent.se/evenemang/gabriel-fluffy-iglesias/","https://gotevent.se/evenemang/gabriel-fluffy-iglesias/",NA
+"Konserter","Scandinavium","Mia Skäringer","22 maj, 2027, 20:00",2027-05-22,2027-05-22,"https://gotevent.se/evenemang/mia-skaringer/","https://gotevent.se/evenemang/mia-skaringer/",NA
+"Konserter","Scandinavium","Mr Vegas Swedish Darts Masters","4 juni – 5 juni, 2027",2027-06-04,2027-06-05,"https://gotevent.se/evenemang/mr-vegas-swedish-darts-masters/","https://gotevent.se/evenemang/mr-vegas-swedish-darts-masters/",NA
+"Konserter","Scandinavium","Westlife","16 juni, 2027, 19:30",2027-06-16,2027-06-16,"https://gotevent.se/evenemang/westlife/","https://gotevent.se/evenemang/westlife/",NA
+"Konserter","Ullevi","Swedish House Mafia","2 juli – 10 juli, 2027",2027-07-02,2027-07-10,"https://gotevent.se/evenemang/swedish-house-mafia/","https://gotevent.se/evenemang/swedish-house-mafia/",NA
+"Konserter","Scandinavium","Nickelback","11 juli, 2027, 20:00",2027-07-11,2027-07-11,"https://gotevent.se/evenemang/nickelback/","https://gotevent.se/evenemang/nickelback/",NA
+"Konserter","Ullevi","Benjamin Ingrosso","30 juli – 31 juli, 2027",2027-07-30,2027-07-31,"https://gotevent.se/evenemang/benjamin-ingrosso/","https://gotevent.se/evenemang/benjamin-ingrosso/",NA
+"Konserter","Scandinavium","Ronan Keating","11 september, 2027, 19:30",2027-09-11,2027-09-11,"https://gotevent.se/evenemang/ronan-keating/","https://gotevent.se/evenemang/ronan-keating/",NA
+"Konserter","Scandinavium","Heilung","12 november, 2027, 19:30",2027-11-12,2027-11-12,"https://gotevent.se/evenemang/heilung/","https://gotevent.se/evenemang/heilung/",NA
+"Konserter","Scandinavium","Laura Pausini","21 november, 2027, 19:30",2027-11-21,2027-11-21,"https://gotevent.se/evenemang/laura-pausini/","https://gotevent.se/evenemang/laura-pausini/",NA
+"Konserter","Scandinavium","Powerwolf","12 december, 2027, 18:30",2027-12-12,2027-12-12,"https://gotevent.se/evenemang/powerwolf/","https://gotevent.se/evenemang/powerwolf/",NA

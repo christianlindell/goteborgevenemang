@@ -14,21 +14,26 @@ hamta_html <- function(url) {
   xml2::read_html(httr2::resp_body_string(svar))
 }
 
-# Den tabell som alla källfunktioner returnerar.
+# Den tabell som alla källfunktioner returnerar. `lank` går till sidan som
+# beskriver evenemanget, `biljett` till biljettbokningen.
 tom_tabell <- function() {
   tibble::tibble(
     kategori = character(), plats = character(), titel = character(),
     datum_text = character(), start = as.Date(character()),
-    slut = as.Date(character()), lank = character(), status = character()
+    slut = as.Date(character()), lank = character(),
+    biljett = character(), status = character()
   )
 }
 
 ny_rad <- function(kategori, plats, titel, datum_text, start, slut = start,
-                   lank, status = NA_character_) {
+                   lank, biljett = NA_character_, status = NA_character_) {
+  # Utan egen biljettlänk bokar man via beskrivningssidan.
+  if (is.na(biljett) || !nzchar(biljett)) biljett <- lank
   tibble::tibble(
     kategori = kategori, plats = plats, titel = rensa(titel),
     datum_text = rensa(datum_text), start = as.Date(start),
-    slut = as.Date(slut), lank = lank, status = status
+    slut = as.Date(slut), lank = lank, biljett = biljett,
+    status = status
   )
 }
 

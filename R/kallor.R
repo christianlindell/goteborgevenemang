@@ -167,7 +167,8 @@ hamta_goteborgco <- function() {
       },
       start = min(d),
       slut = max(d),
-      lank = if (nzchar(biljett)) biljett else e$link
+      lank = e$link,
+      biljett = biljett
     )
   })
   dplyr::bind_rows(tom_tabell(), rader)
@@ -215,7 +216,8 @@ hamta_stadsteatern <- function() {
       datum_text = datum_text,
       start = start,
       slut = slut,
-      lank = if (is.na(biljett)) paste0(bas, href) else biljett
+      lank = paste0(bas, href),
+      biljett = biljett
     )
   })
   dplyr::distinct(
@@ -316,11 +318,8 @@ hamta_pustervik <- function() {
       titel = titel,
       datum_text = rensa(paste(fmt_datum(start), tid)),
       start = start,
-      lank = if (is.na(biljett)) {
-        paste0(bas, rvest::html_attr(a, "href"))
-      } else {
-        biljett
-      },
+      lank = paste0(bas, rvest::html_attr(a, "href")),
+      biljett = biljett,
       status = status
     )
   })
@@ -371,6 +370,11 @@ hamta_bio_se <- function(id, slug, plats) {
     httr2::req_body_json(list(cinemaId = id)) |>
     httr2::req_perform() |>
     httr2::resp_body_json()
+  # En tom lista är ett giltigt svar (se TOMT_OK), men ett svar utan listan
+  # betyder att gränssnittet har ändrats.
+  if (!"movies" %in% names(j)) {
+    stop("bio.se-svaret saknar listan movies")
+  }
   rader <- purrr::map(j$movies, function(m) {
     dagar <- as.Date(substr(
       vapply(m$sessions, function(s) s$show_date_time, ""),
@@ -400,7 +404,11 @@ hamta_bio_se <- function(id, slug, plats) {
       )
     )
   })
-  dplyr::bind_rows(tom_tabell(), rader)
+  rader <- dplyr::bind_rows(tom_tabell(), rader)
+  if (length(j$movies) && !nrow(rader)) {
+    stop("bio.se-svaret har filmer men inga visningar kunde tolkas")
+  }
+  rader
 }
 
 hamta_aftonstjarnan <- function() {
@@ -726,11 +734,9 @@ hamta_folkteatern <- function() {
       datum_text = sammanfatta_dagar(g$dag),
       start = min(g$dag),
       slut = max(g$dag),
-      lank = if (nrow(g) == 1 && !is.na(g$kop[1])) {
-        g$kop[1]
-      } else {
-        paste0(bas, "/events/", g$slug[1])
-      },
+      lank = paste0(bas, "/events/", g$slug[1]),
+      # Köplänken gäller en viss föreställning; vid flera väljer man på sidan.
+      biljett = if (nrow(g) == 1) g$kop[1] else NA_character_,
       status = status
     )
   })
@@ -791,7 +797,8 @@ hamta_backa <- function() {
       datum_text = txt,
       start = start,
       slut = slut,
-      lank = if (is.na(kop)) paste0(bas, las_mer) else kop
+      lank = paste0(bas, las_mer),
+      biljett = kop
     )
   })
   dplyr::distinct(
@@ -1051,11 +1058,8 @@ hamta_storateatern <- function(antal = 100) {
       datum_text = sammanfatta_dagar(dagar),
       start = min(dagar),
       slut = max(dagar),
-      lank = if (length(dagar) == 1 && nzchar(detaljer$kop[i])) {
-        detaljer$kop[i]
-      } else {
-        e$link
-      },
+      lank = e$link,
+      biljett = if (length(dagar) == 1) detaljer$kop[i] else NA_character_,
       status = if (nzchar(detaljer$status[i])) {
         detaljer$status[i]
       } else {
@@ -1096,7 +1100,8 @@ hamta_storateatern <- function(antal = 100) {
       datum_text = sammanfatta_dagar(g$dag),
       start = min(g$dag),
       slut = max(g$dag),
-      lank = if (nrow(g) == 1 && !is.na(g$kop[1])) g$kop[1] else g$lank[1],
+      lank = g$lank[1],
+      biljett = if (nrow(g) == 1) g$kop[1] else NA_character_,
       status = if (all(g$tillg == "SoldOut")) "Utsålt" else NA_character_
     )
   })
@@ -1225,11 +1230,8 @@ hamta_spelning <- function(max_sidor = 40) {
       datum_text = sammanfatta_dagar(g$dag),
       start = min(g$dag),
       slut = max(g$dag),
-      lank = if (nrow(g) == 1 && !is.na(g$biljett[1]) && nzchar(g$biljett[1])) {
-        g$biljett[1]
-      } else {
-        paste0(SPELNING_BAS, "/konsert/", g$slug[1])
-      },
+      lank = paste0(SPELNING_BAS, "/konsert/", g$slug[1]),
+      biljett = if (nrow(g) == 1) g$biljett[1] else NA_character_,
       status = if (all(g$lager %in% "soldout")) "Utsålt" else NA_character_
     )
   })
@@ -1254,4 +1256,13 @@ KALLOR <- list(
   goteborgco = hamta_goteborgco, # dubbletter mot de egna källorna tas bort i uppdatera.R
   spelning = hamta_spelning, # lägst prioritet: dubbletter mot alla andra tas bort i uppdatera.R
   bioroy = hamta_bioroy
+)
+
+# Små biografer som har uppehåll mellan säsongerna. När de svarar utan fel men
+# inte har några visningar är det inget fel: den gamla filen töms och sidan
+# skriver att de saknar kommande visningar (namnen nedan) i stället för att varna.
+TOMT_OK <- c(
+  aftonstjarnan = "Bio Aftonstjärnan",
+  frolundabion = "Frölundabion",
+  angeredsbio = "Angereds Bio"
 )

@@ -1,3 +1,3 @@
-"kategori","plats","titel","datum_text","start","slut","lank","status"
-"Teater, opera och dans","Backa Teater","1984","18, 19 och 23 feb",2027-02-18,2027-02-23,"https://ticketsbacka.stadsteatern.goteborg.se/sv/buyingflow/tickets/32342/",NA
-"Teater, opera och dans","Backa Teater","Om Tyranni","4, 5 och 9 mar",2027-03-04,2027-03-09,"https://ticketsbacka.stadsteatern.goteborg.se/sv/buyingflow/tickets/32420/",NA
+"kategori","plats","titel","datum_text","start","slut","lank","biljett","status"
+"Teater, opera och dans","Backa Teater","1984","18, 19 och 23 feb",2027-02-18,2027-02-23,"https://stadsteatern.goteborg.se/backa-teater/produktioner/2026-2027/1984/","https://ticketsbacka.stadsteatern.goteborg.se/sv/buyingflow/tickets/32342/",NA
+"Teater, opera och dans","Backa Teater","Om Tyranni","4, 5 och 9 mar",2027-03-04,2027-03-09,"https://stadsteatern.goteborg.se/backa-teater/produktioner/2026-2027/om-tyranni/","https://ticketsbacka.stadsteatern.goteborg.se/sv/buyingflow/tickets/32420/",NA
