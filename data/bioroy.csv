@@ -1,7 +1,7 @@
 "kategori","plats","titel","datum_text","start","slut","lank","biljett","status"
 "Film","Bio Roy","Häxan","30 okt",2027-10-30,2027-10-30,"https://www.bioroy.se/program/haxan","https://www.bioroy.se/program/haxan",NA
 "Film","Bio Roy","Sing Along: Grease","13 apr",2027-04-13,2027-04-13,"https://www.bioroy.se/program/sing-along-grease","https://www.bioroy.se/program/sing-along-grease",NA
-"Film","Bio Roy","Berlinfilharmonikernas Nyårskonsert","31 dec",2026-12-31,2026-12-31,"https://www.bioroy.se/program/berlinfilharmonikernas-nyarskonsert","https://www.bioroy.se/program/berlinfilharmonikernas-nyarskonsert",NA
+"Film","Bio Roy","Berlinfilharmonikernas Nyårskonsert","Kommer snart",NA,NA,"https://www.bioroy.se/program/berlinfilharmonikernas-nyarskonsert","https://www.bioroy.se/program/berlinfilharmonikernas-nyarskonsert",NA
 "Film","Bio Roy","Party Along: Mamma Mia!","12 maj",2027-05-12,2027-05-12,"https://www.bioroy.se/program/party-along-mamma-mia","https://www.bioroy.se/program/party-along-mamma-mia",NA
 "Film","Bio Roy","Twin Peaks: Fire Walk With Me","24 feb",2027-02-24,2027-02-24,"https://www.bioroy.se/program/twin-peaks-fire-walk-with-me","https://www.bioroy.se/program/twin-peaks-fire-walk-with-me",NA
 "Film","Bio Roy","Sing Along: Bohemian Rhapsody","13 mar",2027-03-13,2027-03-13,"https://www.bioroy.se/program/sing-along-bohemian-rhapsody","https://www.bioroy.se/program/sing-along-bohemian-rhapsody",NA
@@ -25,7 +25,7 @@
 "Film","Bio Roy","Fatherland","2 jan – 11 jan",2027-01-02,2027-01-11,"https://www.bioroy.se/program/fatherland","https://www.bioroy.se/program/fatherland",NA
 "Film","Bio Roy","Behemoth","9 jan – 11 jan",2027-01-09,2027-01-11,"https://www.bioroy.se/program/behemoth","https://www.bioroy.se/program/behemoth",NA
 "Film","Bio Roy","Dune: Part Three","3 jan",2027-01-03,2027-01-03,"https://www.bioroy.se/program/dune-part-three","https://www.bioroy.se/program/dune-part-three",NA
-"Film","Bio Roy","Färskt vatten till blommorna","31 dec – 19 jan",2026-12-31,2027-01-19,"https://www.bioroy.se/program/farskt-vatten-till-blommorna","https://www.bioroy.se/program/farskt-vatten-till-blommorna",NA
+"Film","Bio Roy","Färskt vatten till blommorna","1 jan – 19 jan",2027-01-01,2027-01-19,"https://www.bioroy.se/program/farskt-vatten-till-blommorna","https://www.bioroy.se/program/farskt-vatten-till-blommorna",NA
 "Film","Bio Roy","Wicker","3 jan",2027-01-03,2027-01-03,"https://www.bioroy.se/program/wicker","https://www.bioroy.se/program/wicker",NA
 "Film","Bio Roy","The Unknown","Premiär 26 mar 2027",2027-03-26,NA,"https://www.bioroy.se/program/the-unknown","https://www.bioroy.se/program/the-unknown",NA
 "Film","Bio Roy","Werwulf","1 jan – 2 jan",2027-01-01,2027-01-02,"https://www.bioroy.se/program/werwulf","https://www.bioroy.se/program/werwulf",NA
