@@ -66,7 +66,7 @@
 "Konserter","Folkteatern (Lilla scenen)","Sara Aldén","31 mar",2027-03-31,2027-03-31,"https://www.folkteatern.se/events/sara-alden-31-mars-2027","https://biljetter.folkteatern.se/sv/buyingflow/tickets/34170/138267/",NA
 "Teater, opera och dans","Folkteatern (Lilla scenen)","Stenen","27 och 28 maj",2027-05-27,2027-05-28,"https://www.folkteatern.se/events/stenen","https://www.folkteatern.se/events/stenen",NA
 "Konserter","Folkteatern (Lilla scenen)","Tenniscoats (JP) + Tape (SE)","14 maj",2027-05-14,2027-05-14,"https://www.folkteatern.se/events/tenniscoats-jp-tape-se","https://biljetter.folkteatern.se/sv/buyingflow/tickets/34171/138269/",NA
-"Teater, opera och dans","Folkteatern (Lilla scenen)","Vildhundar","18, 19 och 20 mar",2027-03-18,2027-03-20,"https://www.folkteatern.se/events/vildhundar","https://www.folkteatern.se/events/vildhundar",NA
+"Teater, opera och dans","Folkteatern (Lilla scenen)","Vildhundar","18, 19 och 20 mar",2027-03-18,2027-03-20,"https://www.folkteatern.se/events/vildhundar","https://www.folkteatern.se/events/vildhundar","Få biljetter kvar"
 "Teater, opera och dans","Folkteatern (Lilla scenen)","Welcome to the Meatlife","25 och 26 feb",2027-02-25,2027-02-26,"https://www.folkteatern.se/events/welcome-to-the-meatlife-feb-2027","https://www.folkteatern.se/events/welcome-to-the-meatlife-feb-2027",NA
 "Teater, opera och dans","Backa Teater","1984","18, 19 och 23 feb",2027-02-18,2027-02-23,"https://stadsteatern.goteborg.se/backa-teater/produktioner/2026-2027/1984/","https://ticketsbacka.stadsteatern.goteborg.se/sv/buyingflow/tickets/32342/",NA
 "Teater, opera och dans","Backa Teater","Om Tyranni","4, 5 och 9 mar",2027-03-04,2027-03-09,"https://stadsteatern.goteborg.se/backa-teater/produktioner/2026-2027/om-tyranni/","https://ticketsbacka.stadsteatern.goteborg.se/sv/buyingflow/tickets/32420/",NA
@@ -94,7 +94,7 @@
 "Pubquiz","Notting Hill, Nordhemsgatan 19A","Quiz på Notting Hill","Allmänbildning på tisdagar, 19.00 och musik på söndagar, 18.00",2027-01-03,NA,"https://www.nottinghill.se/","https://www.nottinghill.se/","Återkommande"
 "Pubquiz","Nordic Sportsbar, Mölndalsvägen 95","Quiz på Nordic Sportsbar","Sista tisdagen i månaden, 19.00",2027-01-26,NA,"https://nordicsportsbar.se/quiz-goteborg/","https://nordicsportsbar.se/quiz-goteborg/","Återkommande"
 "Pubquiz","Papa Mastani, Linnégatan 5","Quiz på Papa Mastani","Onsdag, 19.00",2027-01-06,NA,"https://papamastani.se/quiz","https://papamastani.se/quiz","Återkommande"
-"Pubquiz","Kville Biljard Bar & Kök, Kvilletorget 2","Quiz på Kville Biljard Bar & Kök","Onsdag och fredag, 19.00",2027-01-01,NA,"https://kvillebiljard.se/","https://kvillebiljard.se/","Återkommande"
+"Pubquiz","Kville Biljard Bar & Kök, Kvilletorget 2","Quiz på Kville Biljard Bar & Kök","Onsdag och fredag, 19.00",2027-01-06,NA,"https://kvillebiljard.se/","https://kvillebiljard.se/","Återkommande"
 "Teater, opera och dans","GöteborgsOperan (Stora scenen)","Wicked (musikal)","03 dec. 2026 — 27 mars 2027",2026-12-03,2027-03-27,"https://www.opera.se/forestallningar/sasong-2026-2027/wicked/","https://www.opera.se/forestallningar/sasong-2026-2027/wicked/",NA
 "Teater, opera och dans","GöteborgsOperan (Stora scenen)","Trollflöjten (opera)","18 dec. 2026 — 21 jan. 2027",2026-12-18,2027-01-21,"https://www.opera.se/forestallningar/sasong-2026-2027/trollflojten/","https://www.opera.se/forestallningar/sasong-2026-2027/trollflojten/",NA
 "Konserter","GöteborgsOperan (Stora scenen)","Trettondagskonsert med bal (konsert)","05 jan. 2027",2027-01-05,2027-01-05,"https://www.opera.se/forestallningar/sasong-2026-2027/trettondagskonsert-med-bal/","https://www.opera.se/forestallningar/sasong-2026-2027/trettondagskonsert-med-bal/",NA
@@ -295,12 +295,10 @@
 "Konserter","Pustervik (Pustervik)","The Pineapple Thief","28 maj",2027-05-28,2027-05-28,"https://www.pustervik.nu/evenemang/the-pineapple-thief-26","https://secure.tickster.com/1nbhre3hrrxn8p2",NA
 "Konserter","Pustervik (Pustervik)","Steel Pulse","4 jun",2027-06-04,2027-06-04,"https://www.pustervik.nu/evenemang/steel-pulse","https://secure.tickster.com/v2/sv/lnvldtlvy93glrb/qutk00/tickets",NA
 "Konserter","Pustervik (Pustervik)","I Prevail","23 jun",2027-06-23,2027-06-23,"https://www.pustervik.nu/evenemang/i-prevail","https://secure.tickster.com/um7jadg1azza3h2",NA
-"Film","Hagabion","Hamnet","1 jan",2027-01-01,2027-01-01,"https://bio.se/biografer/hagabion/film/40765/hamnet","https://bio.se/biografer/hagabion/film/40765/hamnet",NA
-"Film","Hagabion","Fatherland","1 jan – 14 jan (12 visningar)",2027-01-01,2027-01-14,"https://bio.se/biografer/hagabion/film/49654/fatherland","https://bio.se/biografer/hagabion/film/49654/fatherland",NA
-"Film","Hagabion","Färskt vatten till blommorna","1 jan – 14 jan (8 visningar)",2027-01-01,2027-01-14,"https://bio.se/biografer/hagabion/film/45281/farskt-vatten-till-blommorna","https://bio.se/biografer/hagabion/film/45281/farskt-vatten-till-blommorna",NA
-"Film","Hagabion","Jävla karlar","1 jan",2027-01-01,2027-01-01,"https://bio.se/biografer/hagabion/film/42364/javla-karlar","https://bio.se/biografer/hagabion/film/42364/javla-karlar",NA
 "Film","Hagabion","Away","2 och 4 jan",2027-01-02,2027-01-04,"https://bio.se/biografer/hagabion/film/49859/away","https://bio.se/biografer/hagabion/film/49859/away",NA
+"Film","Hagabion","Färskt vatten till blommorna","2 jan – 14 jan (7 visningar)",2027-01-02,2027-01-14,"https://bio.se/biografer/hagabion/film/45281/farskt-vatten-till-blommorna","https://bio.se/biografer/hagabion/film/45281/farskt-vatten-till-blommorna",NA
 "Film","Hagabion","Främlingen","2 jan",2027-01-02,2027-01-02,"https://bio.se/biografer/hagabion/film/42630/framlingen","https://bio.se/biografer/hagabion/film/42630/framlingen",NA
+"Film","Hagabion","Fatherland","2 jan – 14 jan (11 visningar)",2027-01-02,2027-01-14,"https://bio.se/biografer/hagabion/film/49654/fatherland","https://bio.se/biografer/hagabion/film/49654/fatherland",NA
 "Film","Hagabion","Den älskade","2 jan – 13 jan (7 visningar)",2027-01-02,2027-01-13,"https://bio.se/biografer/hagabion/film/50726/den-alskade","https://bio.se/biografer/hagabion/film/50726/den-alskade",NA
 "Film","Hagabion","How to Divorce During the War","2 jan – 13 jan (4 visningar)",2027-01-02,2027-01-13,"https://bio.se/biografer/hagabion/film/50452/how-to-divorce-during-the-war","https://bio.se/biografer/hagabion/film/50452/how-to-divorce-during-the-war",NA
 "Film","Hagabion","Dante & miljonerna","3 och 5 jan",2027-01-03,2027-01-05,"https://bio.se/biografer/hagabion/film/42471/dante-miljonerna","https://bio.se/biografer/hagabion/film/42471/dante-miljonerna",NA
@@ -559,10 +557,10 @@
 "Film","Bio Roy","Fatherland","2 jan – 11 jan",2027-01-02,2027-01-11,"https://www.bioroy.se/program/fatherland","https://www.bioroy.se/program/fatherland",NA
 "Film","Bio Roy","Behemoth","9 jan – 11 jan",2027-01-09,2027-01-11,"https://www.bioroy.se/program/behemoth","https://www.bioroy.se/program/behemoth",NA
 "Film","Bio Roy","Dune: Part Three","3 jan",2027-01-03,2027-01-03,"https://www.bioroy.se/program/dune-part-three","https://www.bioroy.se/program/dune-part-three",NA
-"Film","Bio Roy","Färskt vatten till blommorna","1 jan – 19 jan",2027-01-01,2027-01-19,"https://www.bioroy.se/program/farskt-vatten-till-blommorna","https://www.bioroy.se/program/farskt-vatten-till-blommorna",NA
+"Film","Bio Roy","Färskt vatten till blommorna","2 jan – 19 jan",2027-01-02,2027-01-19,"https://www.bioroy.se/program/farskt-vatten-till-blommorna","https://www.bioroy.se/program/farskt-vatten-till-blommorna",NA
 "Film","Bio Roy","Wicker","3 jan",2027-01-03,2027-01-03,"https://www.bioroy.se/program/wicker","https://www.bioroy.se/program/wicker",NA
 "Film","Bio Roy","The Unknown","Premiär 26 mar 2027",2027-03-26,NA,"https://www.bioroy.se/program/the-unknown","https://www.bioroy.se/program/the-unknown",NA
-"Film","Bio Roy","Werwulf","1 jan – 2 jan",2027-01-01,2027-01-02,"https://www.bioroy.se/program/werwulf","https://www.bioroy.se/program/werwulf",NA
+"Film","Bio Roy","Werwulf","2 jan",2027-01-02,2027-01-02,"https://www.bioroy.se/program/werwulf","https://www.bioroy.se/program/werwulf",NA
 "Film","Bio Roy","Ljuva framtid","10 jan – 13 jan",2027-01-10,2027-01-13,"https://www.bioroy.se/program/ljuva-framtid","https://www.bioroy.se/program/ljuva-framtid",NA
 "Film","Bio Roy","Sorcerer","12 jan",2027-01-12,2027-01-12,"https://www.bioroy.se/program/sorcerer","https://www.bioroy.se/program/sorcerer",NA
 "Film","Bio Roy","George Michael: The Faith Tour","3 jan",2027-01-03,2027-01-03,"https://www.bioroy.se/program/george-michael-the-faith-tour","https://www.bioroy.se/program/george-michael-the-faith-tour",NA
@@ -578,7 +576,7 @@
 "Film","Bio Roy","Artificial","13 feb",2027-02-13,2027-02-13,"https://www.bioroy.se/program/artificial","https://www.bioroy.se/program/artificial",NA
 "Film","Bio Roy","Kvinna okänd","19 feb",2027-02-19,2027-02-19,"https://www.bioroy.se/program/kvinna-okand","https://www.bioroy.se/program/kvinna-okand",NA
 "Film","Bio Roy","The Debut","6 jan",2027-01-06,2027-01-06,"https://www.bioroy.se/program/the-debut","https://www.bioroy.se/program/the-debut",NA
-"Film","Bio Roy","Hösten med Göran","1 jan",2027-01-01,2027-01-01,"https://www.bioroy.se/program/hosten-med-goran","https://www.bioroy.se/program/hosten-med-goran",NA
+"Film","Bio Roy","Hösten med Göran","6 jan",2027-01-06,2027-01-06,"https://www.bioroy.se/program/hosten-med-goran","https://www.bioroy.se/program/hosten-med-goran",NA
 "Film","Bio Roy","Primetime","5 jan",2027-01-05,2027-01-05,"https://www.bioroy.se/program/primetime","https://www.bioroy.se/program/primetime",NA
 "Film","Bio Roy","Wildwood","5 jan",2027-01-05,2027-01-05,"https://www.bioroy.se/program/wildwood","https://www.bioroy.se/program/wildwood",NA
 "Film","Bio Roy","The History of Concrete","9 jan",2027-01-09,2027-01-09,"https://www.bioroy.se/program/the-history-of-concrete","https://www.bioroy.se/program/the-history-of-concrete",NA
